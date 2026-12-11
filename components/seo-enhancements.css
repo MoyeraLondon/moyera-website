@@ -1,0 +1,47 @@
+/* Additive, scoped SEO sections; existing heroes, body styles and media stay intact. */
+.seo-breadcrumbs {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.seo-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0 10px;
+}
+.seo-breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.seo-breadcrumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.seo-breadcrumb-separator { opacity: .45; }
+.seo-offering-summary.section { padding-block: 40px; }
+.seo-offering-summary p,
+.seo-faq-item p { max-width: 75ch; }
+.seo-offering-summary h2,
+.seo-faq-section h2 { font-size: clamp(24px, 2.2vw, 32px); }
+.seo-faq-item { padding-block: 24px; border-top: 1px solid #e6dcee; }
+.seo-faq-item:first-child { padding-top: 0; border-top: 0; }
+.seo-faq-item h3 { font-size: 20px; line-height: 1.35; margin: 0 0 12px; }
+.seo-faq-item p { margin: 0; }
+@media (max-width: 767px) {
+  .seo-breadcrumbs { font-size: 12px; }
+  .seo-offering-summary.section { padding-block: 28px; }
+  .seo-offering-summary p,
+  .seo-faq-item p { font-size: 16px; line-height: 1.6; }
+}

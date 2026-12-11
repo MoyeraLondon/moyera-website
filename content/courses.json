@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "executive-digital-transformation",
+    "title": "Executive Digital Transformation",
+    "category": "Executive Education",
+    "audience": "Executives and senior decision-makers",
+    "overview": "Executive Digital Transformation is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Assess strategic drivers and digital maturity",
+      "Prioritise transformation choices",
+      "Shape a roadmap that accounts for people and adoption"
+    ],
+    "structure": [
+      "Digital ambition and current state",
+      "Priorities and operating models",
+      "Roadmaps, measures and adoption"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "ai-for-leaders",
+    "title": "AI for Leaders and Decision-Makers",
+    "category": "Executive Education",
+    "audience": "Leaders responsible for strategy, investment and oversight",
+    "overview": "AI for Leaders and Decision-Makers is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Recognise appropriate AI use cases",
+      "Ask informed questions about value and risk",
+      "Set direction for responsible adoption"
+    ],
+    "structure": [
+      "AI in an organisational context",
+      "Use-case evaluation",
+      "Leadership, governance and next steps"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "ai-foundations",
+    "title": "AI Foundation",
+    "category": "AI & Digital Skills",
+    "audience": "Professionals beginning their practical understanding of AI",
+    "overview": "AI Foundations is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Explain core AI concepts in plain language",
+      "Use AI tools with appropriate caution",
+      "Recognise limitations, privacy and quality concerns"
+    ],
+    "structure": [
+      "Core concepts",
+      "Practical guided activities",
+      "Responsible everyday use"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "ai-intermediate",
+    "title": "AI Intermediate",
+    "category": "AI & Digital Skills",
+    "audience": "Professionals with a foundational understanding of AI",
+    "overview": "In development. Get in touch to hear when it launches.",
+    "outcomes": [
+      "Structure repeatable AI-assisted workflows",
+      "Evaluate the quality of outputs",
+      "Consider data and human review in practical use"
+    ],
+    "structure": [
+      "Workflow design",
+      "Applied tasks and evaluation",
+      "Controls and improvement"
+    ],
+    "duration": "2–3 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "COMING SOON"
+  },
+  {
+    "slug": "ai-advanced",
+    "title": "AI Advanced",
+    "category": "AI & Digital Skills",
+    "audience": "Experienced practitioners ready to explore more complex applications",
+    "overview": "In development. Get in touch to hear when it launches.",
+    "outcomes": [
+      "Frame advanced use cases and dependencies",
+      "Evaluate implementation choices",
+      "Design oversight and evaluation approaches"
+    ],
+    "structure": [
+      "Advanced use-case framing",
+      "Implementation considerations",
+      "Evaluation and governance"
+    ],
+    "duration": "3–5 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "COMING SOON"
+  },
+  {
+    "slug": "ai-governance",
+    "title": "AI Governance and Responsible Adoption",
+    "category": "AI & Digital Skills",
+    "audience": "Governance, policy, risk and transformation professionals",
+    "overview": "AI Governance and Responsible Adoption is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Identify responsibilities across the AI lifecycle",
+      "Assess relevant risks and controls",
+      "Outline a proportionate governance approach"
+    ],
+    "structure": [
+      "Principles and accountability",
+      "Risk and policy considerations",
+      "Applied governance workshop"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "project-management",
+    "title": "Project Management",
+    "category": "Project & Product Management",
+    "audience": "Professionals planning or delivering organisational projects",
+    "overview": "Project Management is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Define scope and stakeholder needs",
+      "Plan delivery, resources and risks",
+      "Communicate progress and manage change"
+    ],
+    "structure": [
+      "Project foundations",
+      "Planning and risk",
+      "Delivery, monitoring and closure"
+    ],
+    "duration": "2–3 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "product-management",
+    "title": "Project & Product Management",
+    "category": "Project & Product Management",
+    "audience": "Product teams and professionals moving into product roles",
+    "overview": "How to plan, deliver and improve projects and products that meet real user needs.",
+    "outcomes": [
+      "Understand customer problems",
+      "Prioritise opportunities and outcomes",
+      "Develop an evidence-informed product roadmap"
+    ],
+    "structure": [
+      "Discovery and customer needs",
+      "Prioritisation and roadmaps",
+      "Delivery and learning"
+    ],
+    "duration": "2–3 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "agile-scrum",
+    "title": "Agile and Scrum",
+    "category": "Project & Product Management",
+    "audience": "Teams seeking an introduction to iterative delivery",
+    "overview": "Agile and Scrum is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Explain agile values and Scrum roles",
+      "Plan iterative work and feedback",
+      "Reflect on team practices and improvement"
+    ],
+    "structure": [
+      "Agile principles",
+      "Scrum practices",
+      "Applied team exercises"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "digital-leadership",
+    "title": "Digital Leadership",
+    "category": "Leadership & Transformation",
+    "audience": "Leaders managing teams and decisions in a digital context",
+    "overview": "Digital Leadership is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Connect digital priorities to organisational purpose",
+      "Support cross-functional collaboration",
+      "Build conditions for learning and adoption"
+    ],
+    "structure": [
+      "Leadership context",
+      "Capability and culture",
+      "Decision-making and change"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "organisational-change",
+    "title": "Organisational Change Management",
+    "category": "Leadership & Transformation",
+    "audience": "Managers, change leads and transformation teams",
+    "overview": "Organisational Change Management is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Assess the human impact of change",
+      "Plan stakeholder engagement",
+      "Support adoption and sustained capability"
+    ],
+    "structure": [
+      "Change context and readiness",
+      "Stakeholders and communication",
+      "Adoption and embedding"
+    ],
+    "duration": "2–3 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "design-thinking",
+    "title": "Design Thinking and Human-Centred Design",
+    "category": "Leadership & Transformation",
+    "audience": "Teams solving service, product or organisational problems",
+    "overview": "Design Thinking and Human-Centred Design is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Explore user needs",
+      "Frame problems clearly",
+      "Develop and test ideas through practical exercises"
+    ],
+    "structure": [
+      "Discovery and empathy",
+      "Problem framing and ideation",
+      "Prototyping and learning"
+    ],
+    "duration": "1–2 days — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  },
+  {
+    "slug": "professional-digital-skills",
+    "title": "Professional and Corporate Digital Skills",
+    "category": "AI & Digital Skills",
+    "audience": "Professionals and teams strengthening everyday digital capability",
+    "overview": "Professional and Corporate Digital Skills is a practical programme designed to build understanding and translate it into considered action. The final scope can be adapted to the needs of participants and their organisation.",
+    "outcomes": [
+      "Work more confidently with digital tools",
+      "Improve collaboration and information handling",
+      "Apply proportionate digital safety practices"
+    ],
+    "structure": [
+      "Digital working foundations",
+      "Collaboration and productivity",
+      "Information and safe working"
+    ],
+    "duration": "Tailored to scope — provisional",
+    "formats": [
+      "Executive masterclass",
+      "Corporate training",
+      "Institutional capacity-building",
+      "Professional development course",
+      "Practical workshop",
+      "Bespoke programme"
+    ],
+    "status": "Indicative programme. Dates, pricing, instructors and final duration are agreed on enquiry."
+  }
+]

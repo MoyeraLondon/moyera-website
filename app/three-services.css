@@ -1,0 +1,45 @@
+/* Three retained services: keep existing card copy, colour and actions. */
+.consulting-pillars .pillar-grid,
+.services-refinement .service-panels-london.service-panels-buttons {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+.consulting-pillars .pillar-card,
+.services-refinement .service-panel {
+  min-width: 0;
+  height: 100%;
+}
+.services-refinement .service-panels-london.service-panels-buttons .service-panel h3 {
+  font-size: clamp(26px, 2.4vw, 34px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+#main > .consulting-intro {
+  padding-bottom: 32px;
+}
+#main > .consulting-pillars {
+  padding-top: 32px;
+}
+@media (max-width: 767.98px) {
+  .consulting-pillars .pillar-grid,
+  .services-refinement .service-panels-london.service-panels-buttons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .services-refinement .service-panels-london.service-panels-buttons .service-panel h3 {
+    font-size: 28px;
+  }
+  #main > .consulting-intro { padding-bottom: 24px; }
+  #main > .consulting-pillars { padding-top: 24px; }
+}
+
+.service-scope-coming-soon {
+  display: inline-block;
+  margin-left: 10px;
+  color: #4e3554;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}

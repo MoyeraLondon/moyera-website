@@ -1,0 +1,121 @@
+/* Section-edge rhythm only. Keep hero/banner foregrounds, nested cards,
+ * forms, photos, sticky panels and footer internals under their own rules. */
+
+#main > .section:not(.merged-programmes-intro):not(.flagship-offers-page):not(.about-introduction),
+#main > .story-statement,
+#main > .our-values,
+#main > .contact-faq-section,
+#main > .notice-section,
+#main > .business-home > .section {
+  padding-block: 48px;
+}
+
+/* Preserve the About introduction's deliberately shorter 32px lower edge. */
+#main > .about-introduction {
+  padding-top: 48px;
+}
+
+/* Desktop: the independently specified 40px + 56px edges total 96px. */
+#main > .merged-programmes-intro {
+  padding-top: 48px;
+}
+
+/* Centred closings already use 46px; do not enlarge them. */
+#main > .end-cta:not(.end-cta-centred) {
+  padding-block: 48px;
+}
+
+/* This inset Academy band already supplies 30px inside its wrap. */
+#main > .business-home > .academy-feature {
+  padding-block: 18px;
+}
+
+/* Remove the duplicate legacy 4rem margin and 4rem upper inset, not any
+ * portrait dimension, column gap, border or content. */
+#main > .approach-page > .wrap > .experience-inline {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* These are whole programme sections, not nested cards. */
+#main > .flagship-offers-page > .wrap > .flagship-offer {
+  padding-bottom: 48px;
+}
+
+#main > .flagship-offers-page > .wrap > .flagship-offer:not(:first-child) {
+  padding-top: 48px;
+}
+
+#main > .flagship-offers-page > .wrap > .programme-comparison {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#main > .flagship-offers-page {
+  padding-bottom: 48px;
+}
+
+/* Leading/trailing prose margins must not duplicate a section's edge. */
+#main > .section > .wrap.legal-copy > :first-child {
+  margin-top: 0;
+}
+
+#main > .section > .wrap.editorial-split > div > :last-child {
+  margin-bottom: 0;
+}
+
+/* Account for the existing 17px service-grid surround without changing it.
+ * The extra ID specificity beats the generic section padding shorthand. */
+#main > #services.services-refinement {
+  padding-bottom: 31px;
+}
+
+@media (max-width: 767.98px) {
+  #main > .section:not(.merged-programmes-intro):not(.flagship-offers-page):not(.about-introduction),
+  #main > .story-statement,
+  #main > .our-values,
+  #main > .contact-faq-section,
+  #main > .notice-section,
+  #main > .business-home > .section,
+  #main > .about-introduction,
+  #main > .end-cta,
+  #main > .end-cta:not(.end-cta-centred) {
+    padding-block: 28px;
+  }
+
+  #main > .merged-programmes-intro {
+    padding-block: 28px;
+  }
+
+  /* Existing phone banners retain their own 40px lower inset. */
+  #main > .page-hero + .section:not(.merged-programmes-intro):not(.flagship-offers-page) {
+    padding-top: 16px;
+  }
+
+  /* The inset Academy wrap already supplies 26–28px. */
+  #main > .business-home > .academy-feature {
+    padding-block: 0;
+  }
+
+  #main > .flagship-offers-page > .wrap > .flagship-offer {
+    padding-bottom: 28px;
+  }
+
+  #main > .flagship-offers-page > .wrap > .flagship-offer:not(:first-child) {
+    padding-top: 28px;
+  }
+
+  /* The programme band and this first edge together total 56px on phones. */
+  #main > .flagship-offers-page {
+    padding-block: 28px;
+  }
+
+  #main > #services.services-refinement {
+    padding-bottom: 11px;
+  }
+
+  /* Only the footer's outer entry edge changes, not its internal rows. */
+  .site-footer.footer-london {
+    padding-top: 28px;
+  }
+}

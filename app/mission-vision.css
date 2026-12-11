@@ -1,0 +1,126 @@
+.mission-vision {
+  background: #fff;
+}
+
+.mission-vision .mission-vision-rows {
+  display: grid;
+  gap: 24px;
+}
+
+.mission-vision .mission-vision-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+  height: 340px;
+  min-width: 0;
+}
+
+.mission-vision .mission-vision-photo {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.mission-vision .mission-vision-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+  filter: grayscale(1) contrast(1.06);
+}
+
+.mission-vision .mission-vision-photo--globe img {
+  object-position: 40% 65%;
+}
+
+.mission-vision .mission-vision-photo::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(
+    180deg,
+    rgba(78, 53, 84, 0.5) 0%,
+    rgba(78, 53, 84, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+.mission-vision .mission-vision-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 56px;
+  background: #f7f4ef;
+}
+
+.mission-vision .mission-vision-symbol {
+  display: block;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  color: #4e3554;
+}
+
+.mission-vision .mission-vision-label {
+  margin: 0;
+  color: #4e3554;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.mission-vision .mission-vision-statement {
+  max-width: none;
+  margin: 0;
+  color: #1f1a26;
+  font-family: var(--sans);
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .mission-vision .mission-vision-panel {
+    padding: 32px;
+  }
+
+  .mission-vision .mission-vision-statement {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .mission-vision .mission-vision-row {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+
+  .mission-vision .mission-vision-photo {
+    height: 240px;
+  }
+
+  .mission-vision .mission-vision-panel {
+    height: auto;
+    padding: 32px;
+  }
+
+  .mission-vision .mission-vision-row--vision .mission-vision-photo {
+    order: -1;
+  }
+
+  /* Override the site's phone-only main paragraph size without changing it. */
+  .mission-vision .mission-vision-statement {
+    font-size: 24px !important;
+  }
+}

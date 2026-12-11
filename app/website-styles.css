@@ -1,0 +1,33 @@
+/* Tailwind first (its own layers), then every older stylesheet in the "legacy"
+   layer, then the November 2026 redesign unlayered so it always wins. */
+@import "tailwindcss";
+@import "./font-delivery.css" layer(legacy);
+@import "./globals.css" layer(legacy);
+@import "./compact.css" layer(legacy);
+@import "./character.css" layer(legacy);
+@import "./consulting.css" layer(legacy);
+@import "./footer-refinement.css" layer(legacy);
+@import "./header-refinement.css" layer(legacy);
+@import "./inner-page-banners.css" layer(legacy);
+@import "./programme-details.css" layer(legacy);
+@import "./closing-refinement.css" layer(legacy);
+@import "./services-refinement.css" layer(legacy);
+@import "./programme-comparison.css" layer(legacy);
+@import "./responsive.css" layer(legacy);
+@import "./square-lists.css" layer(legacy);
+@import "./service-scope.css" layer(legacy);
+@import "./why-redesign.css" layer(legacy);
+@import "./delivery-redesign.css" layer(legacy);
+@import "./footer-lilac.css" layer(legacy);
+@import "./services-merged.css" layer(legacy);
+@import "./our-values.css" layer(legacy);
+@import "./about-introduction.css" layer(legacy);
+@import "./brand-media-refinement.css" layer(legacy);
+@import "./section-spacing.css" layer(legacy);
+@import "./three-services.css" layer(legacy);
+@import "./site-images.css" layer(legacy);
+@import "./home-hero-media.css" layer(legacy);
+@import "../components/seo-heading-reset.css" layer(legacy);
+@import "./phone-tablet.css" layer(legacy);
+@import "./design-refresh-2026-11.css" layer(legacy);
+@import "./redesign.css";

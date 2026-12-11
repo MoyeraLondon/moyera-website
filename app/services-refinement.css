@@ -1,0 +1,223 @@
+/* Services-only introduction: existing section heading typography is inherited. */
+.services-refinement .services-introduction {
+  margin-bottom: 30px;
+}
+
+.services-refinement .services-introduction h2 {
+  margin-bottom: 18px;
+}
+
+.services-refinement .services-introduction h2 em,
+.end-cta.services-closing h2 em {
+  font-style: italic;
+}
+
+.services-refinement .services-introduction p {
+  max-width: 90ch;
+}
+
+/* Only London cards explicitly opting into the Services button variant. */
+.service-panels-london.service-panels-buttons {
+  align-items: stretch;
+}
+
+.service-panels-london.service-panels-buttons .service-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-panels-london.service-panels-buttons .service-panel-top {
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel h3 {
+  min-height: 0;
+  font-family: var(--sans);
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #4e3554;
+}
+
+.service-panels-london.service-panels-buttons .service-panel > p,
+.service-panels-london.service-panels-buttons .service-panel li {
+  font-size: 13.8px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel h3 + p {
+  margin-top: 6px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel-description {
+  margin-top: 12px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 14px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.service-panels-london.service-panels-buttons .service-panel li::before {
+  content: "";
+  position: absolute;
+  top: calc(0.875em - 3px);
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: #4e3554;
+}
+
+.service-panels-london.service-panels-buttons .service-panel-action {
+  align-self: flex-end;
+  margin-top: auto;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+/* Equal desktop row heights retain the existing grid's column count. */
+@media (min-width: 768px) {
+  .service-panels-london.service-panels-buttons {
+    grid-auto-rows: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .service-panels-london.service-panels-buttons .service-panel > p,
+  .service-panels-london.service-panels-buttons .service-panel li {
+    font-size: 18.4px !important;
+  }
+
+  .service-panels-london.service-panels-buttons .service-panel-action {
+    align-self: stretch;
+    width: 100%;
+  }
+}
+
+/* No shared closing defaults are changed: only this Services caller opts in. */
+.end-cta.end-cta-centred.services-closing > .wrap {
+  container-type: inline-size;
+}
+
+.end-cta.end-cta-centred.services-closing h2 {
+  font-size: min(clamp(32px, 3.8vw, 54px), 8cqw);
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.end-cta.end-cta-centred.services-closing .end-cta-row > div > p:not(.end-cta-note) {
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.end-cta.end-cta-centred.services-closing .action-link {
+  background: #fff;
+  color: #4e3554;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 767.98px) {
+  .end-cta.end-cta-centred.services-closing .end-cta-row > div > p:not(.end-cta-note) {
+    font-size: 16px;
+    white-space: normal;
+  }
+}
+
+/* Delivery roles stay scoped to the Services note; its existing ivory and plum treatment is retained. */
+.services-refinement .delivery-note > h2 {
+  margin: 0 0 16px;
+}
+
+.services-refinement .delivery-note > h2 em {
+  font-style: italic;
+}
+
+.services-refinement .delivery-note > p {
+  width: 100%;
+  max-width: none;
+  font-size: 16px;
+}
+
+.services-refinement .delivery-note-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin: 24px 0;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.services-refinement .delivery-note-columns h3 {
+  margin: 0 0 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.services-refinement .delivery-note-columns ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.services-refinement .delivery-note-columns li {
+  position: relative;
+  margin: 0;
+  padding-left: 16px;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.services-refinement .delivery-note-columns li::before {
+  content: "";
+  position: absolute;
+  top: calc(0.875em - 3px);
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: #4e3554;
+}
+
+@media (max-width: 767.98px) {
+  .services-refinement .delivery-note-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Matching inner-page closings retain their own copy and opt into Services design. */
+.end-cta.end-cta-centred.services-closing:is(.programme-closing, .about-closing, .insights-closing) h2 {
+  font-size: min(clamp(32px, 3.8vw, 54px), 6cqw);
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.end-cta.end-cta-centred.services-closing:is(.programme-closing, .about-closing, .insights-closing) .action-link {
+  min-height: 44px;
+  background: #fff;
+  color: #4e3554;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}

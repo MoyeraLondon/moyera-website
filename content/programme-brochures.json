@@ -1,0 +1,38 @@
+{
+  "digital-leadership": {
+    "title": "Digital Project, Product & AI Leadership",
+    "category": "Training",
+    "filename": "MOYERA-Digital-Project-Product-AI-Leadership.pdf",
+    "url": "/brochures/MOYERA-Digital-Project-Product-AI-Leadership-b04c5748c8f8.pdf",
+    "sha256": "b04c5748c8f811f057778e3f2bad256ecf33ece146ee31faa45313147c9f5429",
+    "bytes": 2811600,
+    "pages": 6
+  },
+  "workflow-pilot": {
+    "title": "Digital Workflow Pilot",
+    "category": "Transformation",
+    "filename": "MOYERA-Digital-Workflow-Pilot.pdf",
+    "url": "/brochures/MOYERA-Digital-Workflow-Pilot-57dfb494f16d.pdf",
+    "sha256": "57dfb494f16d8ac02ddbca3cd7507e50449d8ad80fd109209b4fd46ef19b6df1",
+    "bytes": 2847664,
+    "pages": 6
+  },
+  "leadership-lab": {
+    "title": "Project Implementation & Change Adoption",
+    "category": "Implementation",
+    "filename": "MOYERA-Project-Implementation-Change-Adoption.pdf",
+    "url": "/brochures/MOYERA-Project-Implementation-Change-Adoption-e533264f0836.pdf",
+    "sha256": "e533264f08367dd8e95bec79c35aaa8cef78355f7b1a3582443c8148cd56e9bb",
+    "bytes": 3077494,
+    "pages": 6
+  },
+  "ai-governance-review": {
+    "title": "AI Governance & Readiness Review",
+    "category": "Governance",
+    "filename": "MOYERA-AI-Governance-Readiness-Review.pdf",
+    "url": "/brochures/MOYERA-AI-Governance-Readiness-Review-6a212594195b.pdf",
+    "sha256": "6a212594195bee046ff29357424c53a47c334b5d9fc6020fd722ff0230d9442b",
+    "bytes": 2840694,
+    "pages": 6
+  }
+}

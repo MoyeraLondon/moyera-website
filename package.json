@@ -1,0 +1,40 @@
+{
+  "name": "moyera",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 0.0.0.0 --port ${PORT:-3000}",
+    "build": "node scripts/check-insights-build.mjs && next build",
+    "start": "next start --hostname 0.0.0.0 --port ${PORT:-3000}",
+    "check": "tsc --noEmit",
+    "check:assets": "node scripts/check-portable-assets.mjs",
+    "check:insights": "node scripts/check-insights-build.mjs",
+    "test": "vitest run",
+    "format": "prettier --write app components lib content tests docs"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "5.3.1",
+    "lucide-react": "^0.453.0",
+    "mdast-util-from-markdown": "2.1.0",
+    "next": "^16.4.6",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-markdown": "10.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^24.7.0",
+    "@types/react": "^19.2.1",
+    "@types/react-dom": "^19.2.1",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^4.1.14",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22.23.5 <23"
+  },
+  "packageManager": "pnpm@10.18.0"
+}

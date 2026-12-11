@@ -1,0 +1,40 @@
+# MOYERA London
+
+> MOYERA London is a London-based governance and change consultancy delivering AI governance, digital transformation, training and implementation programmes, primarily across the UK, Angola and Africa.
+
+MOYERA Ltd is the legal entity. The founder is Stephane Forbes. The consultancy works governance-first and vendor-neutral, with on-site and remote delivery in English, with translation support available. Its work is designed for energy organisations, governments, public institutions, state-owned enterprises and private organisations navigating digital change. These audience descriptions do not claim named clients or completed commissions.
+
+## Website
+
+- [Home](https://moyera.com/): introduction to governance, training, strategy and implementation.
+- [What We Do](https://moyera.com/what-we-do): current consulting disciplines and flagship programmes.
+- [About](https://moyera.com/about): mission, values, approach and founder.
+- [Our Story](https://moyera.com/our-story): African roots and a global perspective.
+
+## Offerings
+
+- [Training & Development](https://moyera.com/training-development): practical learning for leaders, professionals and teams.
+- [AI Strategy, Enablement & Adoption](https://moyera.com/ai-strategy-governance): AI readiness, use cases, responsible AI policies, team enablement and adoption.
+- [Digital Transformation & Implementation](https://moyera.com/digital-transformation-implementation): strategy, maturity assessments, process improvement, roadmaps, delivery and adoption.
+- [Project Implementation & Change Adoption](https://moyera.com/what-we-do#project-implementation-change-adoption): programme governance, vendor coordination, role-based training, go-live support and adoption tracking.
+- [Academy](https://moyera.com/academy): indicative professional training catalogue; final scope and logistics are agreed on enquiry. AI Intermediate and AI Advanced are coming soon.
+- [Digital Project, Product & AI Leadership](https://moyera.com/what-we-do#digital-project-product-ai-leadership): practical leadership training.
+- [Digital Workflow Pilot](https://moyera.com/what-we-do#digital-workflow-pilot): a focused process pilot.
+- [AI Governance & Readiness Review](https://moyera.com/what-we-do#ai-governance-readiness-review): readiness and governance review.
+
+## Insights and policies
+
+- [Insights](https://moyera.com/insights): perspectives on AI governance, transformation, training and adoption. Existing sample articles are identified as samples in the source.
+- [Privacy Policy](https://moyera.com/privacy-policy): personal information and data rights.
+- [Cookies Policy](https://moyera.com/cookies): current observations and planned, not currently enabled, Google Analytics.
+- [Sitemap](https://moyera.com/sitemap.xml): current public canonical routes.
+
+## Contact
+
+- Email: info@moyera.com
+- [Contact and discovery session](https://moyera.com/contact)
+- Address: Unit 1-28, Echo Building, East Bay Lane, Hackney Wick, London, E15 2SJ, United Kingdom.
+- [LinkedIn](https://www.linkedin.com/company/moyera-london/)
+- [Instagram](https://www.instagram.com/moyeralondon/)
+
+This file is an informational summary, not a ranking signal or a guarantee that an AI system will use or cite this website.

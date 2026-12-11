@@ -1,0 +1,3813 @@
+{
+  "encoder": "Pillow 13.0.0",
+  "quality": 80,
+  "assets": [
+    {
+      "role": "digital-leadership",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-mizunokozuki-12903168_fde2e3c5.webp",
+      "sourceSha256": "38bf06e4197484fb84ea6ab47745dfad04d0fa5e7feece9988daff706cc05a99",
+      "sourceWidth": 1365,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-digital-project-product-ai-leadership-320-4c44f532317b.webp": {
+          "width": 320,
+          "height": 480,
+          "format": "WEBP",
+          "bytes": 15954,
+          "sha256": "4c44f532317bb2c7856177ce1ba65ed11b73e09bec8cf8d87fcdafd05a91b70f"
+        },
+        "moyera-london-digital-project-product-ai-leadership-320-dcc2147eb814.jpg": {
+          "width": 320,
+          "height": 480,
+          "format": "JPEG",
+          "bytes": 25265,
+          "sha256": "dcc2147eb8140552d583e0e11a0cf7e1e0219eb852ac92a8fa21909c3a14543c"
+        },
+        "moyera-london-digital-project-product-ai-leadership-480-709c1ac5dbdf.webp": {
+          "width": 480,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 26530,
+          "sha256": "709c1ac5dbdfb516afadda83e6b8f66adde9c4259d3d6e4dc2f7649c847f226e"
+        },
+        "moyera-london-digital-project-product-ai-leadership-480-89e4ebea5d16.jpg": {
+          "width": 480,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 45881,
+          "sha256": "89e4ebea5d1600b179095d8632ac27b78e1ca349546e0bf11648cc95a5b98501"
+        },
+        "moyera-london-digital-project-product-ai-leadership-640-1f339c01ca11.webp": {
+          "width": 640,
+          "height": 960,
+          "format": "WEBP",
+          "bytes": 38128,
+          "sha256": "1f339c01ca11ce567f11967bbe99ac0312bf340b5fc646588aef572cad030fee"
+        },
+        "moyera-london-digital-project-product-ai-leadership-640-e2cd9c240c52.jpg": {
+          "width": 640,
+          "height": 960,
+          "format": "JPEG",
+          "bytes": 70821,
+          "sha256": "e2cd9c240c528c63e2afae1cb9bf1de6eee994403bf5ab12a944e29ec80d8730"
+        },
+        "moyera-london-digital-project-product-ai-leadership-768-046a9f7697c3.webp": {
+          "width": 768,
+          "height": 1152,
+          "format": "WEBP",
+          "bytes": 49010,
+          "sha256": "046a9f7697c331f17b7ce7a506f022a3bb02bd3a073f166ee8dadd93dcc6734c"
+        },
+        "moyera-london-digital-project-product-ai-leadership-768-7356c3fb2439.jpg": {
+          "width": 768,
+          "height": 1152,
+          "format": "JPEG",
+          "bytes": 93664,
+          "sha256": "7356c3fb2439024095bc8f06ba7bf212d5486ba6451710a98e40c46708e6c19a"
+        },
+        "moyera-london-digital-project-product-ai-leadership-900-88a24379fcdc.webp": {
+          "width": 900,
+          "height": 1350,
+          "format": "WEBP",
+          "bytes": 60392,
+          "sha256": "88a24379fcdc9f98245efce0f046baac0c118ebf7d07876a38371e796bc2e4de"
+        },
+        "moyera-london-digital-project-product-ai-leadership-900-154e5a6a2e46.jpg": {
+          "width": 900,
+          "height": 1350,
+          "format": "JPEG",
+          "bytes": 120790,
+          "sha256": "154e5a6a2e463e8e1e55a91b910a863fcac5de3fb6494dbc1364c79696a35333"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1024-bd475e56c90d.webp": {
+          "width": 1024,
+          "height": 1536,
+          "format": "WEBP",
+          "bytes": 71386,
+          "sha256": "bd475e56c90d08a95d04bed4335a3aae47a038f1ea8fb8d2981debe8befdfe11"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1024-c3fdc5c74589.jpg": {
+          "width": 1024,
+          "height": 1536,
+          "format": "JPEG",
+          "bytes": 147930,
+          "sha256": "c3fdc5c745897b95c9836d6ff06a0de099c1ed48e4888a1e87227fbcac0fb37c"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1280-67bf37aa1f07.webp": {
+          "width": 1280,
+          "height": 1920,
+          "format": "WEBP",
+          "bytes": 101454,
+          "sha256": "67bf37aa1f0783db8be1cad6954e273ceab625fbfe8081cbfede24f9b60ea563"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1280-44853d3098c0.jpg": {
+          "width": 1280,
+          "height": 1920,
+          "format": "JPEG",
+          "bytes": 211444,
+          "sha256": "44853d3098c0ef9dcf44ebc17d4a65ffe767913e340ce8dbc160b8db0f28a7f7"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1365-d290f3a01990.webp": {
+          "width": 1365,
+          "height": 2048,
+          "format": "WEBP",
+          "bytes": 123368,
+          "sha256": "d290f3a0199046ea16b76116f09b821f88747902e1fffdb2f281cff0dcb068fd"
+        },
+        "moyera-london-digital-project-product-ai-leadership-1365-74460d699e0e.jpg": {
+          "width": 1365,
+          "height": 2048,
+          "format": "JPEG",
+          "bytes": 230202,
+          "sha256": "74460d699e0eb0a5207ad60c69631b96b2f9da6e9f942f3565522a9500f2875b"
+        }
+      }
+    },
+    {
+      "role": "workflow-pilot",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-n-voitkevich-7173047_53d08591.webp",
+      "sourceSha256": "dffe1ec0a04a686055e3ce6923a644671399ca42f14dd4f8069950d017f73eb0",
+      "sourceWidth": 1365,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-digital-workflow-pilot-320-0809b9302d89.webp": {
+          "width": 320,
+          "height": 480,
+          "format": "WEBP",
+          "bytes": 13882,
+          "sha256": "0809b9302d899f1352d23a7ef2d3d639de4d80def88065c39c8e9204c2d604a6"
+        },
+        "moyera-london-digital-workflow-pilot-320-6a6fbdc7da9b.jpg": {
+          "width": 320,
+          "height": 480,
+          "format": "JPEG",
+          "bytes": 21923,
+          "sha256": "6a6fbdc7da9b14c758bd3f35dd1e9732be53df783fa3a8539cd768e4ca935500"
+        },
+        "moyera-london-digital-workflow-pilot-480-25c057e7bb9d.webp": {
+          "width": 480,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 23420,
+          "sha256": "25c057e7bb9d844df5c0d6e8bac7543440de4b06130be8806b56a2d2f117f990"
+        },
+        "moyera-london-digital-workflow-pilot-480-fc8892f7f5a4.jpg": {
+          "width": 480,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 40892,
+          "sha256": "fc8892f7f5a4b8a1e4b23403fe21907ffabe318fb01914a759eaf58f11b113c6"
+        },
+        "moyera-london-digital-workflow-pilot-640-98aafc2f02c5.webp": {
+          "width": 640,
+          "height": 960,
+          "format": "WEBP",
+          "bytes": 34690,
+          "sha256": "98aafc2f02c5d0c0a898afa6f48b32c95beda884f5875428192058036c95c7ca"
+        },
+        "moyera-london-digital-workflow-pilot-640-10aca068a9dc.jpg": {
+          "width": 640,
+          "height": 960,
+          "format": "JPEG",
+          "bytes": 65109,
+          "sha256": "10aca068a9dc2b951ae6bdfd0d031668bade8527274dd0db85f85bac5865a368"
+        },
+        "moyera-london-digital-workflow-pilot-768-03d2b105751a.webp": {
+          "width": 768,
+          "height": 1152,
+          "format": "WEBP",
+          "bytes": 45598,
+          "sha256": "03d2b105751ae17375572569f36bc73fecfe4fa9b4f01d173d673350bef80ded"
+        },
+        "moyera-london-digital-workflow-pilot-768-8c517ad63db3.jpg": {
+          "width": 768,
+          "height": 1152,
+          "format": "JPEG",
+          "bytes": 88194,
+          "sha256": "8c517ad63db3e4a1399d633b5270b8c29df6558d547b0a2ce2cbdb5412e2190e"
+        },
+        "moyera-london-digital-workflow-pilot-900-ed5008bbdb1a.webp": {
+          "width": 900,
+          "height": 1350,
+          "format": "WEBP",
+          "bytes": 58320,
+          "sha256": "ed5008bbdb1a5e31458ef0b5f308dce42eba66489167b55dab898267604b1822"
+        },
+        "moyera-london-digital-workflow-pilot-900-056bb3bbc7d5.jpg": {
+          "width": 900,
+          "height": 1350,
+          "format": "JPEG",
+          "bytes": 116413,
+          "sha256": "056bb3bbc7d511ae6085c465add9d128973879bc06e22e4b813f73bbaf19d9d8"
+        },
+        "moyera-london-digital-workflow-pilot-1024-aa6a0855bea3.webp": {
+          "width": 1024,
+          "height": 1536,
+          "format": "WEBP",
+          "bytes": 70950,
+          "sha256": "aa6a0855bea3a485f62c9c32dbf7f57d0178e9d1a0a880fc10e0161167963767"
+        },
+        "moyera-london-digital-workflow-pilot-1024-01b2c654caf1.jpg": {
+          "width": 1024,
+          "height": 1536,
+          "format": "JPEG",
+          "bytes": 144758,
+          "sha256": "01b2c654caf162f6a1e4a3e2698aa0b17f9d06b041dff2c957227215067e8cf0"
+        },
+        "moyera-london-digital-workflow-pilot-1280-6544a5e75d2a.webp": {
+          "width": 1280,
+          "height": 1920,
+          "format": "WEBP",
+          "bytes": 107356,
+          "sha256": "6544a5e75d2a71a3242b4f11fd5c1e16e85c746508c5bd9a096a94d4d695d5c0"
+        },
+        "moyera-london-digital-workflow-pilot-1280-da066a37febc.jpg": {
+          "width": 1280,
+          "height": 1920,
+          "format": "JPEG",
+          "bytes": 216392,
+          "sha256": "da066a37febc094d50acd5c7ae2d28ebc05c5944a4f8a7dd62f82c25ee0eaf2e"
+        },
+        "moyera-london-digital-workflow-pilot-1365-8487277f8dea.webp": {
+          "width": 1365,
+          "height": 2048,
+          "format": "WEBP",
+          "bytes": 144240,
+          "sha256": "8487277f8dea53772404db0dec9c9365bc5e1232811e136da987ae18905c949c"
+        },
+        "moyera-london-digital-workflow-pilot-1365-2404c7c4a59b.jpg": {
+          "width": 1365,
+          "height": 2048,
+          "format": "JPEG",
+          "bytes": 237515,
+          "sha256": "2404c7c4a59bd0922d54fe8a0ef64726812350c30b3a69fdac2c2eb4a55a3308"
+        }
+      }
+    },
+    {
+      "role": "leadership-lab",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-ninthgrid-2149521550-30688593-clean-crop_da6db571.webp",
+      "sourceSha256": "1e99086013ffd05633ee5393f8922df8d3281f239782ddc6a0f450e2208f7eee",
+      "sourceWidth": 1932,
+      "sourceHeight": 1449,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-ai-digital-leadership-lab-320-6d5cda2ee828.webp": {
+          "width": 320,
+          "height": 240,
+          "format": "WEBP",
+          "bytes": 13974,
+          "sha256": "6d5cda2ee8282eeefaf68a90574fa9dcb0cc2e45fa5e47a0c2f41a1f6f14b905"
+        },
+        "moyera-london-ai-digital-leadership-lab-320-3b6b72a05df8.jpg": {
+          "width": 320,
+          "height": 240,
+          "format": "JPEG",
+          "bytes": 18533,
+          "sha256": "3b6b72a05df89e8a6f06e1965c58142140f9aac1d200bcaabe5614b74a1f6c0b"
+        },
+        "moyera-london-ai-digital-leadership-lab-480-12886526e53f.webp": {
+          "width": 480,
+          "height": 360,
+          "format": "WEBP",
+          "bytes": 24304,
+          "sha256": "12886526e53fe5d5af09b198893e9f95fe3bedae3868b9fb6bdd7c976f905a83"
+        },
+        "moyera-london-ai-digital-leadership-lab-480-c6c2cdadcf6d.jpg": {
+          "width": 480,
+          "height": 360,
+          "format": "JPEG",
+          "bytes": 34402,
+          "sha256": "c6c2cdadcf6d251deac74c04ec416044a956dd0c07e0375ebc426ad5bf5f7a8e"
+        },
+        "moyera-london-ai-digital-leadership-lab-640-0c8c3a05be23.webp": {
+          "width": 640,
+          "height": 480,
+          "format": "WEBP",
+          "bytes": 34820,
+          "sha256": "0c8c3a05be237935f10545b04d229b99f4eac41a07f20e24790f963f4759b7f3"
+        },
+        "moyera-london-ai-digital-leadership-lab-640-02c61b4f0097.jpg": {
+          "width": 640,
+          "height": 480,
+          "format": "JPEG",
+          "bytes": 52248,
+          "sha256": "02c61b4f009715e5487f066b0dd59f3c6e6d40c24de3641e02414110ff723e26"
+        },
+        "moyera-london-ai-digital-leadership-lab-768-9c02c1fc6e97.webp": {
+          "width": 768,
+          "height": 576,
+          "format": "WEBP",
+          "bytes": 44172,
+          "sha256": "9c02c1fc6e973de71eb05cb1ba92658859749922bc230b619b9d6c54905d2e37"
+        },
+        "moyera-london-ai-digital-leadership-lab-768-7b03a6ec7c63.jpg": {
+          "width": 768,
+          "height": 576,
+          "format": "JPEG",
+          "bytes": 68668,
+          "sha256": "7b03a6ec7c63254f41a880b359b5cb056e89c80ea54671a0f990b7e1e7782fb1"
+        },
+        "moyera-london-ai-digital-leadership-lab-900-3e188dd0c6ba.webp": {
+          "width": 900,
+          "height": 675,
+          "format": "WEBP",
+          "bytes": 54946,
+          "sha256": "3e188dd0c6baf5935260d3f79854e79211bd82370b399738b43f672870eb3c7f"
+        },
+        "moyera-london-ai-digital-leadership-lab-900-1e310666f113.jpg": {
+          "width": 900,
+          "height": 675,
+          "format": "JPEG",
+          "bytes": 87720,
+          "sha256": "1e310666f113fba6be1e6c1b477966c6f85a2290c303372e4f35ab600d30ffa6"
+        },
+        "moyera-london-ai-digital-leadership-lab-1024-7a4d4f27ba6b.webp": {
+          "width": 1024,
+          "height": 768,
+          "format": "WEBP",
+          "bytes": 63748,
+          "sha256": "7a4d4f27ba6bba42a270e911ec08d6eefd67cd5f67d7c1045564debe8144a95f"
+        },
+        "moyera-london-ai-digital-leadership-lab-1024-6efe7d3a1335.jpg": {
+          "width": 1024,
+          "height": 768,
+          "format": "JPEG",
+          "bytes": 104641,
+          "sha256": "6efe7d3a133584b4df977c814b9672dc6a0031d48959b6dda13d0a17ed1d82dd"
+        },
+        "moyera-london-ai-digital-leadership-lab-1280-fc0305a0a625.webp": {
+          "width": 1280,
+          "height": 960,
+          "format": "WEBP",
+          "bytes": 84854,
+          "sha256": "fc0305a0a625c6636f8b6be410effb514a599764aa5d343b576e29140818b1d4"
+        },
+        "moyera-london-ai-digital-leadership-lab-1280-b640ba05f96f.jpg": {
+          "width": 1280,
+          "height": 960,
+          "format": "JPEG",
+          "bytes": 144457,
+          "sha256": "b640ba05f96f9c4404bb6ba2d29707a082c3ccd72810fdba6d8279824c0f0068"
+        },
+        "moyera-london-ai-digital-leadership-lab-1600-bbed0dc58a7e.webp": {
+          "width": 1600,
+          "height": 1200,
+          "format": "WEBP",
+          "bytes": 112530,
+          "sha256": "bbed0dc58a7e8ad6c6569b9faec3823efda006860e27c86380764f94d0a6f849"
+        },
+        "moyera-london-ai-digital-leadership-lab-1600-4b16ef08ec50.jpg": {
+          "width": 1600,
+          "height": 1200,
+          "format": "JPEG",
+          "bytes": 200225,
+          "sha256": "4b16ef08ec50fab41e74728e286d3047fc698f20d4ed33c0256c49fba3bd1f12"
+        }
+      }
+    },
+    {
+      "role": "ai-governance-review",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-mikhail-nilov-9304671_00036e2e.webp",
+      "sourceSha256": "33ee7a6cb38105bfdcc7902021f653cabab57ce6992e516dcae34fa6b0a4d401",
+      "sourceWidth": 1365,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-ai-governance-readiness-review-320-0f9de53dfead.webp": {
+          "width": 320,
+          "height": 480,
+          "format": "WEBP",
+          "bytes": 14200,
+          "sha256": "0f9de53dfeadb42d9403a50696c3c601d22fb4b6c7f13fd23e89139558b9ba3f"
+        },
+        "moyera-london-ai-governance-readiness-review-320-c9f985a131bf.jpg": {
+          "width": 320,
+          "height": 480,
+          "format": "JPEG",
+          "bytes": 22833,
+          "sha256": "c9f985a131bf16d4f852c66892aee2704bb01bad3927fb1301399ea457fd9c22"
+        },
+        "moyera-london-ai-governance-readiness-review-480-0f203996780c.webp": {
+          "width": 480,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 22790,
+          "sha256": "0f203996780c4af594ff3ba130d75ee560781f4cc161a113dbe992bef82d2b24"
+        },
+        "moyera-london-ai-governance-readiness-review-480-c52399bd52a4.jpg": {
+          "width": 480,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 40367,
+          "sha256": "c52399bd52a456a06120238eac5aaaba586a194817a959695a80b55b74f23db5"
+        },
+        "moyera-london-ai-governance-readiness-review-640-fe96b0f506c2.webp": {
+          "width": 640,
+          "height": 960,
+          "format": "WEBP",
+          "bytes": 32906,
+          "sha256": "fe96b0f506c2021522fbc75d0c3a899ea558e250e250d1e353dbef04d7d277ce"
+        },
+        "moyera-london-ai-governance-readiness-review-640-1fa9b360675d.jpg": {
+          "width": 640,
+          "height": 960,
+          "format": "JPEG",
+          "bytes": 60585,
+          "sha256": "1fa9b360675d3848dda85970ff799f60c641aa25db2eca9d47635a5d274663e3"
+        },
+        "moyera-london-ai-governance-readiness-review-768-ce24a0b2e243.webp": {
+          "width": 768,
+          "height": 1152,
+          "format": "WEBP",
+          "bytes": 40536,
+          "sha256": "ce24a0b2e243d356e54fab17b565057bf886218bba585a752e90bd0b4e65cbac"
+        },
+        "moyera-london-ai-governance-readiness-review-768-17c725060978.jpg": {
+          "width": 768,
+          "height": 1152,
+          "format": "JPEG",
+          "bytes": 78679,
+          "sha256": "17c725060978dacb94851b23c86c9390005e2561a636bc0de9b0d37b909d1fe3"
+        },
+        "moyera-london-ai-governance-readiness-review-900-b49937be10c8.webp": {
+          "width": 900,
+          "height": 1350,
+          "format": "WEBP",
+          "bytes": 49258,
+          "sha256": "b49937be10c8a6253f144fdaf3cb166958d080753cca0ab98d9f2966b40bd23d"
+        },
+        "moyera-london-ai-governance-readiness-review-900-df96b638de49.jpg": {
+          "width": 900,
+          "height": 1350,
+          "format": "JPEG",
+          "bytes": 99584,
+          "sha256": "df96b638de49d4eca35a6556178b2d91bc2b2af406d784fe7c56f3e8fca13b03"
+        },
+        "moyera-london-ai-governance-readiness-review-1024-78627c951392.webp": {
+          "width": 1024,
+          "height": 1536,
+          "format": "WEBP",
+          "bytes": 57088,
+          "sha256": "78627c9513928f3204521b3c778fa097ed9fb2cdc253c9b1c8176f8b1777f4e7"
+        },
+        "moyera-london-ai-governance-readiness-review-1024-fe553dec85e9.jpg": {
+          "width": 1024,
+          "height": 1536,
+          "format": "JPEG",
+          "bytes": 119026,
+          "sha256": "fe553dec85e98497f0e14c9a16796fcc698d750344cd9bb568c0d8dfc50888bb"
+        },
+        "moyera-london-ai-governance-readiness-review-1280-f3408674487a.webp": {
+          "width": 1280,
+          "height": 1920,
+          "format": "WEBP",
+          "bytes": 75342,
+          "sha256": "f3408674487a0dc897885a405fe96ae58646fdec565a4e04ac9b08756c2c4450"
+        },
+        "moyera-london-ai-governance-readiness-review-1280-c40f4dbad3e5.jpg": {
+          "width": 1280,
+          "height": 1920,
+          "format": "JPEG",
+          "bytes": 163610,
+          "sha256": "c40f4dbad3e52fc4dccec39d685d700e562ec14cf125bf9cbc0105d5aa75e37e"
+        },
+        "moyera-london-ai-governance-readiness-review-1365-aa6045f9ad6c.webp": {
+          "width": 1365,
+          "height": 2048,
+          "format": "WEBP",
+          "bytes": 80136,
+          "sha256": "aa6045f9ad6ca87a3cadfcdaa6142286e6aff422239a37345b2bf43d71cd039a"
+        },
+        "moyera-london-ai-governance-readiness-review-1365-07f579d4c631.jpg": {
+          "width": 1365,
+          "height": 2048,
+          "format": "JPEG",
+          "bytes": 177036,
+          "sha256": "07f579d4c6313ca3388853c712a2fd449b018cdfd66055989c45bd1c3456655b"
+        }
+      }
+    },
+    {
+      "role": "services",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-canvastudio-3194521_d5eff4ed.webp",
+      "sourceSha256": "19570d1f5c0b959eb6618344be273d24379c262bc45e9727aae7a0994fd165fc",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-consulting-and-training-services-320-3061545170e1.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 19626,
+          "sha256": "3061545170e17c7cfd136f2684f608b7d10b21ea116954bd18d1f389a5b5b8ca"
+        },
+        "moyera-london-consulting-and-training-services-320-b6a7f63ed9f7.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 21454,
+          "sha256": "b6a7f63ed9f7a911804729499955ff954b061ccd912d2c1ce22d7c9ca2609d36"
+        },
+        "moyera-london-consulting-and-training-services-480-5ba3e272d3fd.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 39048,
+          "sha256": "5ba3e272d3fd366c054300881b19fd4bf89c3675e01e5814a30dd4cc2556c687"
+        },
+        "moyera-london-consulting-and-training-services-480-1130be9ca54c.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 43466,
+          "sha256": "1130be9ca54c8751f330fc7f8ae61b0347583446b6ed3194228385fb339d7331"
+        },
+        "moyera-london-consulting-and-training-services-640-902735765218.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 64874,
+          "sha256": "902735765218f8b3a4843d2a2203f5e1c3ec970576259e43ee101eac5a6b3241"
+        },
+        "moyera-london-consulting-and-training-services-640-666871efc8ba.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 73575,
+          "sha256": "666871efc8ba68177d6d3c3398fa0a43a9f56f2d47d80207e7496633600ebfa8"
+        },
+        "moyera-london-consulting-and-training-services-768-4a64c31da48e.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 87340,
+          "sha256": "4a64c31da48ebf1c91f96987ec22a1aa02c34afc50544ed2db33b59576f83250"
+        },
+        "moyera-london-consulting-and-training-services-768-0fea7582c1e8.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 101054,
+          "sha256": "0fea7582c1e8379b1b96a0dbdfc97c358aee069bcf811e1ce8bcadbac6eac296"
+        },
+        "moyera-london-consulting-and-training-services-900-06a7bd5368c2.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 114580,
+          "sha256": "06a7bd5368c243e799497fd8de94ffd3ddb1238ce81dc45b54abf23b0400b6b6"
+        },
+        "moyera-london-consulting-and-training-services-900-1ec6cfe92c9b.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 134605,
+          "sha256": "1ec6cfe92c9b174fb36b2b7aaf33f612ecf8345727a9919c13f84f95bd6b543c"
+        },
+        "moyera-london-consulting-and-training-services-1024-87ae6c71111d.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 141610,
+          "sha256": "87ae6c71111daaa97d3b10c34338cb891950c48b323e6a23dbf13b9e52a366c5"
+        },
+        "moyera-london-consulting-and-training-services-1024-6261bf54a6cb.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 168948,
+          "sha256": "6261bf54a6cbc706f6516d02272ae9135faf255a460d0d3368765fda594df17c"
+        },
+        "moyera-london-consulting-and-training-services-1280-5442606b3854.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 214328,
+          "sha256": "5442606b3854e7a0cd846206e7486f81d9aace7aec5682c89fd80ac63cbed410"
+        },
+        "moyera-london-consulting-and-training-services-1280-d3854f248661.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 251589,
+          "sha256": "d3854f248661ace43fde72751641f67cd466283f0a68844a802e7ca0fde7bb2a"
+        },
+        "moyera-london-consulting-and-training-services-1600-bc4ab0a33e63.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 329420,
+          "sha256": "bc4ab0a33e6396b49d882576d51ae03ed758465b483aec896c56ffe91cdaf070"
+        },
+        "moyera-london-consulting-and-training-services-1600-0f63d8dc04ad.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 379865,
+          "sha256": "0f63d8dc04add4393b8261a7d18ceff4d4dea371601d3c5def1ebf8f80a1ff14"
+        },
+        "moyera-london-consulting-and-training-services-2048-71cd471afcfc.webp": {
+          "width": 2048,
+          "height": 1365,
+          "format": "WEBP",
+          "bytes": 552270,
+          "sha256": "71cd471afcfced5f9f7c80d3bf77696068f85912a3be93af1ccc1e2e515b462d"
+        },
+        "moyera-london-consulting-and-training-services-2048-4a254d963ff6.jpg": {
+          "width": 2048,
+          "height": 1365,
+          "format": "JPEG",
+          "bytes": 639370,
+          "sha256": "4a254d963ff61611812a6a23c5758c375b130f8536b49c753aab027325fe55c6"
+        }
+      }
+    },
+    {
+      "role": "delivery",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/moyera-delivery-conversation-bw_f5c0e07a.webp",
+      "sourceSha256": "086602f7805fa0927d1511923e456dfb269eb5d9d1c0d5f03e7c1cabc4d11d3f",
+      "sourceWidth": 1432,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-how-delivery-works-320-190c62807365.webp": {
+          "width": 320,
+          "height": 458,
+          "format": "WEBP",
+          "bytes": 9980,
+          "sha256": "190c6280736560c3926d7f2f10f5702aadaa2386f41e5ea9aae04cf757329bb9"
+        },
+        "moyera-london-how-delivery-works-320-7e16e353155c.jpg": {
+          "width": 320,
+          "height": 458,
+          "format": "JPEG",
+          "bytes": 17931,
+          "sha256": "7e16e353155c0f280a1dc008028e95ba7d94cceabbfa8ba5b4860f9d0c275822"
+        },
+        "moyera-london-how-delivery-works-480-6f15dbf0fe37.webp": {
+          "width": 480,
+          "height": 686,
+          "format": "WEBP",
+          "bytes": 15532,
+          "sha256": "6f15dbf0fe375ef1bd00f58e064feceb99ecdebea3c9b90376edb3f19f93ce57"
+        },
+        "moyera-london-how-delivery-works-480-6b01c0fcd970.jpg": {
+          "width": 480,
+          "height": 686,
+          "format": "JPEG",
+          "bytes": 31973,
+          "sha256": "6b01c0fcd970d9861791fca5e86f56438c3cb60fa6517c9600fe8c9b71c6a5d7"
+        },
+        "moyera-london-how-delivery-works-640-5da72ba9ecc4.webp": {
+          "width": 640,
+          "height": 915,
+          "format": "WEBP",
+          "bytes": 21648,
+          "sha256": "5da72ba9ecc47fbfe5614d952e801a57dcad3cfcbab5b73d3c2e55bb0c2a31bb"
+        },
+        "moyera-london-how-delivery-works-640-ae9b2020caa1.jpg": {
+          "width": 640,
+          "height": 915,
+          "format": "JPEG",
+          "bytes": 48653,
+          "sha256": "ae9b2020caa11e061e33706261615f801dc48dc135560c5b24eb43847da895f3"
+        },
+        "moyera-london-how-delivery-works-768-c84dfd6c6c92.webp": {
+          "width": 768,
+          "height": 1098,
+          "format": "WEBP",
+          "bytes": 26838,
+          "sha256": "c84dfd6c6c92d1b8928c0ea874281edd0aa75dc42e68e50580362790f3d977d2"
+        },
+        "moyera-london-how-delivery-works-768-a3835a880acf.jpg": {
+          "width": 768,
+          "height": 1098,
+          "format": "JPEG",
+          "bytes": 63319,
+          "sha256": "a3835a880acf82709066f411b3b4fe4b9eae27e6a67755147299f044c0e20d2e"
+        },
+        "moyera-london-how-delivery-works-900-eef461b16ec5.webp": {
+          "width": 900,
+          "height": 1287,
+          "format": "WEBP",
+          "bytes": 32476,
+          "sha256": "eef461b16ec5879b3c067123c8ddfd60a9d3c747bfa98ee009ff7c18775bb26d"
+        },
+        "moyera-london-how-delivery-works-900-1d3c97503748.jpg": {
+          "width": 900,
+          "height": 1287,
+          "format": "JPEG",
+          "bytes": 80021,
+          "sha256": "1d3c97503748c99697627957ce8c2e709060fdb0b33234bd8e39f2905fbe1836"
+        },
+        "moyera-london-how-delivery-works-1024-a63dcafbde5b.webp": {
+          "width": 1024,
+          "height": 1464,
+          "format": "WEBP",
+          "bytes": 37806,
+          "sha256": "a63dcafbde5b698dde2cc2e542c1f80da0c6be556e3a4bc7b425dbca6ab3f9d4"
+        },
+        "moyera-london-how-delivery-works-1024-bcd9559ff209.jpg": {
+          "width": 1024,
+          "height": 1464,
+          "format": "JPEG",
+          "bytes": 96136,
+          "sha256": "bcd9559ff209e8cb9611e594b9257a3d648a002a2506ef33d0457d84afb12501"
+        },
+        "moyera-london-how-delivery-works-1280-9f3684e6fad4.webp": {
+          "width": 1280,
+          "height": 1831,
+          "format": "WEBP",
+          "bytes": 50110,
+          "sha256": "9f3684e6fad4124de17aedc7750511190b1919fc6ba569ff0262c962a69bb6f2"
+        },
+        "moyera-london-how-delivery-works-1280-b21291224ef0.jpg": {
+          "width": 1280,
+          "height": 1831,
+          "format": "JPEG",
+          "bytes": 132369,
+          "sha256": "b21291224ef0f0658284656c43456507d3cd2eab7af4e6f1cc91236cd384410b"
+        },
+        "moyera-london-how-delivery-works-1432-4b2e4c1fd8b3.webp": {
+          "width": 1432,
+          "height": 2048,
+          "format": "WEBP",
+          "bytes": 56434,
+          "sha256": "4b2e4c1fd8b38995a7af44812474ee199b6aa7db69ce8d5634bcc2878a17bd65"
+        },
+        "moyera-london-how-delivery-works-1432-210daed9596f.jpg": {
+          "width": 1432,
+          "height": 2048,
+          "format": "JPEG",
+          "bytes": 153648,
+          "sha256": "210daed9596f3bd8ec62ea05d98a375b5218f11a3a50c864efba0d26709366fe"
+        }
+      }
+    },
+    {
+      "role": "training-development",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-yankrukov-7794078_fae072cc.webp",
+      "sourceSha256": "93b4cf442182dbf0e4565e63a79739281b5d6778d590b3e04d40b752f16d5b9f",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-training-and-development-320-0dc12b1c0338.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 13108,
+          "sha256": "0dc12b1c03381a49b6f42cfeb1ccda35e77f29b7d4320dde410feb13f95ffc37"
+        },
+        "moyera-london-training-and-development-320-5e4bd97f5baf.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 16978,
+          "sha256": "5e4bd97f5baf7d8b29542d19f09ef0332358e6136d9350f91a94ec584fc6e4df"
+        },
+        "moyera-london-training-and-development-480-336c47033b63.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 21820,
+          "sha256": "336c47033b6350b8a745caa631a1570940cff51de4d588e670221c91a14ba11a"
+        },
+        "moyera-london-training-and-development-480-674c122d24fc.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 30432,
+          "sha256": "674c122d24fcfd30301e8dbe915436f073ae1ebfd06f195900c329a1a027e9f1"
+        },
+        "moyera-london-training-and-development-640-fb971eed13c1.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 31290,
+          "sha256": "fb971eed13c1a128c16b6afb37936aef0b1b1186cea5a58aafe371919c280062"
+        },
+        "moyera-london-training-and-development-640-82a1e1b68bec.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 46619,
+          "sha256": "82a1e1b68bec9636340e4cd2a695a6e8161ec048548e33fed87e73d719b08de4"
+        },
+        "moyera-london-training-and-development-768-7c6af9a3c637.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 39086,
+          "sha256": "7c6af9a3c63715f6149c5c96b0968c84b95fbe90b441371d26eb2afe1aed5798"
+        },
+        "moyera-london-training-and-development-768-a83e38febf89.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 60261,
+          "sha256": "a83e38febf89e014e30358577f43bc3f1de434aaba18ce399aa7ae39ec30d9aa"
+        },
+        "moyera-london-training-and-development-900-48d2c4556404.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 46954,
+          "sha256": "48d2c45564041e9b59967d421827e5e4679b1e24ad964a013c751f45e5f196f2"
+        },
+        "moyera-london-training-and-development-900-184863fce811.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 75833,
+          "sha256": "184863fce8110c5057dd9f237eb2230b55f223d25518a6a2b41cecb794875981"
+        },
+        "moyera-london-training-and-development-1024-75e1a2d92607.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 54588,
+          "sha256": "75e1a2d92607e9183d23200ac04edb0005dfa61ff29f298e1de18365e0401607"
+        },
+        "moyera-london-training-and-development-1024-4f2034d1690b.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 90150,
+          "sha256": "4f2034d1690be5edc36b056631711055641bf30db65b4832d3e0ba7f019a1aa6"
+        },
+        "moyera-london-training-and-development-1280-60294fb1b03b.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 70942,
+          "sha256": "60294fb1b03ba7fd1e992c282f6327ab12be7e9828a2f5e3019ac1f614827576"
+        },
+        "moyera-london-training-and-development-1280-ef0903e74c41.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 124608,
+          "sha256": "ef0903e74c41e890616ae597a8f81764f87c246604ea9346117516c79d2c0825"
+        },
+        "moyera-london-training-and-development-1600-11570057f826.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 89978,
+          "sha256": "11570057f82619d3dcf78300f2605f35415a678dea981fcce88d270007294a6b"
+        },
+        "moyera-london-training-and-development-1600-3d46a70ee49e.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 169914,
+          "sha256": "3d46a70ee49e25f67362ee2ed99af11bebd8144eb59fdc3f720d218c7ae9efed"
+        }
+      }
+    },
+    {
+      "role": "digital-transformation",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-yankrukov-7794078_fae072cc.webp",
+      "sourceSha256": "93b4cf442182dbf0e4565e63a79739281b5d6778d590b3e04d40b752f16d5b9f",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-digital-transformation-implementation-320-0dc12b1c0338.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 13108,
+          "sha256": "0dc12b1c03381a49b6f42cfeb1ccda35e77f29b7d4320dde410feb13f95ffc37"
+        },
+        "moyera-london-digital-transformation-implementation-320-5e4bd97f5baf.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 16978,
+          "sha256": "5e4bd97f5baf7d8b29542d19f09ef0332358e6136d9350f91a94ec584fc6e4df"
+        },
+        "moyera-london-digital-transformation-implementation-480-336c47033b63.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 21820,
+          "sha256": "336c47033b6350b8a745caa631a1570940cff51de4d588e670221c91a14ba11a"
+        },
+        "moyera-london-digital-transformation-implementation-480-674c122d24fc.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 30432,
+          "sha256": "674c122d24fcfd30301e8dbe915436f073ae1ebfd06f195900c329a1a027e9f1"
+        },
+        "moyera-london-digital-transformation-implementation-640-fb971eed13c1.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 31290,
+          "sha256": "fb971eed13c1a128c16b6afb37936aef0b1b1186cea5a58aafe371919c280062"
+        },
+        "moyera-london-digital-transformation-implementation-640-82a1e1b68bec.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 46619,
+          "sha256": "82a1e1b68bec9636340e4cd2a695a6e8161ec048548e33fed87e73d719b08de4"
+        },
+        "moyera-london-digital-transformation-implementation-768-7c6af9a3c637.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 39086,
+          "sha256": "7c6af9a3c63715f6149c5c96b0968c84b95fbe90b441371d26eb2afe1aed5798"
+        },
+        "moyera-london-digital-transformation-implementation-768-a83e38febf89.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 60261,
+          "sha256": "a83e38febf89e014e30358577f43bc3f1de434aaba18ce399aa7ae39ec30d9aa"
+        },
+        "moyera-london-digital-transformation-implementation-900-48d2c4556404.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 46954,
+          "sha256": "48d2c45564041e9b59967d421827e5e4679b1e24ad964a013c751f45e5f196f2"
+        },
+        "moyera-london-digital-transformation-implementation-900-184863fce811.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 75833,
+          "sha256": "184863fce8110c5057dd9f237eb2230b55f223d25518a6a2b41cecb794875981"
+        },
+        "moyera-london-digital-transformation-implementation-1024-75e1a2d92607.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 54588,
+          "sha256": "75e1a2d92607e9183d23200ac04edb0005dfa61ff29f298e1de18365e0401607"
+        },
+        "moyera-london-digital-transformation-implementation-1024-4f2034d1690b.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 90150,
+          "sha256": "4f2034d1690be5edc36b056631711055641bf30db65b4832d3e0ba7f019a1aa6"
+        },
+        "moyera-london-digital-transformation-implementation-1280-60294fb1b03b.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 70942,
+          "sha256": "60294fb1b03ba7fd1e992c282f6327ab12be7e9828a2f5e3019ac1f614827576"
+        },
+        "moyera-london-digital-transformation-implementation-1280-ef0903e74c41.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 124608,
+          "sha256": "ef0903e74c41e890616ae597a8f81764f87c246604ea9346117516c79d2c0825"
+        },
+        "moyera-london-digital-transformation-implementation-1600-11570057f826.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 89978,
+          "sha256": "11570057f82619d3dcf78300f2605f35415a678dea981fcce88d270007294a6b"
+        },
+        "moyera-london-digital-transformation-implementation-1600-3d46a70ee49e.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 169914,
+          "sha256": "3d46a70ee49e25f67362ee2ed99af11bebd8144eb59fdc3f720d218c7ae9efed"
+        }
+      }
+    },
+    {
+      "role": "ai-strategy-governance",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-theo-decker-5955023_2be6b62a.webp",
+      "sourceSha256": "5f9181ebaa2a2404a4c282e5bd6d5e0488b95d9e707c8b843d8f42dff8499f65",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-ai-strategy-governance-320-beef4b078227.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 7810,
+          "sha256": "beef4b078227fd95888b55ca44cb8af61bb5e9c9af571691cf9e9308ae099f2c"
+        },
+        "moyera-london-ai-strategy-governance-320-ea8a384f043d.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 12491,
+          "sha256": "ea8a384f043d1423937c3ea1fefe03dc36c303c7b6ee7be6efae45390be3edc9"
+        },
+        "moyera-london-ai-strategy-governance-480-fe54abc41b24.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 11758,
+          "sha256": "fe54abc41b24dd03f8eb0b9315fcc03afd84ba26fd7fd33fab859cffe3d53e0b"
+        },
+        "moyera-london-ai-strategy-governance-480-0107539a00a9.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 20990,
+          "sha256": "0107539a00a96c36d50d1b891ce19d53ac6aa16d53fb8d5551eb0220bb173046"
+        },
+        "moyera-london-ai-strategy-governance-640-c18be0aa824c.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 16458,
+          "sha256": "c18be0aa824cf2bb0b6c7aa9ed7f5d4d69284164abd6761964efc4f47c547e7a"
+        },
+        "moyera-london-ai-strategy-governance-640-c592cd0ff9bb.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 31305,
+          "sha256": "c592cd0ff9bb4920dbc67a7b0d6b44feb8448897c3b84ab2447054fa05662ca3"
+        },
+        "moyera-london-ai-strategy-governance-768-47d09246b9a1.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 19796,
+          "sha256": "47d09246b9a133cdfab8268c5d1945064a2ba43018e66883bc69853426ffe0f8"
+        },
+        "moyera-london-ai-strategy-governance-768-812c2bc34d09.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 39756,
+          "sha256": "812c2bc34d099b49d89722cfbe12a120d28cfee761574258fcbe70b2fe90c85f"
+        },
+        "moyera-london-ai-strategy-governance-900-bffb14258641.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 24064,
+          "sha256": "bffb14258641c1a2d6ce5f5962ec71710e3b41194c47cbed9ec7f1743eb8acb2"
+        },
+        "moyera-london-ai-strategy-governance-900-78c9a0153b85.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 49773,
+          "sha256": "78c9a0153b85318ccc31307aa92d6bf970fdd5c1cd51f1fac54439d10f9cffce"
+        },
+        "moyera-london-ai-strategy-governance-1024-71439a19235b.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 28162,
+          "sha256": "71439a19235bf0a90032c4c08ece9aa864d2425827844386ceac5b1483365c69"
+        },
+        "moyera-london-ai-strategy-governance-1024-9a2acca43be9.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 59119,
+          "sha256": "9a2acca43be92e1210fabc1d064431f11d9b147119e9ec66e3d5ec3ed7d352ab"
+        },
+        "moyera-london-ai-strategy-governance-1280-01b588a32560.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 36092,
+          "sha256": "01b588a32560886904a77a902bb34f73d109ff34b1e25d98442121eca230a5a3"
+        },
+        "moyera-london-ai-strategy-governance-1280-537765171d54.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 81711,
+          "sha256": "537765171d5458d06301312ab3b1ad2bf8057a39c6a3f974d9e0d8e8ab562b8b"
+        },
+        "moyera-london-ai-strategy-governance-1600-bc8cdbe93ee2.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 47540,
+          "sha256": "bc8cdbe93ee242bd43500d59f62f8b1acd9206ece0cf89282def7e6fdb315851"
+        },
+        "moyera-london-ai-strategy-governance-1600-78d81de3f1ac.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 112045,
+          "sha256": "78d81de3f1acce499a97034e7d72b9f74968f3b68ff6c37ceee58cae49056926"
+        }
+      }
+    },
+    {
+      "role": "about",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-thatguy-65-21692974-15500150_730d5ce3.webp",
+      "sourceSha256": "9f4b55597bfea36c260b7231c68ed87eb87305d6aead2caef092a0b625b0e6d3",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-about-320-6ec02dfd97ee.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 15178,
+          "sha256": "6ec02dfd97eebe33a3a1784541f443a36fdcb1e0bcb34e1304abb3fdffb16bf8"
+        },
+        "moyera-london-about-320-7514ea6cc5ee.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 17830,
+          "sha256": "7514ea6cc5eee739fe4169ff22c13f4df809ca33b31a2d27fc945e0377c47c29"
+        },
+        "moyera-london-about-480-7fc2a616b725.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 26550,
+          "sha256": "7fc2a616b72582d0385e6cc2be3ad3e3a6a77a20b7cf75d3ce6e32dab1744b6a"
+        },
+        "moyera-london-about-480-29b34a0d13c5.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 33246,
+          "sha256": "29b34a0d13c5773e0eff0fd009b435033ad5aba54c5b584ed1c0823546f7a3c3"
+        },
+        "moyera-london-about-640-dace49d91216.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 41142,
+          "sha256": "dace49d91216decb6aacce23c6b970d3ce23e6c43852835d79382d5d42c0f279"
+        },
+        "moyera-london-about-640-5b1d2ec435aa.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 53571,
+          "sha256": "5b1d2ec435aa59e340d05a3118f081d08f7e3346ff3eeaa5a21ce0ee6549c268"
+        },
+        "moyera-london-about-768-696e59213efd.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 53440,
+          "sha256": "696e59213efd6c90e0875f7c0c9b5e1fc4f9c3f8c0a8287ba329fb3acf36f779"
+        },
+        "moyera-london-about-768-5b3b1c3543a1.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 71393,
+          "sha256": "5b3b1c3543a192ce0f06ec35ed8f9bc7c8caf0f877a7e3e08bcae432f4dc08fd"
+        },
+        "moyera-london-about-900-604f5000ea3d.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 67774,
+          "sha256": "604f5000ea3d733047bb1440481359528d0a633c6f0bc57c258e9136cd499282"
+        },
+        "moyera-london-about-900-d3a5984fc432.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 92556,
+          "sha256": "d3a5984fc432c32df6befef9624c23aac4c0bbb15f0a3790b7c1f10a89572ed0"
+        },
+        "moyera-london-about-1024-a0921a1d0b47.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 80800,
+          "sha256": "a0921a1d0b47f723a58ee0df015303e26cf4fc0f21bdcfdf99bbdbdba2ed0c51"
+        },
+        "moyera-london-about-1024-a29f7a7df60a.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 113553,
+          "sha256": "a29f7a7df60a15549419dee036c0188262af77ec20e45aa4cc34fd99b7f01d9d"
+        },
+        "moyera-london-about-1280-456f30e1438c.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 106982,
+          "sha256": "456f30e1438cd097fbcc0c6aea8c2f1240db8a2521ba65b861e2d5d5922c7025"
+        },
+        "moyera-london-about-1280-5c377b509e28.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 159924,
+          "sha256": "5c377b509e289ae3d196a028dfa53412c690d152223380b80aedcb6d4a52c4e4"
+        },
+        "moyera-london-about-1600-373ebed406f3.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 139556,
+          "sha256": "373ebed406f319bc80699f99d9b7eb4b20e0fd984ae08a34ed7a76004c6a2317"
+        },
+        "moyera-london-about-1600-830fb305c6de.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 223135,
+          "sha256": "830fb305c6defe138a089a6d4b020b46035e87c57c295687b065908ca16f7ee2"
+        },
+        "moyera-london-about-2048-381cc406023c.webp": {
+          "width": 2048,
+          "height": 1365,
+          "format": "WEBP",
+          "bytes": 184684,
+          "sha256": "381cc406023c39732a6a6f213881e2dd22bafbb9caefbec10470ca5d7583c4dc"
+        },
+        "moyera-london-about-2048-bdbe9f82350a.jpg": {
+          "width": 2048,
+          "height": 1365,
+          "format": "JPEG",
+          "bytes": 319529,
+          "sha256": "bdbe9f82350a9858a03d1fb82240a30ae7843cd5f074f44acbada71f6299be3e"
+        }
+      }
+    },
+    {
+      "role": "mission",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/diego-ph-fIq0tET6llw-unsplash_47c18f7d.webp",
+      "sourceSha256": "30f19e61246c2166cccd632aa74773869c4de3e0f280bc4c9f4566033741d47b",
+      "sourceWidth": 1638,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-mission-320-21d68c1cf4ec.webp": {
+          "width": 320,
+          "height": 400,
+          "format": "WEBP",
+          "bytes": 4316,
+          "sha256": "21d68c1cf4ec66e73bac6bc02acc69bb41b97ac294be50bf2bf7c8a32eebd4f4"
+        },
+        "moyera-london-mission-320-afcac521b374.jpg": {
+          "width": 320,
+          "height": 400,
+          "format": "JPEG",
+          "bytes": 8488,
+          "sha256": "afcac521b374f4dd0b1b770ef0237c268ecb7fdcdfdc0c01e539983b52894638"
+        },
+        "moyera-london-mission-480-a67803edd647.webp": {
+          "width": 480,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 6856,
+          "sha256": "a67803edd647c9774c8b4d20d5945ae187a24e6333a4023a113e7a046cd78537"
+        },
+        "moyera-london-mission-480-cb570fc2ca39.jpg": {
+          "width": 480,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 14305,
+          "sha256": "cb570fc2ca39bda4f62145775f546b7936e3887708295eb4eeabd4fe3a26e204"
+        },
+        "moyera-london-mission-640-a404223a7ae8.webp": {
+          "width": 640,
+          "height": 800,
+          "format": "WEBP",
+          "bytes": 9778,
+          "sha256": "a404223a7ae88c9aa717a211e6d8b584570e9091dce4968f3d855b254cdfbe6f"
+        },
+        "moyera-london-mission-640-ce1902de2b57.jpg": {
+          "width": 640,
+          "height": 800,
+          "format": "JPEG",
+          "bytes": 21010,
+          "sha256": "ce1902de2b57da19971b51cf49acc57e82372a4f5d36e6bb84a644f612c7e6c2"
+        },
+        "moyera-london-mission-768-95ba178ef70f.webp": {
+          "width": 768,
+          "height": 960,
+          "format": "WEBP",
+          "bytes": 12426,
+          "sha256": "95ba178ef70fc4650a281a5fc408698d60a4bbe72cbb970f941e7cad9872a5a9"
+        },
+        "moyera-london-mission-768-f2acb2b96b10.jpg": {
+          "width": 768,
+          "height": 960,
+          "format": "JPEG",
+          "bytes": 27138,
+          "sha256": "f2acb2b96b104cc87ce320c6e7b53b7063a50b28e1975988bc4a5a859803b8dd"
+        },
+        "moyera-london-mission-900-5ab563725738.webp": {
+          "width": 900,
+          "height": 1125,
+          "format": "WEBP",
+          "bytes": 15496,
+          "sha256": "5ab563725738892cc267933ef3e5a830c81dbfe20094a4ac461445253b823fcd"
+        },
+        "moyera-london-mission-900-337a9fc367ff.jpg": {
+          "width": 900,
+          "height": 1125,
+          "format": "JPEG",
+          "bytes": 34464,
+          "sha256": "337a9fc367ff693a67a5525f5260de2178e06efc9e7498a7bdbed144774e7de7"
+        },
+        "moyera-london-mission-1024-07e38b70ea04.webp": {
+          "width": 1024,
+          "height": 1280,
+          "format": "WEBP",
+          "bytes": 18210,
+          "sha256": "07e38b70ea048038323a587bf3514df69ba4e3013ac173b4d2817e5b504ed4e4"
+        },
+        "moyera-london-mission-1024-855545662c9f.jpg": {
+          "width": 1024,
+          "height": 1280,
+          "format": "JPEG",
+          "bytes": 41720,
+          "sha256": "855545662c9ff0489e8b18a53ae27ea4295b2c5208a753f3cc3c4680f5021038"
+        },
+        "moyera-london-mission-1280-0e4cc5848697.webp": {
+          "width": 1280,
+          "height": 1600,
+          "format": "WEBP",
+          "bytes": 24392,
+          "sha256": "0e4cc58486972c2843c8d4e117704df109aa9d45733d8ef04f6ae60aa07d5da0"
+        },
+        "moyera-london-mission-1280-70060638f531.jpg": {
+          "width": 1280,
+          "height": 1600,
+          "format": "JPEG",
+          "bytes": 58029,
+          "sha256": "70060638f531c73a63843368a0ff4413f103281e03e119fa14bc8948ed42b74f"
+        },
+        "moyera-london-mission-1600-dfdf3d67af3e.webp": {
+          "width": 1600,
+          "height": 2000,
+          "format": "WEBP",
+          "bytes": 33708,
+          "sha256": "dfdf3d67af3e13b3869a889691950f0b5e0a9ff9bed81ede95848a71fec228b0"
+        },
+        "moyera-london-mission-1600-dd8f4a1d1eef.jpg": {
+          "width": 1600,
+          "height": 2000,
+          "format": "JPEG",
+          "bytes": 81006,
+          "sha256": "dd8f4a1d1eefcd43c2ec9e2c5a7e8bf15ecf4e5a15ac54effc7945a470bd83ed"
+        }
+      }
+    },
+    {
+      "role": "vision",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/ben-white-gEKMstKfZ6w-unsplash_8170586f.webp",
+      "sourceSha256": "6d927930716b25c0cc8c043ae7e286e167c19a2341a89cb1d3f301f6a9015168",
+      "sourceWidth": 2048,
+      "sourceHeight": 1367,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-vision-320-2d42e8cb1f2b.webp": {
+          "width": 320,
+          "height": 214,
+          "format": "WEBP",
+          "bytes": 4940,
+          "sha256": "2d42e8cb1f2bc4e0caa2e817e59dcd8f96f52caf809c0a74bd9a92f2c178bdf7"
+        },
+        "moyera-london-vision-320-8a146dd744d1.jpg": {
+          "width": 320,
+          "height": 214,
+          "format": "JPEG",
+          "bytes": 8154,
+          "sha256": "8a146dd744d139924056d3f06b893f53306a29be69416e8075b2a37e5a4458b5"
+        },
+        "moyera-london-vision-480-33020a1d37f1.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 7988,
+          "sha256": "33020a1d37f1bcddedf84762282f92082d2f78c1b3d5a0901241bd0795fc5538"
+        },
+        "moyera-london-vision-480-9b2d835b80cb.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 13783,
+          "sha256": "9b2d835b80cbe75dfeac3727a595d9fd4f69b2dc831556bb05e71d236122148f"
+        },
+        "moyera-london-vision-640-fd23716a274e.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 11730,
+          "sha256": "fd23716a274ec0a405f7a68bb3ce9cc43da2dadd4b8c4574c6d136923210174b"
+        },
+        "moyera-london-vision-640-c083895418b3.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 20930,
+          "sha256": "c083895418b378b44b3fd75eaf89441d6c50af7233df4c3b1c656ba1075bd795"
+        },
+        "moyera-london-vision-768-d1563245fd5a.webp": {
+          "width": 768,
+          "height": 513,
+          "format": "WEBP",
+          "bytes": 15190,
+          "sha256": "d1563245fd5acae261161f5494fe432bcaf035fa015c41b6998982f068b66202"
+        },
+        "moyera-london-vision-768-de1d84dbf8fb.jpg": {
+          "width": 768,
+          "height": 513,
+          "format": "JPEG",
+          "bytes": 27711,
+          "sha256": "de1d84dbf8fb09782204fddb189d0e8638bd267bd3d728b2f5ae092cb1f12313"
+        },
+        "moyera-london-vision-900-fb4db5c7999b.webp": {
+          "width": 900,
+          "height": 601,
+          "format": "WEBP",
+          "bytes": 18808,
+          "sha256": "fb4db5c7999bf24fe00e70db4969b881ba5faab8a3573cd367a3fbdfc5160324"
+        },
+        "moyera-london-vision-900-d92796f73ef3.jpg": {
+          "width": 900,
+          "height": 601,
+          "format": "JPEG",
+          "bytes": 34962,
+          "sha256": "d92796f73ef3cfba774fd84b0a155af3761fe96b0c8da103a660fdaa0547a52e"
+        },
+        "moyera-london-vision-1024-c865e7a12d26.webp": {
+          "width": 1024,
+          "height": 684,
+          "format": "WEBP",
+          "bytes": 22852,
+          "sha256": "c865e7a12d267fed8081ff3efcaa6eebefd504063c871076acff77a4440bbfff"
+        },
+        "moyera-london-vision-1024-29a24bcf855b.jpg": {
+          "width": 1024,
+          "height": 684,
+          "format": "JPEG",
+          "bytes": 41309,
+          "sha256": "29a24bcf855be362cc71b4a5a69e914c011bcb8b55652601bc2aa8a1ee6968c9"
+        },
+        "moyera-london-vision-1280-0f265ebdcf1e.webp": {
+          "width": 1280,
+          "height": 854,
+          "format": "WEBP",
+          "bytes": 30088,
+          "sha256": "0f265ebdcf1e8d45c729b9e8a82d4324cff80618a087735db9d1673dee272664"
+        },
+        "moyera-london-vision-1280-a44b9c614703.jpg": {
+          "width": 1280,
+          "height": 854,
+          "format": "JPEG",
+          "bytes": 59474,
+          "sha256": "a44b9c614703bba873d62e4843dcfc20ed0204cbf7dd5230af5391cd5c7ce176"
+        },
+        "moyera-london-vision-1600-4ab75087826e.webp": {
+          "width": 1600,
+          "height": 1068,
+          "format": "WEBP",
+          "bytes": 40700,
+          "sha256": "4ab75087826ebb5d1dfc1bd6f5d5bb8b1136eac6500deb5b9285eb49ecf457a4"
+        },
+        "moyera-london-vision-1600-8b0008d8b583.jpg": {
+          "width": 1600,
+          "height": 1068,
+          "format": "JPEG",
+          "bytes": 83217,
+          "sha256": "8b0008d8b58376e10e4b96e6a6371e88a7e67d121489416bcc679c7f9a5f7469"
+        }
+      }
+    },
+    {
+      "role": "insights",
+      "sourceFile": "/home/ubuntu/upload/pexels-sora-shimazaki-5668762.webp",
+      "sourceSha256": "d7869cba039112f783f9eff8071fa025a58216ff04f2d93eecbe64d7f4b5d0e2",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-insights-320-c938ccebcc84.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 7106,
+          "sha256": "c938ccebcc84e661abaa9d4bb4c462b21167fc36a48f36ab5f5813c74fbad8a2"
+        },
+        "moyera-london-insights-320-5d4928575f4d.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 11369,
+          "sha256": "5d4928575f4dcde89accc9f597b13d228153d1011e2ef8db42abc653485ebf74"
+        },
+        "moyera-london-insights-480-b38254fe40e7.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 11254,
+          "sha256": "b38254fe40e77508d644cd6e67524efa455fc2e737dcfcdd18cbe93e81bace5c"
+        },
+        "moyera-london-insights-480-74fd614e38de.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 19288,
+          "sha256": "74fd614e38deca4ddb64c3fc3024af9680b8a7ee7db71cdd5bae290cb8e93926"
+        },
+        "moyera-london-insights-640-782964d8b8ab.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 15690,
+          "sha256": "782964d8b8ab19150829736a4979c850a9c28829f50b0c4b670ccdcc4b1fc589"
+        },
+        "moyera-london-insights-640-1ea396cfb3d7.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 28675,
+          "sha256": "1ea396cfb3d7900c1a575b81ded39143a7776ace4cad44d0ac01184ca0b92892"
+        },
+        "moyera-london-insights-768-faf965eab634.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 18978,
+          "sha256": "faf965eab634bae8ca8914cec9408f13e9a5207818b97c137be03c2d2d6706e8"
+        },
+        "moyera-london-insights-768-cf613c96c215.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 36712,
+          "sha256": "cf613c96c215dff6107137d0e041622e2a7533a3796ca9589d3811e6eaf2928d"
+        },
+        "moyera-london-insights-900-955e26b2ceaa.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 23618,
+          "sha256": "955e26b2ceaa5ff9f34ed53db792869d38c72b34e059f45b842c2bf32126e851"
+        },
+        "moyera-london-insights-900-5ca406481110.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 46005,
+          "sha256": "5ca406481110973fc32798920fd3c051fa4de98883ce75dc79465d3b9ae8ea1a"
+        },
+        "moyera-london-insights-1024-4f6d8489335a.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 27058,
+          "sha256": "4f6d8489335a2ee9d2befdada010dd4f72104aee729c965473771dad6ad917b7"
+        },
+        "moyera-london-insights-1024-d22f8293afca.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 54335,
+          "sha256": "d22f8293afca540809f11f0ebbfd8f5ad11c6381aa117d7845933e1ec5abc25a"
+        },
+        "moyera-london-insights-1280-be92a18f9cb7.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 35740,
+          "sha256": "be92a18f9cb78691a6e64aaec2928f2d69e1fd13259702f0c49c71c39ff9bb91"
+        },
+        "moyera-london-insights-1280-63de3d7e90f2.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 76589,
+          "sha256": "63de3d7e90f20aa8e6b3c7753285b2e6e3dc313850de0626c34358dea6fb92bd"
+        },
+        "moyera-london-insights-1600-842082b821a2.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 46956,
+          "sha256": "842082b821a28946078d6ea5281fa53c1ef5615849ce4c8b27d8dad444ddd941"
+        },
+        "moyera-london-insights-1600-9906e0a6e57c.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 105581,
+          "sha256": "9906e0a6e57c8de08866f233147e23f581f8280cede18397112a4c3f461725f7"
+        },
+        "moyera-london-insights-2048-b82e88869a29.webp": {
+          "width": 2048,
+          "height": 1365,
+          "format": "WEBP",
+          "bytes": 66230,
+          "sha256": "b82e88869a2950065db92b0dac0ed80e5cdadcf352852ed236a55aed0226124d"
+        },
+        "moyera-london-insights-2048-b441e774ed2c.jpg": {
+          "width": 2048,
+          "height": 1365,
+          "format": "JPEG",
+          "bytes": 146291,
+          "sha256": "b441e774ed2c5d3583db69435867fb801fbfb12a1a7cb12f1bca61dbc2c6297a"
+        }
+      }
+    },
+    {
+      "role": "insights-ai-governance",
+      "sourceFile": "/home/ubuntu/upload/pexels-sora-shimazaki-5668762.webp",
+      "sourceSha256": "d7869cba039112f783f9eff8071fa025a58216ff04f2d93eecbe64d7f4b5d0e2",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-insights-ai-governance-320-c938ccebcc84.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 7106,
+          "sha256": "c938ccebcc84e661abaa9d4bb4c462b21167fc36a48f36ab5f5813c74fbad8a2"
+        },
+        "moyera-london-insights-ai-governance-320-5d4928575f4d.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 11369,
+          "sha256": "5d4928575f4dcde89accc9f597b13d228153d1011e2ef8db42abc653485ebf74"
+        },
+        "moyera-london-insights-ai-governance-480-b38254fe40e7.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 11254,
+          "sha256": "b38254fe40e77508d644cd6e67524efa455fc2e737dcfcdd18cbe93e81bace5c"
+        },
+        "moyera-london-insights-ai-governance-480-74fd614e38de.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 19288,
+          "sha256": "74fd614e38deca4ddb64c3fc3024af9680b8a7ee7db71cdd5bae290cb8e93926"
+        },
+        "moyera-london-insights-ai-governance-640-782964d8b8ab.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 15690,
+          "sha256": "782964d8b8ab19150829736a4979c850a9c28829f50b0c4b670ccdcc4b1fc589"
+        },
+        "moyera-london-insights-ai-governance-640-1ea396cfb3d7.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 28675,
+          "sha256": "1ea396cfb3d7900c1a575b81ded39143a7776ace4cad44d0ac01184ca0b92892"
+        },
+        "moyera-london-insights-ai-governance-768-faf965eab634.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 18978,
+          "sha256": "faf965eab634bae8ca8914cec9408f13e9a5207818b97c137be03c2d2d6706e8"
+        },
+        "moyera-london-insights-ai-governance-768-cf613c96c215.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 36712,
+          "sha256": "cf613c96c215dff6107137d0e041622e2a7533a3796ca9589d3811e6eaf2928d"
+        },
+        "moyera-london-insights-ai-governance-900-955e26b2ceaa.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 23618,
+          "sha256": "955e26b2ceaa5ff9f34ed53db792869d38c72b34e059f45b842c2bf32126e851"
+        },
+        "moyera-london-insights-ai-governance-900-5ca406481110.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 46005,
+          "sha256": "5ca406481110973fc32798920fd3c051fa4de98883ce75dc79465d3b9ae8ea1a"
+        },
+        "moyera-london-insights-ai-governance-1024-4f6d8489335a.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 27058,
+          "sha256": "4f6d8489335a2ee9d2befdada010dd4f72104aee729c965473771dad6ad917b7"
+        },
+        "moyera-london-insights-ai-governance-1024-d22f8293afca.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 54335,
+          "sha256": "d22f8293afca540809f11f0ebbfd8f5ad11c6381aa117d7845933e1ec5abc25a"
+        },
+        "moyera-london-insights-ai-governance-1280-be92a18f9cb7.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 35740,
+          "sha256": "be92a18f9cb78691a6e64aaec2928f2d69e1fd13259702f0c49c71c39ff9bb91"
+        },
+        "moyera-london-insights-ai-governance-1280-63de3d7e90f2.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 76589,
+          "sha256": "63de3d7e90f20aa8e6b3c7753285b2e6e3dc313850de0626c34358dea6fb92bd"
+        },
+        "moyera-london-insights-ai-governance-1600-842082b821a2.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 46956,
+          "sha256": "842082b821a28946078d6ea5281fa53c1ef5615849ce4c8b27d8dad444ddd941"
+        },
+        "moyera-london-insights-ai-governance-1600-9906e0a6e57c.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 105581,
+          "sha256": "9906e0a6e57c8de08866f233147e23f581f8280cede18397112a4c3f461725f7"
+        }
+      }
+    },
+    {
+      "role": "insights-change-adoption",
+      "sourceFile": "/home/ubuntu/moyera/public/images/sources/moyera-london-insights-change-adoption-source.png",
+      "sourceSha256": "84adbe04fc74bc4911f5732870e84d56c57f6b8d0dcc0960bfb7203c77cf7815",
+      "sourceWidth": 1124,
+      "sourceHeight": 700,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-insights-change-adoption-320-3e1f984e7aca.webp": {
+          "width": 320,
+          "height": 199,
+          "format": "WEBP",
+          "bytes": 4404,
+          "sha256": "3e1f984e7aca9ea5321adbdfd4147879f426568387ba2f9f00ce402e6601205d"
+        },
+        "moyera-london-insights-change-adoption-320-d0011500c7d4.jpg": {
+          "width": 320,
+          "height": 199,
+          "format": "JPEG",
+          "bytes": 8418,
+          "sha256": "d0011500c7d4a11b1e4a3c5f740772e09e62c9922d8685f71fa6b29cf1aadd25"
+        },
+        "moyera-london-insights-change-adoption-480-f9201ceb8b23.webp": {
+          "width": 480,
+          "height": 299,
+          "format": "WEBP",
+          "bytes": 10220,
+          "sha256": "f9201ceb8b23983b252d6705fb830a63d98f520f8c9a3e64d4b4261352ae1192"
+        },
+        "moyera-london-insights-change-adoption-480-6648774458c2.jpg": {
+          "width": 480,
+          "height": 299,
+          "format": "JPEG",
+          "bytes": 17598,
+          "sha256": "6648774458c2d089d16355a9aecee73ab8d3982dfd1e9daf70da5fd12977600a"
+        },
+        "moyera-london-insights-change-adoption-640-5e0d1485567d.webp": {
+          "width": 640,
+          "height": 399,
+          "format": "WEBP",
+          "bytes": 19500,
+          "sha256": "5e0d1485567d464d2b8418424249008a40a7c5ceea50bfc264cbce94aa666bbd"
+        },
+        "moyera-london-insights-change-adoption-640-cd2a761aeebc.jpg": {
+          "width": 640,
+          "height": 399,
+          "format": "JPEG",
+          "bytes": 31011,
+          "sha256": "cd2a761aeebc86d8f4268890ab0103ae62e2b8e1ebe4a96f6b08250a281060df"
+        },
+        "moyera-london-insights-change-adoption-768-c000f512b07d.webp": {
+          "width": 768,
+          "height": 478,
+          "format": "WEBP",
+          "bytes": 29166,
+          "sha256": "c000f512b07d74579a3680bf220cdbfcf3dd1c6eb3fded0d14ed9edfd0e9b541"
+        },
+        "moyera-london-insights-change-adoption-768-5a956bc9b5ac.jpg": {
+          "width": 768,
+          "height": 478,
+          "format": "JPEG",
+          "bytes": 44654,
+          "sha256": "5a956bc9b5ac3bc522c7763b3640bbfb5276bfa28de794f974f99619993665b4"
+        },
+        "moyera-london-insights-change-adoption-900-0ae67b799eb2.webp": {
+          "width": 900,
+          "height": 560,
+          "format": "WEBP",
+          "bytes": 40316,
+          "sha256": "0ae67b799eb2904bf09f40451cccec91de682a838ca2bd4de99921f3c24fdd45"
+        },
+        "moyera-london-insights-change-adoption-900-4374cf75125d.jpg": {
+          "width": 900,
+          "height": 560,
+          "format": "JPEG",
+          "bytes": 61395,
+          "sha256": "4374cf75125d59591f10f37b123949aae876f659eb1d34df17ef0e20fdeed5b7"
+        },
+        "moyera-london-insights-change-adoption-1024-bd950f012c95.webp": {
+          "width": 1024,
+          "height": 638,
+          "format": "WEBP",
+          "bytes": 51740,
+          "sha256": "bd950f012c959e9e943d82612d4d3f1adb991a2559ad5036b01f4b02c1139193"
+        },
+        "moyera-london-insights-change-adoption-1024-4218adaecc74.jpg": {
+          "width": 1024,
+          "height": 638,
+          "format": "JPEG",
+          "bytes": 79318,
+          "sha256": "4218adaecc74f9b47558caed0ca3a39e7d3996ebb5724a08080e4ee8052101f4"
+        },
+        "moyera-london-insights-change-adoption-1124-0a9fc4c742f4.webp": {
+          "width": 1124,
+          "height": 700,
+          "format": "WEBP",
+          "bytes": 64478,
+          "sha256": "0a9fc4c742f4e4883a819006ef66036d849362164bfb8d385320fa130966e8a0"
+        },
+        "moyera-london-insights-change-adoption-1124-cce39db9df9e.jpg": {
+          "width": 1124,
+          "height": 700,
+          "format": "JPEG",
+          "bytes": 95635,
+          "sha256": "cce39db9df9e240f8f520044644e20e198a51e6d17bf51c4b8f6928a91700958"
+        }
+      }
+    },
+    {
+      "role": "founder",
+      "sourceFile": "/home/ubuntu/upload/ChatGPTImageNov17,2026at02_01_51PM.png",
+      "sourceSha256": "06d9ae1acb61b7c63f111bee814e6a16331649d7dba54e62f7a1aaf64286a7e7",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "quality": 80,
+      "maxWidth": 1000,
+      "outputs": {
+        "moyera-london-stephane-forbes-founder-320-0848f0630453.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 8548,
+          "sha256": "0848f0630453711daae7e607209ceb7ad1d555b02f204db47343754135b3217d"
+        },
+        "moyera-london-stephane-forbes-founder-320-93e39d59a154.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 12986,
+          "sha256": "93e39d59a1545473c4c5fb862d73fca60e55df88434caea8561e9f711c772eed"
+        },
+        "moyera-london-stephane-forbes-founder-480-3da2d5380b22.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 15636,
+          "sha256": "3da2d5380b2239f2aeab5e60a68472c526ba7204ab605d361fd2bc586062ae5f"
+        },
+        "moyera-london-stephane-forbes-founder-480-7cdaaf047ec6.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 24348,
+          "sha256": "7cdaaf047ec615cf0ba8fdfdfd69b126de85c779389d0ed722fd1956d6d393b7"
+        },
+        "moyera-london-stephane-forbes-founder-640-d113af24ab4b.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 22854,
+          "sha256": "d113af24ab4bf4a32b62f3e3af6e58ee9644f91ef55283699f4ab1d54598f77b"
+        },
+        "moyera-london-stephane-forbes-founder-640-1415dd07ef8c.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 38447,
+          "sha256": "1415dd07ef8c0a72b90b92b111e854a6ab46865771953128cc0ecd58536cbb46"
+        },
+        "moyera-london-stephane-forbes-founder-768-15d178dd947b.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 28922,
+          "sha256": "15d178dd947b5a8cd5ee90da12dc441593e9e6342e57691052837a69fed6764e"
+        },
+        "moyera-london-stephane-forbes-founder-768-aac899d39a0e.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 50729,
+          "sha256": "aac899d39a0ec39852120c9ef64b7d1b02a379ec116a97fec39a130eb1b34590"
+        },
+        "moyera-london-stephane-forbes-founder-900-b317e100befe.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 36702,
+          "sha256": "b317e100befe74b535d682d10465f18ea09c15c572e7ec4cf6d80336df298de7"
+        },
+        "moyera-london-stephane-forbes-founder-900-57e0252f93f8.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 65032,
+          "sha256": "57e0252f93f86139d7d8048b4ff89d1a289c4052285139866da4f600834d7465"
+        },
+        "moyera-london-stephane-forbes-founder-1000-03c6f63bc517.webp": {
+          "width": 1000,
+          "height": 667,
+          "format": "WEBP",
+          "bytes": 41658,
+          "sha256": "03c6f63bc517c8990c479a88555ecf8c95d5034c9582f710c77fa11ae244fa26"
+        },
+        "moyera-london-stephane-forbes-founder-1000-30b17633633c.jpg": {
+          "width": 1000,
+          "height": 667,
+          "format": "JPEG",
+          "bytes": 75875,
+          "sha256": "30b17633633ce453bfc08797b0380517b59a0ff66b5171abcc496b4af81daf15"
+        }
+      }
+    },
+    {
+      "role": "marble",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-didsss-6404196_85041911.webp",
+      "sourceSha256": "e5e3a10a57e7550d0178f29ded969cc1ecbdf3394ff0a9f9dea50d2751d4c64b",
+      "sourceWidth": 2048,
+      "sourceHeight": 1365,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-marble-texture-320-57e969b45fe7.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 8610,
+          "sha256": "57e969b45fe7c9298dc79ae4ca97750effd2f526c9fb6d7edf1b19a8dd15b00f"
+        },
+        "moyera-london-marble-texture-320-1511132a2adc.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 13624,
+          "sha256": "1511132a2adc93ff1d44905edff5206903e579e15664a96d11613b64b802aa7f"
+        },
+        "moyera-london-marble-texture-480-9d649735d0aa.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 13700,
+          "sha256": "9d649735d0aa8503a3f7d36c6a43a983cb22bdae07e6f67cbb2be5993935e096"
+        },
+        "moyera-london-marble-texture-480-cd351987e123.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 24082,
+          "sha256": "cd351987e123a1bc1e6e81a9bec83681f6ad5cea09dfe5c053c4c76763b6f3ed"
+        },
+        "moyera-london-marble-texture-640-834a6c64c085.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 19506,
+          "sha256": "834a6c64c085f1e8098e51b29ace0a6b5de7450a7eed26df83c29eb503ae5083"
+        },
+        "moyera-london-marble-texture-640-1f010155ff7a.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 36392,
+          "sha256": "1f010155ff7a615a02aba9657624f48a1f57487e21d86a1294db7e8edd3a2637"
+        },
+        "moyera-london-marble-texture-768-783531c5c46c.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 23774,
+          "sha256": "783531c5c46ccfc9079779c5f0fe8d23015c3a6d23c52187e2db904caec2ee3f"
+        },
+        "moyera-london-marble-texture-768-16f70035a0be.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 46932,
+          "sha256": "16f70035a0be22bca933e1f904a5293a1b834fd5217dd7fbabeb6ef643c6518f"
+        },
+        "moyera-london-marble-texture-900-5cd1d06c13fd.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 29220,
+          "sha256": "5cd1d06c13fdbd3ca51bc75a500f9c1e92fb07fa91145532a79cd03adb5e35ab"
+        },
+        "moyera-london-marble-texture-900-3d2731d022dd.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 59134,
+          "sha256": "3d2731d022dd3e7b0645a660d69c00b576fb3fbad7751562b4fd2c1d8aa566cc"
+        },
+        "moyera-london-marble-texture-1024-1d30cccc19e3.webp": {
+          "width": 1024,
+          "height": 682,
+          "format": "WEBP",
+          "bytes": 33738,
+          "sha256": "1d30cccc19e31c4c46d3d95fdb9dd248cb35318b0d61e8a4cd4595ac3dc3988e"
+        },
+        "moyera-london-marble-texture-1024-3e335509a43f.jpg": {
+          "width": 1024,
+          "height": 682,
+          "format": "JPEG",
+          "bytes": 71213,
+          "sha256": "3e335509a43f45dd524a833ab3eeabddb4fb0f0c6439dd7bcaac1b78c678377d"
+        },
+        "moyera-london-marble-texture-1280-dddad1849f8b.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 45194,
+          "sha256": "dddad1849f8bc0974f6d0776d018a944096971238bd07654a75af718b884d321"
+        },
+        "moyera-london-marble-texture-1280-75947578b1cb.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 97182,
+          "sha256": "75947578b1cbcfd1f39d4f823570df0722521422ade6953d56fd3904c5b52605"
+        },
+        "moyera-london-marble-texture-1600-94beb627b6fb.webp": {
+          "width": 1600,
+          "height": 1066,
+          "format": "WEBP",
+          "bytes": 58628,
+          "sha256": "94beb627b6fb4acdd17093a5163fdfd5b1734c31fbd4b082a1caf7e74b90789d"
+        },
+        "moyera-london-marble-texture-1600-92eead33636f.jpg": {
+          "width": 1600,
+          "height": 1066,
+          "format": "JPEG",
+          "bytes": 132747,
+          "sha256": "92eead33636fe444649da0e83a7109b510b15cd61d5dae2053868528fa7639ec"
+        },
+        "moyera-london-marble-texture-2048-b3a5ba2f0fb0.webp": {
+          "width": 2048,
+          "height": 1365,
+          "format": "WEBP",
+          "bytes": 77274,
+          "sha256": "b3a5ba2f0fb032f009519408b33dd5c6e30d381d60015c17460fec13b978586e"
+        },
+        "moyera-london-marble-texture-2048-32a2535e03db.jpg": {
+          "width": 2048,
+          "height": 1365,
+          "format": "JPEG",
+          "bytes": 188138,
+          "sha256": "32a2535e03dbdeafcebbc963a436285e5961821edbc0fd76b507272be1333828"
+        }
+      }
+    },
+    {
+      "role": "brushstroke",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/pexels-mrish_marina_alekseevna-20195869-7057418_12e05ae2.webp",
+      "sourceSha256": "0e2d1a75419feeccc032b4ce2d0ce059207017bdd17a96ca4ff2d58c7a80b2b1",
+      "sourceWidth": 1326,
+      "sourceHeight": 2048,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-brushstroke-texture-320-49395273fcec.webp": {
+          "width": 320,
+          "height": 494,
+          "format": "WEBP",
+          "bytes": 33834,
+          "sha256": "49395273fcec9552c69ebff77d887db26c59baecfd54e57d40446b9e27a5abb9"
+        },
+        "moyera-london-brushstroke-texture-320-663b91b03819.jpg": {
+          "width": 320,
+          "height": 494,
+          "format": "JPEG",
+          "bytes": 38481,
+          "sha256": "663b91b038198b8e8e8cf37b89be1711c123ccbb3639208a93f6b75698325bec"
+        },
+        "moyera-london-brushstroke-texture-480-fea9097d207a.webp": {
+          "width": 480,
+          "height": 741,
+          "format": "WEBP",
+          "bytes": 71544,
+          "sha256": "fea9097d207a160e8995d00c57aacd340b806a866853bf83c86d07342b0fe0a8"
+        },
+        "moyera-london-brushstroke-texture-480-915892c838af.jpg": {
+          "width": 480,
+          "height": 741,
+          "format": "JPEG",
+          "bytes": 83012,
+          "sha256": "915892c838af6029053bbe390b50dac9ef1c27d503c4da023b635f1c14e2e3c8"
+        },
+        "moyera-london-brushstroke-texture-640-a2db0573bc40.webp": {
+          "width": 640,
+          "height": 988,
+          "format": "WEBP",
+          "bytes": 122002,
+          "sha256": "a2db0573bc409fcc47590b3cf0551b733a70c14a6838a5d92684f963cf23ab41"
+        },
+        "moyera-london-brushstroke-texture-640-d077be02ba48.jpg": {
+          "width": 640,
+          "height": 988,
+          "format": "JPEG",
+          "bytes": 141634,
+          "sha256": "d077be02ba48b7b3949ad4f809dd9bebe82aeb0a7f4aedadbf8bed3be8855608"
+        },
+        "moyera-london-brushstroke-texture-768-338630df3b09.webp": {
+          "width": 768,
+          "height": 1186,
+          "format": "WEBP",
+          "bytes": 166726,
+          "sha256": "338630df3b09a2de212e93a525bef75c471165001987f3ce44432873d6590795"
+        },
+        "moyera-london-brushstroke-texture-768-67ef37852e3c.jpg": {
+          "width": 768,
+          "height": 1186,
+          "format": "JPEG",
+          "bytes": 198287,
+          "sha256": "67ef37852e3c97f7547f88abda95d9723ced50d57d5b517a06ee1144d8dfed69"
+        },
+        "moyera-london-brushstroke-texture-900-fe8ec300c4e9.webp": {
+          "width": 900,
+          "height": 1390,
+          "format": "WEBP",
+          "bytes": 216268,
+          "sha256": "fe8ec300c4e90041d8bbd4bcc3eefa9030231e4c158d935f4e19387fd29b3f4f"
+        },
+        "moyera-london-brushstroke-texture-900-506eb9278f22.jpg": {
+          "width": 900,
+          "height": 1390,
+          "format": "JPEG",
+          "bytes": 264240,
+          "sha256": "506eb9278f225118fa4e571223b8f18a40a5eac0a4b1ff0ad943b0ba964c397a"
+        },
+        "moyera-london-brushstroke-texture-1024-c415ecdf6a4f.webp": {
+          "width": 1024,
+          "height": 1582,
+          "format": "WEBP",
+          "bytes": 263626,
+          "sha256": "c415ecdf6a4f9f505cffa723f9133fb14b4df8a855aee8816dca0dd46fc2d9bb"
+        },
+        "moyera-london-brushstroke-texture-1024-1726028025d1.jpg": {
+          "width": 1024,
+          "height": 1582,
+          "format": "JPEG",
+          "bytes": 329881,
+          "sha256": "1726028025d1a18ffdf502ca432bb5a464f65e39bbe389a8fdc901ef17fc4e02"
+        },
+        "moyera-london-brushstroke-texture-1280-f11fd2c6bdfa.webp": {
+          "width": 1280,
+          "height": 1977,
+          "format": "WEBP",
+          "bytes": 369160,
+          "sha256": "f11fd2c6bdfafefd89a42771e0f2a266a9b4dbf645a3cb3c7930a0a603ca8c4e"
+        },
+        "moyera-london-brushstroke-texture-1280-6c40d939ba6b.jpg": {
+          "width": 1280,
+          "height": 1977,
+          "format": "JPEG",
+          "bytes": 481725,
+          "sha256": "6c40d939ba6bd31d25e4f6d57639d1c8af1ce52bb972bf6aa777b87495c1f0d6"
+        },
+        "moyera-london-brushstroke-texture-1326-ac56242ce112.webp": {
+          "width": 1326,
+          "height": 2048,
+          "format": "WEBP",
+          "bytes": 378638,
+          "sha256": "ac56242ce11256011e0316657452a421687408442769e1a0a81c034d9b67c1ad"
+        },
+        "moyera-london-brushstroke-texture-1326-8416baa39b81.jpg": {
+          "width": 1326,
+          "height": 2048,
+          "format": "JPEG",
+          "bytes": 518689,
+          "sha256": "8416baa39b819a84c8e377bb707487b75806306600af9b56ff316d671fc0ca67"
+        }
+      }
+    },
+    {
+      "role": "shell",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-1.webp",
+      "sourceSha256": "19ff783e5699dcb34c3b0440b64f2b8c84e78e6e26656911f2b3750488124cba",
+      "sourceWidth": 1440,
+      "sourceHeight": 1920,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-shell-320-97cdb1e5f47a.webp": {
+          "width": 320,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 10398,
+          "sha256": "97cdb1e5f47a96dd7b0d6531913453fa6cfc1a6274e12315c208c608e86c1ad2"
+        },
+        "moyera-london-shell-320-1fdc30cba133.jpg": {
+          "width": 320,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 17691,
+          "sha256": "1fdc30cba133e1008e1bb5e79fd4bbe62313558ff9912075fac67c5ace02b33e"
+        },
+        "moyera-london-shell-480-f928bc1d2fdd.webp": {
+          "width": 480,
+          "height": 640,
+          "format": "WEBP",
+          "bytes": 21636,
+          "sha256": "f928bc1d2fdd60e6de0e046581b2a3904e69a58dd1e2f0f553b1746f5d0d2bef"
+        },
+        "moyera-london-shell-480-b1d024102eb4.jpg": {
+          "width": 480,
+          "height": 640,
+          "format": "JPEG",
+          "bytes": 36259,
+          "sha256": "b1d024102eb4dfcce276035269ba7dc7ff71fcf8fdd6e578154cc4c6898f93f3"
+        },
+        "moyera-london-shell-640-9c720b7e4da4.webp": {
+          "width": 640,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 36164,
+          "sha256": "9c720b7e4da41950c791622e915bec5c3d88886909de897b7a0a48c4e17b19b1"
+        },
+        "moyera-london-shell-640-be09cfc2557d.jpg": {
+          "width": 640,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 60149,
+          "sha256": "be09cfc2557dbb31515c210037dddd3f4bc6cce35af18a91d832ba535743feab"
+        },
+        "moyera-london-shell-768-6aa83bb2da31.webp": {
+          "width": 768,
+          "height": 1024,
+          "format": "WEBP",
+          "bytes": 47912,
+          "sha256": "6aa83bb2da3118ce860d66552f355c98f3384647a82969197c07b3ab73395739"
+        },
+        "moyera-london-shell-768-f550876dc6b5.jpg": {
+          "width": 768,
+          "height": 1024,
+          "format": "JPEG",
+          "bytes": 82069,
+          "sha256": "f550876dc6b5df3a0ea8dc72f7b42aad1572a7cc0c891a3ad501cd2fd6d0be7f"
+        },
+        "moyera-london-shell-900-14e1f5d142cf.webp": {
+          "width": 900,
+          "height": 1200,
+          "format": "WEBP",
+          "bytes": 61734,
+          "sha256": "14e1f5d142cfad1bf83e5cfae44c9863bc2e9a71c792155c7197230c8574dda3"
+        },
+        "moyera-london-shell-900-acee7a1a8f67.jpg": {
+          "width": 900,
+          "height": 1200,
+          "format": "JPEG",
+          "bytes": 108288,
+          "sha256": "acee7a1a8f6727996887195b21c8a99fe008b1b49ae8cbb4531356e291af7aea"
+        },
+        "moyera-london-shell-1024-9176e54d98b7.webp": {
+          "width": 1024,
+          "height": 1365,
+          "format": "WEBP",
+          "bytes": 76714,
+          "sha256": "9176e54d98b785b842de06fcfcfce15ce12e2d9ee5978a6163b2489c37120fe8"
+        },
+        "moyera-london-shell-1024-fdf418be1dfa.jpg": {
+          "width": 1024,
+          "height": 1365,
+          "format": "JPEG",
+          "bytes": 134041,
+          "sha256": "fdf418be1dfa8255dd88fa15b556820d5d4570f40cafc85bc967710f26391e1c"
+        },
+        "moyera-london-shell-1280-9d665aced138.webp": {
+          "width": 1280,
+          "height": 1707,
+          "format": "WEBP",
+          "bytes": 106170,
+          "sha256": "9d665aced1380f0d6382c9ba762d15ff59bb830b4f6e9eb5a4f5101cd1df8c53"
+        },
+        "moyera-london-shell-1280-5299df4303f2.jpg": {
+          "width": 1280,
+          "height": 1707,
+          "format": "JPEG",
+          "bytes": 194789,
+          "sha256": "5299df4303f2c8f5c8e168a24b45a908991f424a2b587329fae4f250e79cfc02"
+        },
+        "moyera-london-shell-1440-3b41f8f70fb2.webp": {
+          "width": 1440,
+          "height": 1920,
+          "format": "WEBP",
+          "bytes": 130462,
+          "sha256": "3b41f8f70fb28d0251a4ed8f923f29adfc1ebc310d744d19da1facf522f605c3"
+        },
+        "moyera-london-shell-1440-01dbc18c8ba3.jpg": {
+          "width": 1440,
+          "height": 1920,
+          "format": "JPEG",
+          "bytes": 233338,
+          "sha256": "01dbc18c8ba3a5fd82e875a3c5343783f61257f643d1153ead50f477b45a13c1"
+        }
+      }
+    },
+    {
+      "role": "fabric",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-2.webp",
+      "sourceSha256": "83d3cf29deeae3f31b60713a8d31dee4714e02757d886e318b1303bad1908ba7",
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-conceptual-fabric-study-320-82753e19b07c.webp": {
+          "width": 320,
+          "height": 180,
+          "format": "WEBP",
+          "bytes": 3810,
+          "sha256": "82753e19b07cb471c9f4c8e08ba6a5c76ebbe76a6b8f9cb93de1c56215e3592b"
+        },
+        "moyera-london-conceptual-fabric-study-320-00f6c0431b8d.jpg": {
+          "width": 320,
+          "height": 180,
+          "format": "JPEG",
+          "bytes": 7158,
+          "sha256": "00f6c0431b8dd919ca10fa5a3451567f85d0097c6702995aeff8ac4b65a69421"
+        },
+        "moyera-london-conceptual-fabric-study-480-edb954a87dc6.webp": {
+          "width": 480,
+          "height": 270,
+          "format": "WEBP",
+          "bytes": 6994,
+          "sha256": "edb954a87dc68e5b2df49d3f05e2051f58950808a09301dc235fb5089c97f1d3"
+        },
+        "moyera-london-conceptual-fabric-study-480-d5841629e59d.jpg": {
+          "width": 480,
+          "height": 270,
+          "format": "JPEG",
+          "bytes": 13358,
+          "sha256": "d5841629e59d44baa61b13b112a303edbd8c79413a43d42e9fa9cf3084f8dee8"
+        },
+        "moyera-london-conceptual-fabric-study-640-a5c40e558e35.webp": {
+          "width": 640,
+          "height": 360,
+          "format": "WEBP",
+          "bytes": 11220,
+          "sha256": "a5c40e558e35763f4dcdd373d10f4267e6e846d95af188614bb7eafa2d104273"
+        },
+        "moyera-london-conceptual-fabric-study-640-8a97430ca376.jpg": {
+          "width": 640,
+          "height": 360,
+          "format": "JPEG",
+          "bytes": 21262,
+          "sha256": "8a97430ca376cac2155bd1b0f1e989fd2b2b55e2296929cf61bc2a7b574a19da"
+        },
+        "moyera-london-conceptual-fabric-study-768-8cb65c74e04b.webp": {
+          "width": 768,
+          "height": 432,
+          "format": "WEBP",
+          "bytes": 15104,
+          "sha256": "8cb65c74e04b1815eebed935872f53f37289dcb1ada55ca83c6a2c4c512a0ae2"
+        },
+        "moyera-london-conceptual-fabric-study-768-33cf7ed8f884.jpg": {
+          "width": 768,
+          "height": 432,
+          "format": "JPEG",
+          "bytes": 29336,
+          "sha256": "33cf7ed8f884970aaba5caa49c3c6ef2054c9bf1c029022b03fbf362ace96881"
+        },
+        "moyera-london-conceptual-fabric-study-900-e95eb95b30a7.webp": {
+          "width": 900,
+          "height": 506,
+          "format": "WEBP",
+          "bytes": 19924,
+          "sha256": "e95eb95b30a78b3e70be33841cea247c9e3b340f15de4ad4d9bb5a3e299385fe"
+        },
+        "moyera-london-conceptual-fabric-study-900-e1fb7185954d.jpg": {
+          "width": 900,
+          "height": 506,
+          "format": "JPEG",
+          "bytes": 38756,
+          "sha256": "e1fb7185954daafe72f231249b2601e1979b079591939d28b45d348b244adbf9"
+        },
+        "moyera-london-conceptual-fabric-study-1024-dc13601c3190.webp": {
+          "width": 1024,
+          "height": 576,
+          "format": "WEBP",
+          "bytes": 24948,
+          "sha256": "dc13601c3190d3486177f53056d015a2a843d14479211701f8ecef7a635ed21f"
+        },
+        "moyera-london-conceptual-fabric-study-1024-432a35d4fe81.jpg": {
+          "width": 1024,
+          "height": 576,
+          "format": "JPEG",
+          "bytes": 48736,
+          "sha256": "432a35d4fe819366d7e5c0357019ea2904ca8a341f0e493c0be7b552f85b4034"
+        },
+        "moyera-london-conceptual-fabric-study-1280-08ac6731068e.webp": {
+          "width": 1280,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 38394,
+          "sha256": "08ac6731068e1d86b7ffe53faeb5d712e1591e80a8536ca0d39376e574ac2818"
+        },
+        "moyera-london-conceptual-fabric-study-1280-acdbcc216310.jpg": {
+          "width": 1280,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 73543,
+          "sha256": "acdbcc216310551285e18ed5b8829fafe63123707c41cfec6290ad6fbc857ae1"
+        },
+        "moyera-london-conceptual-fabric-study-1600-a1f73ce03549.webp": {
+          "width": 1600,
+          "height": 900,
+          "format": "WEBP",
+          "bytes": 57536,
+          "sha256": "a1f73ce03549d568649ff8bc1b23d3cd81fcc9103315c3d5328cae72b928024d"
+        },
+        "moyera-london-conceptual-fabric-study-1600-1a36fba3b548.jpg": {
+          "width": 1600,
+          "height": 900,
+          "format": "JPEG",
+          "bytes": 110740,
+          "sha256": "1a36fba3b5482f333c00400a3ba10f72aabf784ca4b8d82606b9ebc0b25077f4"
+        }
+      }
+    },
+    {
+      "role": "advisory-context",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/consultation-v2_2f417dab.webp",
+      "sourceSha256": "d41db5fb9286ec3d1c118829fff2c19c4549f24fb033d1c899aefa7e5e523cdf",
+      "sourceWidth": 1800,
+      "sourceHeight": 1202,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-professional-team-discussion-320-426a75279590.webp": {
+          "width": 320,
+          "height": 214,
+          "format": "WEBP",
+          "bytes": 10934,
+          "sha256": "426a75279590f7d6e26adc35d122048c4745a8ea6a8c0e8ef738516429bdabff"
+        },
+        "moyera-london-professional-team-discussion-320-94946bcfc4a9.jpg": {
+          "width": 320,
+          "height": 214,
+          "format": "JPEG",
+          "bytes": 15154,
+          "sha256": "94946bcfc4a95dcc0b578601234e465f77934080de9591bf3cf5e75d20f620cc"
+        },
+        "moyera-london-professional-team-discussion-480-bad0c47f8f9c.webp": {
+          "width": 480,
+          "height": 321,
+          "format": "WEBP",
+          "bytes": 19730,
+          "sha256": "bad0c47f8f9cd7a4e6333808c562b84d674e297beeab104f1941766ba1c27e32"
+        },
+        "moyera-london-professional-team-discussion-480-7e3b91ce3758.jpg": {
+          "width": 480,
+          "height": 321,
+          "format": "JPEG",
+          "bytes": 28804,
+          "sha256": "7e3b91ce37585d56c94dcde41432b502fff53a123c0eab0dfed3ba3df5660540"
+        },
+        "moyera-london-professional-team-discussion-640-4860e191db61.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 29002,
+          "sha256": "4860e191db618b3c5c0481f29a328784f7fccab1d939e35e4257dc05c8b5df38"
+        },
+        "moyera-london-professional-team-discussion-640-28bc94b9b131.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 45273,
+          "sha256": "28bc94b9b131907102f2d6ced99a9c431d2d14ff4bb159b93ac59efea880d7c0"
+        },
+        "moyera-london-professional-team-discussion-768-1ecfd3a3915f.webp": {
+          "width": 768,
+          "height": 513,
+          "format": "WEBP",
+          "bytes": 37910,
+          "sha256": "1ecfd3a3915fbc09ab16a09b2c1f50de60d723d1a44079238b52972621ee9a26"
+        },
+        "moyera-london-professional-team-discussion-768-f8b5cc95b551.jpg": {
+          "width": 768,
+          "height": 513,
+          "format": "JPEG",
+          "bytes": 60279,
+          "sha256": "f8b5cc95b55154b8418fe1d50c90f1a075446f99aa2ac7379835f8f887e9a26c"
+        },
+        "moyera-london-professional-team-discussion-900-d5e6f2c1cf58.webp": {
+          "width": 900,
+          "height": 601,
+          "format": "WEBP",
+          "bytes": 47192,
+          "sha256": "d5e6f2c1cf58d63f38f5bd12b2c1c20f006521b895b5dba4453bd5c0d397b84b"
+        },
+        "moyera-london-professional-team-discussion-900-d0ca53e8c983.jpg": {
+          "width": 900,
+          "height": 601,
+          "format": "JPEG",
+          "bytes": 78147,
+          "sha256": "d0ca53e8c983188ba4e2c8bb7d464564d9b3b3ef4bbadc8e640dabaf446ed50a"
+        },
+        "moyera-london-professional-team-discussion-1024-1cdd33931a94.webp": {
+          "width": 1024,
+          "height": 684,
+          "format": "WEBP",
+          "bytes": 55928,
+          "sha256": "1cdd33931a9402f3569214c45b3cd50c6c36d9c271b3dd95d71ac719a8ca44d8"
+        },
+        "moyera-london-professional-team-discussion-1024-e4b18042ace6.jpg": {
+          "width": 1024,
+          "height": 684,
+          "format": "JPEG",
+          "bytes": 95358,
+          "sha256": "e4b18042ace657e307f8f7925d31b51720717a9b8f75a0127e3dd5755ded5b15"
+        },
+        "moyera-london-professional-team-discussion-1280-55f05df87153.webp": {
+          "width": 1280,
+          "height": 855,
+          "format": "WEBP",
+          "bytes": 75036,
+          "sha256": "55f05df87153c7ace297f670b8423ac2aeaf89a0dac0a5a7982d911212384fb2"
+        },
+        "moyera-london-professional-team-discussion-1280-3f7e5df69098.jpg": {
+          "width": 1280,
+          "height": 855,
+          "format": "JPEG",
+          "bytes": 135639,
+          "sha256": "3f7e5df690987b1d49584dc6ba8cc8a4e0d8d94a595684c0fdf178ede88bc980"
+        },
+        "moyera-london-professional-team-discussion-1600-ca66a22c590a.webp": {
+          "width": 1600,
+          "height": 1068,
+          "format": "WEBP",
+          "bytes": 102602,
+          "sha256": "ca66a22c590ab7d103b08f58e3d3a227e52a62a0f915480d271b0ed4d9585e43"
+        },
+        "moyera-london-professional-team-discussion-1600-e34873661471.jpg": {
+          "width": 1600,
+          "height": 1068,
+          "format": "JPEG",
+          "bytes": 192357,
+          "sha256": "e34873661471a7441b1d9c87e6d15e92034d54847418b05a6f9ce342767c017f"
+        }
+      }
+    },
+    {
+      "role": "creative-process",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/moyera-studios-creative-process-v3_eaa09835.webp",
+      "sourceSha256": "ebda09a1a4d275106c6077cf50c8a4c4abea7b4379a44e8ae623059852141575",
+      "sourceWidth": 1920,
+      "sourceHeight": 1280,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-outdoor-shoot-preparation-320-571b0d4f78c0.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 7620,
+          "sha256": "571b0d4f78c0bc62bfa9d5871f5b2d9a1b18ee3f745490af8f8cc5bea890c045"
+        },
+        "moyera-london-outdoor-shoot-preparation-320-6160faefb4bf.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 11401,
+          "sha256": "6160faefb4bf1e0540486c1a29334d008ae3c3cf4ad8fba6a0f9a866a15c2394"
+        },
+        "moyera-london-outdoor-shoot-preparation-480-c729bf612353.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 13288,
+          "sha256": "c729bf61235360faa9e9574dd22eee4f6ef6061c680fbee5cea63e65f94720b4"
+        },
+        "moyera-london-outdoor-shoot-preparation-480-07e1fb384827.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 20607,
+          "sha256": "07e1fb38482704d286a8347ee53db10b231736c9f31a41a5fe0693c6e08146a7"
+        },
+        "moyera-london-outdoor-shoot-preparation-640-09bd1a36a115.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 19414,
+          "sha256": "09bd1a36a115e1a45f90d324768a337789673f81a401bfa28879428f505bd385"
+        },
+        "moyera-london-outdoor-shoot-preparation-640-dba5413ef757.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 32122,
+          "sha256": "dba5413ef7577ad1b345f960734ab1727fbcbffaf646118b86b618cfaa1a2f53"
+        },
+        "moyera-london-outdoor-shoot-preparation-768-c3c4b46f0872.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 24482,
+          "sha256": "c3c4b46f0872293ce3721a09e5714b00720b3813563a7f6082feba7dcc6cbc26"
+        },
+        "moyera-london-outdoor-shoot-preparation-768-0712f0eadb96.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 41845,
+          "sha256": "0712f0eadb964c53bfd8061ba3ea7feef0c2800fdcc0f854acd76203e702647d"
+        },
+        "moyera-london-outdoor-shoot-preparation-900-a5a99ef7d29f.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 30268,
+          "sha256": "a5a99ef7d29ff6443162b1d4203861460fc5dfa742511ae604d217c4960f1caa"
+        },
+        "moyera-london-outdoor-shoot-preparation-900-c73f69fe49d9.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 53099,
+          "sha256": "c73f69fe49d916f8453f413dfebf6aa62e56be68ab7ebdf58474ae5ea08a3502"
+        },
+        "moyera-london-outdoor-shoot-preparation-1024-c654d38689d0.webp": {
+          "width": 1024,
+          "height": 683,
+          "format": "WEBP",
+          "bytes": 35460,
+          "sha256": "c654d38689d08c79e38dbeac4f54f3dd6899fc5148bcd7e24c314aeec91019b2"
+        },
+        "moyera-london-outdoor-shoot-preparation-1024-018cc75dee58.jpg": {
+          "width": 1024,
+          "height": 683,
+          "format": "JPEG",
+          "bytes": 64666,
+          "sha256": "018cc75dee588b9f2cedc5813e64b6dd01e868eb1e1d843c8b30bca8dc6cb4f6"
+        },
+        "moyera-london-outdoor-shoot-preparation-1280-839a511b0868.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 47660,
+          "sha256": "839a511b0868b6224989d41140f702219b2f3523cf81fbb6c851acef4c84d00e"
+        },
+        "moyera-london-outdoor-shoot-preparation-1280-b2aa1dfc7337.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 89624,
+          "sha256": "b2aa1dfc73376c695e12196d8ceced2c13b90d2edc8f227c553cfd25abdf1271"
+        },
+        "moyera-london-outdoor-shoot-preparation-1600-a6ab89948c56.webp": {
+          "width": 1600,
+          "height": 1067,
+          "format": "WEBP",
+          "bytes": 61042,
+          "sha256": "a6ab89948c5629c8c847141c860a4bee030823cbd5b4986c35ae399f60ddcdbc"
+        },
+        "moyera-london-outdoor-shoot-preparation-1600-cb49f0894092.jpg": {
+          "width": 1600,
+          "height": 1067,
+          "format": "JPEG",
+          "bytes": 123039,
+          "sha256": "cb49f089409289621fc15103d74ebc4045c2c3bf33b15a626e9290391384caa1"
+        }
+      }
+    },
+    {
+      "role": "experience-existing",
+      "sourceFile": "/home/ubuntu/moyera/public/images/experience-existing.webp",
+      "sourceSha256": "4a9829da88a2e17fe4e5eb79bbec810ebd542db1c0efea88df1c5fb043ccb20c",
+      "sourceWidth": 1800,
+      "sourceHeight": 1200,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-creative-process-photograph-320-718cc9493ca9.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 7692,
+          "sha256": "718cc9493ca93aa1eef5c5142faa1307767489cc4006b43088c6872d152eccef"
+        },
+        "moyera-london-creative-process-photograph-320-95b25be39863.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 11395,
+          "sha256": "95b25be398639794030abe4af8932216ad86fc43bc45edbcca219e5b31ca4016"
+        },
+        "moyera-london-creative-process-photograph-480-abd5a5227e8d.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 13090,
+          "sha256": "abd5a5227e8dadade3131926e978c2770e3293af16e45080da83d042bc3078b5"
+        },
+        "moyera-london-creative-process-photograph-480-fda64538c2e0.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 20585,
+          "sha256": "fda64538c2e00c85c425fa998906b6751a69b9d3de7119bf3453c46c8cac1f4c"
+        },
+        "moyera-london-creative-process-photograph-640-6102b81ec1ab.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 19110,
+          "sha256": "6102b81ec1ab53c9a5f2e2508a4dee70618c552d1bbf3ea34530ebe4c0e7a889"
+        },
+        "moyera-london-creative-process-photograph-640-3640872e7e6d.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 31991,
+          "sha256": "3640872e7e6dff79a717272fe5e58b4b72737917df39f9c407dba9fd1de3db9b"
+        },
+        "moyera-london-creative-process-photograph-768-e6372f1d4816.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 23850,
+          "sha256": "e6372f1d481611dfef90e6f8ed048c1ef6a5ae840b19e17d05c9455673426454"
+        },
+        "moyera-london-creative-process-photograph-768-f1620ac40a44.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 41443,
+          "sha256": "f1620ac40a44f311e154de96db641935ed7afccb86846e6f911a58ab7c49b60b"
+        },
+        "moyera-london-creative-process-photograph-900-6e64657ba8a3.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 29802,
+          "sha256": "6e64657ba8a35957a7dd77af63922f6f0f4e84769dc83b16218b605b06ddc66b"
+        },
+        "moyera-london-creative-process-photograph-900-f44081c25aef.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 52722,
+          "sha256": "f44081c25aefa98d965424c0c0e6be08ff185a0ae28438e18e1cc6d5d3b4c56a"
+        },
+        "moyera-london-creative-process-photograph-1024-79950d245787.webp": {
+          "width": 1024,
+          "height": 683,
+          "format": "WEBP",
+          "bytes": 34972,
+          "sha256": "79950d2457870bbc75d48c43151c7164eaf1c3d4faf95285d47f1b3047015cd9"
+        },
+        "moyera-london-creative-process-photograph-1024-b285c8ded9a0.jpg": {
+          "width": 1024,
+          "height": 683,
+          "format": "JPEG",
+          "bytes": 63636,
+          "sha256": "b285c8ded9a0911ddba7b77c1016ab18211bdb40f5482ed7076d55d721708f78"
+        },
+        "moyera-london-creative-process-photograph-1280-8cdf5245096e.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 46308,
+          "sha256": "8cdf5245096e96ab0596df84899f8ef43b9cf01c91b99c9509f6ec8d05c89d3e"
+        },
+        "moyera-london-creative-process-photograph-1280-fdf9c01f08f2.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 87547,
+          "sha256": "fdf9c01f08f2891fc751b17ceeb2bf7f68bfbedc248d7d47a4dda9df622405e3"
+        },
+        "moyera-london-creative-process-photograph-1600-6cb48bd9f130.webp": {
+          "width": 1600,
+          "height": 1067,
+          "format": "WEBP",
+          "bytes": 59052,
+          "sha256": "6cb48bd9f13080c0ec1b021e0599b9e4965b8e49485132522591208828e6324e"
+        },
+        "moyera-london-creative-process-photograph-1600-324081a67158.jpg": {
+          "width": 1600,
+          "height": 1067,
+          "format": "JPEG",
+          "bytes": 120037,
+          "sha256": "324081a67158f410ed8ab2cefaa966ae3e32e935d9e58a63fb62cd5c3682bf56"
+        }
+      }
+    },
+    {
+      "role": "experience-moyera",
+      "sourceFile": "/home/ubuntu/moyera/public/images/experience-moyera.webp",
+      "sourceSha256": "935940ca64b75b0d521255cad38ab793126e33c17d072304f4e3803f06467255",
+      "sourceWidth": 1800,
+      "sourceHeight": 1200,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-seaside-creative-collaboration-320-5de442c165eb.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 9028,
+          "sha256": "5de442c165eb915ed54a13e5b63fce2c3386d230cb44ee3743458875bc40d840"
+        },
+        "moyera-london-seaside-creative-collaboration-320-06a9a419371d.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 12728,
+          "sha256": "06a9a419371df0b9818abd90b2ab39ee4c3fc5a649400173d20b982fbd6a7cc5"
+        },
+        "moyera-london-seaside-creative-collaboration-480-1218849a1fad.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 15710,
+          "sha256": "1218849a1fad7356a559d3618dd888c22cecbffef3ed3abed962345ae3ab9499"
+        },
+        "moyera-london-seaside-creative-collaboration-480-ecf7c06c876f.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 23106,
+          "sha256": "ecf7c06c876fbf51852620807fd2a6e0411c96ff5cac437f9376c1138416792c"
+        },
+        "moyera-london-seaside-creative-collaboration-640-c06d2a245a2e.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 23394,
+          "sha256": "c06d2a245a2e5b850d79941dd93b197b6ac5990cdc6908f59ddca7857d4c0aa5"
+        },
+        "moyera-london-seaside-creative-collaboration-640-3f432827c560.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 36355,
+          "sha256": "3f432827c56086b708089447dd67f01a369545314ac010f52971e4a573be9792"
+        },
+        "moyera-london-seaside-creative-collaboration-768-e327b8cc5d72.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 29676,
+          "sha256": "e327b8cc5d723a8ba391343263d0c92adaa2cc3eb09870da4304c80cba1159e7"
+        },
+        "moyera-london-seaside-creative-collaboration-768-1061e5b051cd.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 47299,
+          "sha256": "1061e5b051cdcf28a95293420b82edbaafbd3cde78c137b61da2cc8625fbdf65"
+        },
+        "moyera-london-seaside-creative-collaboration-900-ee20a0fc5c7d.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 35428,
+          "sha256": "ee20a0fc5c7d8c17639b2243f5236f3f221356345698cd31b017099da65511b8"
+        },
+        "moyera-london-seaside-creative-collaboration-900-f2f2047edad1.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 60254,
+          "sha256": "f2f2047edad1c72eca43802d38f9e71dd6c34a34974e9e300af741bccaff1562"
+        },
+        "moyera-london-seaside-creative-collaboration-1024-a9fc4809c139.webp": {
+          "width": 1024,
+          "height": 683,
+          "format": "WEBP",
+          "bytes": 41392,
+          "sha256": "a9fc4809c1398c9cdc2464665b19f2f7b825a24c951d05dec9ea576ec50826b5"
+        },
+        "moyera-london-seaside-creative-collaboration-1024-6e30d9a9da3a.jpg": {
+          "width": 1024,
+          "height": 683,
+          "format": "JPEG",
+          "bytes": 72909,
+          "sha256": "6e30d9a9da3aea7e22648b893ec9cf653f44b1538f421ee845ac858c54951d36"
+        },
+        "moyera-london-seaside-creative-collaboration-1280-623cdd3895ac.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 54824,
+          "sha256": "623cdd3895ac35009c32e501ee94019868eb05dfbd51ee090f7a39e0e041bca2"
+        },
+        "moyera-london-seaside-creative-collaboration-1280-e23e7a5902ba.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 100238,
+          "sha256": "e23e7a5902ba99f81dc3e1f86df534660120b0de7ea93443d55c259da6c8486c"
+        },
+        "moyera-london-seaside-creative-collaboration-1600-9c802858c3d2.webp": {
+          "width": 1600,
+          "height": 1067,
+          "format": "WEBP",
+          "bytes": 71304,
+          "sha256": "9c802858c3d25c8455d8ad3116af84c1382ae2310f149b246635d662d63811de"
+        },
+        "moyera-london-seaside-creative-collaboration-1600-ee6fb0845d86.jpg": {
+          "width": 1600,
+          "height": 1067,
+          "format": "JPEG",
+          "bytes": 137548,
+          "sha256": "ee6fb0845d86ba8165b47361f076c4472e8ba6a0e66b19f32de3a8b822736fdb"
+        }
+      }
+    },
+    {
+      "role": "experience-landscape",
+      "sourceFile": "/home/ubuntu/moyera/public/images/experience-landscape.webp",
+      "sourceSha256": "ff6dfcdb9a5cb3e0c1190777f8310802123c97e3e7b51ae6af6ba028b9a21f3a",
+      "sourceWidth": 1800,
+      "sourceHeight": 1200,
+      "quality": 80,
+      "maxWidth": 1600,
+      "outputs": {
+        "moyera-london-outdoor-patterned-wrap-portrait-320-23a5cfcf6926.webp": {
+          "width": 320,
+          "height": 213,
+          "format": "WEBP",
+          "bytes": 8846,
+          "sha256": "23a5cfcf6926ba846129b5c6412ec544a6d05d6d9c4bd46688cd8de28957307c"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-320-50594a8a2660.jpg": {
+          "width": 320,
+          "height": 213,
+          "format": "JPEG",
+          "bytes": 11640,
+          "sha256": "50594a8a2660328bd5bd1e64ac8ab60b4eaeb5e73a1cea822ebd638c2f56fb70"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-480-f472eac57c08.webp": {
+          "width": 480,
+          "height": 320,
+          "format": "WEBP",
+          "bytes": 15944,
+          "sha256": "f472eac57c08dfdddd7d729385e90c79016dfa9760fc615ab08deb3fa225189e"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-480-9fb312db3fbd.jpg": {
+          "width": 480,
+          "height": 320,
+          "format": "JPEG",
+          "bytes": 21825,
+          "sha256": "9fb312db3fbdb8468fb28e7f4f1f99c5ae348d2874907e293cd9bbdf4c8b02e5"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-640-788e5c5cf93b.webp": {
+          "width": 640,
+          "height": 427,
+          "format": "WEBP",
+          "bytes": 24416,
+          "sha256": "788e5c5cf93b58f55a06302b3624695462d640d838beee9343a59daf018e475e"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-640-77b8bd6e192d.jpg": {
+          "width": 640,
+          "height": 427,
+          "format": "JPEG",
+          "bytes": 35283,
+          "sha256": "77b8bd6e192d23690508ce9cb2be775ed17574889616304a751bf7f606ebcf2b"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-768-3804cfdab178.webp": {
+          "width": 768,
+          "height": 512,
+          "format": "WEBP",
+          "bytes": 31378,
+          "sha256": "3804cfdab1786b79c7ff8b9fe309ffed28412578a1c556c024115db74fd39082"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-768-eaa67fc5104f.jpg": {
+          "width": 768,
+          "height": 512,
+          "format": "JPEG",
+          "bytes": 46422,
+          "sha256": "eaa67fc5104f36cacc4a35390e5c969c3f92233107f99065b26fb0f5ca29ef14"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-900-1161de2a26cb.webp": {
+          "width": 900,
+          "height": 600,
+          "format": "WEBP",
+          "bytes": 39148,
+          "sha256": "1161de2a26cb54558fd11f050d47917bf9f8c9bc827f15d8cf18291518f07a61"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-900-281a848a80d2.jpg": {
+          "width": 900,
+          "height": 600,
+          "format": "JPEG",
+          "bytes": 60139,
+          "sha256": "281a848a80d2498170e8f27d5861127fe1e6a3f2772a8d7508bea3355aaf830f"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1024-660868e646c3.webp": {
+          "width": 1024,
+          "height": 683,
+          "format": "WEBP",
+          "bytes": 45786,
+          "sha256": "660868e646c390ca36f5d21ac5aa2e2fd099077df548ec907e188d25dbee519a"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1024-10d68f90ca36.jpg": {
+          "width": 1024,
+          "height": 683,
+          "format": "JPEG",
+          "bytes": 72919,
+          "sha256": "10d68f90ca36aec50936017596ec789747471faececccbd813594a9673bcb373"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1280-1355dd353190.webp": {
+          "width": 1280,
+          "height": 853,
+          "format": "WEBP",
+          "bytes": 60838,
+          "sha256": "1355dd353190064fac4725c9182749c7b00d7d41e19ac465698f65689dfdd2fa"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1280-4dcba7529735.jpg": {
+          "width": 1280,
+          "height": 853,
+          "format": "JPEG",
+          "bytes": 102290,
+          "sha256": "4dcba752973532f0f418195a6e06d92efc1abee6c066202fb946c890f03caded"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1600-75f26972a387.webp": {
+          "width": 1600,
+          "height": 1067,
+          "format": "WEBP",
+          "bytes": 80608,
+          "sha256": "75f26972a387848060990edb6b2c8458999bca7718ffcf0379803516392b00b2"
+        },
+        "moyera-london-outdoor-patterned-wrap-portrait-1600-e25baf55cfc4.jpg": {
+          "width": 1600,
+          "height": 1067,
+          "format": "JPEG",
+          "bytes": 142849,
+          "sha256": "e25baf55cfc4c45295ca9b63bb585261ca73c1ba6236ef4ebc7557ae2806c1f1"
+        }
+      }
+    },
+    {
+      "role": "logo",
+      "sourceFile": "/home/ubuntu/moyera/public/brand/moyera-boxed-supplied-transparent.png",
+      "sourceSha256": "e1bbf4e563c970fe599d7dd2398f20feb41b50cc69ce2ee8dc9e96463eaf032a",
+      "sourceWidth": 2000,
+      "sourceHeight": 2000,
+      "quality": null,
+      "maxWidth": 512,
+      "outputs": {
+        "moyera-london-logo-32-73abc7704b6f.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 2221,
+          "sha256": "73abc7704b6fb068e7d125c6820c7b422d895e6eb1e4cb6259f66852ba8d9e67"
+        },
+        "moyera-london-logo-64-e58d6a11a8cc.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 5303,
+          "sha256": "e58d6a11a8cc217a2626ce1efca7d463e2885791f4444371a9feae8ac59ab1da"
+        },
+        "moyera-london-logo-128-2efefbe241cc.png": {
+          "width": 128,
+          "height": 128,
+          "format": "PNG",
+          "bytes": 11922,
+          "sha256": "2efefbe241cc15c6d2d54b048b681d585b193c0c9ce41065ee25058870c6ffa2"
+        },
+        "moyera-london-logo-256-3c1693452673.png": {
+          "width": 256,
+          "height": 256,
+          "format": "PNG",
+          "bytes": 26306,
+          "sha256": "3c16934526735b8778c965f4d677406830eb77a783fe52e11662dd42e0ba837b"
+        },
+        "moyera-london-logo-512-7019621c8f03.png": {
+          "width": 512,
+          "height": 512,
+          "format": "PNG",
+          "bytes": 58338,
+          "sha256": "7019621c8f0344a065550c7137cbe86df94ea6565ab89bf2c57c5d42cd833a65"
+        }
+      }
+    },
+    {
+      "role": "logo-lilac",
+      "sourceFile": "/home/ubuntu/moyera/public/brand/moyera-boxed-supplied-lilac-transparent.png",
+      "sourceSha256": "f76408f01db741541a243c17a5464fad32eb9d0479909b9564a648dc14e61b56",
+      "sourceWidth": 2000,
+      "sourceHeight": 2000,
+      "quality": null,
+      "maxWidth": 512,
+      "outputs": {
+        "moyera-london-logo-lilac-32-314796e04545.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 2179,
+          "sha256": "314796e0454510290f774cfcdea962b0e9c963048005a0fc8d90f82a784d0aa2"
+        },
+        "moyera-london-logo-lilac-64-ea10fff85d22.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 5335,
+          "sha256": "ea10fff85d223c02272b1e9e96614c4dbe65cb521ad70713928ce6c3284859db"
+        },
+        "moyera-london-logo-lilac-128-d2fe9ad866ee.png": {
+          "width": 128,
+          "height": 128,
+          "format": "PNG",
+          "bytes": 12987,
+          "sha256": "d2fe9ad866eee169b386343484e356d8eb8439f3cb1cee55b8817565649bb300"
+        },
+        "moyera-london-logo-lilac-256-499bbd19cff7.png": {
+          "width": 256,
+          "height": 256,
+          "format": "PNG",
+          "bytes": 29203,
+          "sha256": "499bbd19cff7b78286c3259f81916671d1bc99491a543605f756ce18ce3078a0"
+        },
+        "moyera-london-logo-lilac-512-37c2d51230bd.png": {
+          "width": 512,
+          "height": 512,
+          "format": "PNG",
+          "bytes": 65503,
+          "sha256": "37c2d51230bdf74fb30e1fc774aa3c7669c12b0002d6465830d752e448e0cf42"
+        }
+      }
+    },
+    {
+      "role": "logo-white",
+      "sourceFile": "/home/ubuntu/moyera/public/brand/moyera-boxed-supplied-white-transparent.png",
+      "sourceSha256": "54fde415fd5a313bf34595151ecd0037331f6ff77fcb6737480fba36ad22bb41",
+      "sourceWidth": 2000,
+      "sourceHeight": 2000,
+      "quality": null,
+      "maxWidth": 512,
+      "outputs": {
+        "moyera-london-logo-white-32-e2347b8d0e0d.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 1271,
+          "sha256": "e2347b8d0e0d943bf354c9d93a824e4c93812b440a93eef3a8405693aa42898c"
+        },
+        "moyera-london-logo-white-64-8ad3bf67e1ce.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 3081,
+          "sha256": "8ad3bf67e1ce595529d5110d9b9e68a1514f5120443361537357ec0219adaea8"
+        },
+        "moyera-london-logo-white-128-06af6ad719d1.png": {
+          "width": 128,
+          "height": 128,
+          "format": "PNG",
+          "bytes": 6946,
+          "sha256": "06af6ad719d1304b5cb21e1648ba71812cc2d2393ed1c6d7f221a0be36a2d815"
+        },
+        "moyera-london-logo-white-256-1e94f1b8218b.png": {
+          "width": 256,
+          "height": 256,
+          "format": "PNG",
+          "bytes": 15406,
+          "sha256": "1e94f1b8218bdf89a5f8686b037ac265be3cc9268598c522842e7c3599853b0c"
+        },
+        "moyera-london-logo-white-512-af4ff4fabb48.png": {
+          "width": 512,
+          "height": 512,
+          "format": "PNG",
+          "bytes": 34899,
+          "sha256": "af4ff4fabb488be3cbff30bb8a1b9ed43ce928afd42912094648d30eb590584b"
+        }
+      }
+    },
+    {
+      "role": "method-listen-purple",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-listen-purple_afe22b27.png",
+      "sourceSha256": "45d844b551658839d482f72c431413a34f3cd443c3602940149b0052154ab368",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-listen-purple-32-7b367767c12c.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 429,
+          "sha256": "7b367767c12c99be26dd83c6c61ddcd346c5b0f9d3e16bd7df1bac4dbb75d674"
+        },
+        "moyera-london-method-listen-purple-64-f4eda4fff8be.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 641,
+          "sha256": "f4eda4fff8be256a567b64f70d7a32ef3d8ef5b256b5bd29414343144bfaf272"
+        },
+        "moyera-london-method-listen-purple-125-505183e91996.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 374,
+          "sha256": "505183e91996211de79f3c6933b71d00064b01495a9016546167b958b4918320"
+        }
+      }
+    },
+    {
+      "role": "method-listen-white",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-listen-white_a37a4ef4.png",
+      "sourceSha256": "703658b223d5930fc35dc19dea95ad20703294088e303f4b6663eadf5d491022",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-listen-white-32-927f340605e7.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 303,
+          "sha256": "927f340605e7b24f8687ccafa976fd210236fb6b75a50a67b7c70b697dc24392"
+        },
+        "moyera-london-method-listen-white-64-962e298391ae.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 457,
+          "sha256": "962e298391ae88355be92e8e42b99d08c36c6913de508dce18a87eafbf751e95"
+        },
+        "moyera-london-method-listen-white-125-b0890819ab2e.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 374,
+          "sha256": "b0890819ab2e2a38fd44d7b9ad3290250f1152d17959e22952f2fde02d8e8046"
+        }
+      }
+    },
+    {
+      "role": "method-align-purple",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-align-purple_ce0c2a7d.png",
+      "sourceSha256": "839ea9566b761be46838377ef70b4c904a11b09751754925f5803973f059fe7b",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-align-purple-32-dd57eb33cb2d.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 475,
+          "sha256": "dd57eb33cb2de87f3de035c44ff96b754eb7ff38395d6aca82ea5bd32d330480"
+        },
+        "moyera-london-method-align-purple-64-30619175f966.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 729,
+          "sha256": "30619175f96698244576f8ff9783d7d838f522b42575ccf482971bd8d4d4194d"
+        },
+        "moyera-london-method-align-purple-125-ff2e306d12fe.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 404,
+          "sha256": "ff2e306d12fe58dfd6f4618ec826c42a1312a0f2345e44761b7d34f7497fda48"
+        }
+      }
+    },
+    {
+      "role": "method-align-white",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-align-white_55d8c0c1.png",
+      "sourceSha256": "00dd06271318d09fc018e1b230a8bf333fb808024292323e00c0782d00264c83",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-align-white-32-38407fc51201.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 330,
+          "sha256": "38407fc51201d4ae6b67cc12572408232e84fecd4dc45c029ebabc543f294b02"
+        },
+        "moyera-london-method-align-white-64-277922f65e5d.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 516,
+          "sha256": "277922f65e5dda97a8f68129a8cd0087f3be38ac8739cf1f91feac9d29bf8927"
+        },
+        "moyera-london-method-align-white-125-e485acb076ee.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 409,
+          "sha256": "e485acb076ee975f62d4bc2d941c27fc65a6e652e1f8af32a80fc3e203ae10cd"
+        }
+      }
+    },
+    {
+      "role": "method-build-purple",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-build-purple_d2044a03.png",
+      "sourceSha256": "eaaef499594aa59e47f96c5ae9c298beab83729c297cb0b2c8a69347572a5768",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-build-purple-32-c445f144a565.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 474,
+          "sha256": "c445f144a56513f9f3ff28aa37f251fe39794d3ef09cd70d31a2b968cb7bdf3b"
+        },
+        "moyera-london-method-build-purple-64-aa70611f098d.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 767,
+          "sha256": "aa70611f098da7a676bf013ff283d4c3c34e404881178d45225de0cbe97b9657"
+        },
+        "moyera-london-method-build-purple-125-0b0ecd681026.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 390,
+          "sha256": "0b0ecd681026d3ab7b2add471c5b53726e5807bd8bb5a9b27fe94d2bd28a58a7"
+        }
+      }
+    },
+    {
+      "role": "method-build-white",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-build-white_129fe4e2.png",
+      "sourceSha256": "e5bf73e6eee17f8f10c45ef1545db4a5df0d4bd9313267125c8374475cc2e949",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-build-white-32-33f5e52b3bb3.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 337,
+          "sha256": "33f5e52b3bb30adff420fab7b39032d856f98bc3118004619472d55869fcd160"
+        },
+        "moyera-london-method-build-white-64-1c081cadf6a4.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 533,
+          "sha256": "1c081cadf6a40c9ecb2fb2a6576eeafb9ec48dec4c974089139ff2e854d1fb62"
+        },
+        "moyera-london-method-build-white-125-8d2c3d72d611.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 399,
+          "sha256": "8d2c3d72d6112e3b9647f0c228291b22f10572ac4902a67764275f68bc32d265"
+        }
+      }
+    },
+    {
+      "role": "method-prove-purple",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-prove-purple_e01416bb.png",
+      "sourceSha256": "14c39258dc9fa280eb7c17362cdff482aaf56e0b8afa84fcc4512c2da9a7e515",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-prove-purple-32-0c6dfea7aa10.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 537,
+          "sha256": "0c6dfea7aa10436bb418f0c876465e220789865e93ee34f53b160a23b4425639"
+        },
+        "moyera-london-method-prove-purple-64-ceb09be34fc7.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 684,
+          "sha256": "ceb09be34fc7e755df61a3c00936ece0d8314bbf06a6ceb4b0e19ddd3d7c05f3"
+        },
+        "moyera-london-method-prove-purple-125-af423491a162.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 394,
+          "sha256": "af423491a162d14a7aa53c31093efb57257d4c2d723c25df40c902c42be5eb8e"
+        }
+      }
+    },
+    {
+      "role": "method-prove-white",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-prove-white_2fbdc972.png",
+      "sourceSha256": "9a81dd251d2fe0c814e57fb99cb7a293c2c0604ee02c3708fe383e61999d2b8c",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-prove-white-32-86583d0b5826.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 369,
+          "sha256": "86583d0b5826142a10a828b6fa4faeb3eecea41e2633916db30983e066bba0d8"
+        },
+        "moyera-london-method-prove-white-64-02b6b28e40da.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 530,
+          "sha256": "02b6b28e40da3e1421bf6e44cd6301182fed941fc350a378d6b1cef28e9a1f75"
+        },
+        "moyera-london-method-prove-white-125-292dcb980426.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 402,
+          "sha256": "292dcb980426afc6991decb8bffff844746acd5fd2a9433051b36e65f40d5566"
+        }
+      }
+    },
+    {
+      "role": "method-sustain-purple",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-sustain-purple_9cd11d4f.png",
+      "sourceSha256": "39fcd7b95a3db66c291750d7c5342635b60a2a97d90ee73794cdf4e7ec09cf03",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-sustain-purple-32-276e2ccba9dd.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 519,
+          "sha256": "276e2ccba9dd3a9e568913340d18258fe6cbcdfdc36561f1f572f91c83e5fdc7"
+        },
+        "moyera-london-method-sustain-purple-64-39958eaf962e.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 750,
+          "sha256": "39958eaf962ef440c8fb52f029afe69e0a198e100d7be7e702864fd04e79805b"
+        },
+        "moyera-london-method-sustain-purple-125-5f59cd03cc63.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 385,
+          "sha256": "5f59cd03cc630e4d699f80b48209633180443f74c7af96c56fe214149eff6d55"
+        }
+      }
+    },
+    {
+      "role": "method-sustain-white",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/method-sustain-white_b7efba9d.png",
+      "sourceSha256": "36169b5cc99a2c277d06bc671ff92657e1140336834ae083b83e108897e8424b",
+      "sourceWidth": 125,
+      "sourceHeight": 125,
+      "quality": null,
+      "maxWidth": 125,
+      "outputs": {
+        "moyera-london-method-sustain-white-32-53d45e75862e.png": {
+          "width": 32,
+          "height": 32,
+          "format": "PNG",
+          "bytes": 343,
+          "sha256": "53d45e75862eb995bb69e0090b8af695b2e518ebcf17cf651b3f24c0828cb165"
+        },
+        "moyera-london-method-sustain-white-64-fa303fc12ee7.png": {
+          "width": 64,
+          "height": 64,
+          "format": "PNG",
+          "bytes": 550,
+          "sha256": "fa303fc12ee778fb2f2f6869a18f854e43a11efdf6336eed520ec3bc68d19798"
+        },
+        "moyera-london-method-sustain-white-125-7692a5b6f44c.png": {
+          "width": 125,
+          "height": 125,
+          "format": "PNG",
+          "bytes": 399,
+          "sha256": "7692a5b6f44c383bc0c6d392556ab46bcdcb787a8ed4500065fbf6816918b408"
+        }
+      }
+    },
+    {
+      "role": "home-hero-poster",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/moyera-london-hero-poster_05ee3f4f.jpg",
+      "sourceSha256": "086cab2d698cd0810ca933b7b2feababef4e899a7ad480c6d28ef5553966b7bb",
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-home-hero-poster-320-092b0f4d1063.webp": {
+          "width": 320,
+          "height": 180,
+          "format": "WEBP",
+          "bytes": 778,
+          "sha256": "092b0f4d106397be554581d2e87ffd16ec96aecc22cf6931ffaa79b5fb61bdac"
+        },
+        "moyera-london-home-hero-poster-320-9e0c15be9068.jpg": {
+          "width": 320,
+          "height": 180,
+          "format": "JPEG",
+          "bytes": 2673,
+          "sha256": "9e0c15be9068733f449b9873cf522f7ecea49a7d59b420b5f34b3da5f83a4a46"
+        },
+        "moyera-london-home-hero-poster-480-d1902d6826b3.webp": {
+          "width": 480,
+          "height": 270,
+          "format": "WEBP",
+          "bytes": 1236,
+          "sha256": "d1902d6826b3bd4a9c46c351f2d233a5505e52219e3ff8198eb43011ecc95e54"
+        },
+        "moyera-london-home-hero-poster-480-fadc62c81b83.jpg": {
+          "width": 480,
+          "height": 270,
+          "format": "JPEG",
+          "bytes": 4536,
+          "sha256": "fadc62c81b83c73245f8b23968bdcb863ac44619cdd87c977d2f4c516b717101"
+        },
+        "moyera-london-home-hero-poster-640-8abce8bb17fc.webp": {
+          "width": 640,
+          "height": 360,
+          "format": "WEBP",
+          "bytes": 1826,
+          "sha256": "8abce8bb17fc0dfcfe94c696d680265689a94b53a71eb3a1716359de9267e853"
+        },
+        "moyera-london-home-hero-poster-640-242a0368728b.jpg": {
+          "width": 640,
+          "height": 360,
+          "format": "JPEG",
+          "bytes": 7077,
+          "sha256": "242a0368728bc8e31ce204877b8b2d783d70953b123e87ba9c13b578ee2d70ad"
+        },
+        "moyera-london-home-hero-poster-768-5036813b6531.webp": {
+          "width": 768,
+          "height": 432,
+          "format": "WEBP",
+          "bytes": 2386,
+          "sha256": "5036813b6531684a020a7bd6ebb2a3ad4a788596d1d2c1d0b37830bea2bde2b8"
+        },
+        "moyera-london-home-hero-poster-768-dfcf422fb179.jpg": {
+          "width": 768,
+          "height": 432,
+          "format": "JPEG",
+          "bytes": 9248,
+          "sha256": "dfcf422fb179bce4b76eab32503f711545f3fb31ceed650e7b62b6256cbf38a9"
+        },
+        "moyera-london-home-hero-poster-900-2d8754893c27.webp": {
+          "width": 900,
+          "height": 506,
+          "format": "WEBP",
+          "bytes": 3062,
+          "sha256": "2d8754893c27b310ee215e16f6207e74efa49b7487022a17f6bcaec01433fd3e"
+        },
+        "moyera-london-home-hero-poster-900-f6474556e99b.jpg": {
+          "width": 900,
+          "height": 506,
+          "format": "JPEG",
+          "bytes": 11258,
+          "sha256": "f6474556e99bf81582a39bd77824c24bb81df5db9936b1b0b8a70cd9442376b9"
+        },
+        "moyera-london-home-hero-poster-1024-6e70dd121c20.webp": {
+          "width": 1024,
+          "height": 576,
+          "format": "WEBP",
+          "bytes": 3694,
+          "sha256": "6e70dd121c205da9861d0e714b3f3685ad6ac191f59dc22c38bc98a1d0b2e50f"
+        },
+        "moyera-london-home-hero-poster-1024-1c820cd56efd.jpg": {
+          "width": 1024,
+          "height": 576,
+          "format": "JPEG",
+          "bytes": 13340,
+          "sha256": "1c820cd56efde929d6d0009eb7713ac234022bfc3ee9dd581b78e43a0140aa63"
+        },
+        "moyera-london-home-hero-poster-1280-dc70e4fe2888.webp": {
+          "width": 1280,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 5116,
+          "sha256": "dc70e4fe288898ee2b290168510bc434490c3951812758a3b4a2c132e352ea1e"
+        },
+        "moyera-london-home-hero-poster-1280-028c5bb6f3fa.jpg": {
+          "width": 1280,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 18437,
+          "sha256": "028c5bb6f3fa2afa8b34b2a7521e6511f6aaf801b098ad035602080c7ec03550"
+        },
+        "moyera-london-home-hero-poster-1600-483b6cc73ded.webp": {
+          "width": 1600,
+          "height": 900,
+          "format": "WEBP",
+          "bytes": 7322,
+          "sha256": "483b6cc73dedaadee16059700cfaffe766ee3dc92484ff4437fdcc04ab591932"
+        },
+        "moyera-london-home-hero-poster-1600-581f867635e8.jpg": {
+          "width": 1600,
+          "height": 900,
+          "format": "JPEG",
+          "bytes": 25742,
+          "sha256": "581f867635e8c5719143a239d835ed4c66af21651d2b2cdd6cbf07d83f31e9b3"
+        },
+        "moyera-london-home-hero-poster-1920-b14b937787a2.webp": {
+          "width": 1920,
+          "height": 1080,
+          "format": "WEBP",
+          "bytes": 9662,
+          "sha256": "b14b937787a25e9a43c1abc73398574995bfa2b707eec9e794d7bc8fb237a664"
+        },
+        "moyera-london-home-hero-poster-1920-f1406d394255.jpg": {
+          "width": 1920,
+          "height": 1080,
+          "format": "JPEG",
+          "bytes": 31293,
+          "sha256": "f1406d3942557b340a4de3d24d9b85a6a7fdb33e7715b672e98a9d7e3306a281"
+        }
+      }
+    },
+    {
+      "role": "london-hero-poster",
+      "sourceFile": "/home/ubuntu/moyera/public/manus-storage/london-advisory-african-team-poster-v4_e82359b0.webp",
+      "sourceSha256": "92e2a378181c4aa744911d211aae1fc5cd1b000db3c0d6d01060f1aa643d1215",
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "quality": 80,
+      "maxWidth": 2400,
+      "outputs": {
+        "moyera-london-london-advisory-hero-poster-320-8fbd0e0b226b.webp": {
+          "width": 320,
+          "height": 180,
+          "format": "WEBP",
+          "bytes": 4480,
+          "sha256": "8fbd0e0b226bb3340532fd4f27086d8f67594a7a9e10b38834fe1a2b729eb13c"
+        },
+        "moyera-london-london-advisory-hero-poster-320-d9ba2ea03373.jpg": {
+          "width": 320,
+          "height": 180,
+          "format": "JPEG",
+          "bytes": 7668,
+          "sha256": "d9ba2ea033730ed4ced5ef1b26f93e769919d1d5f7a87542dc923d755f2b9720"
+        },
+        "moyera-london-london-advisory-hero-poster-480-4c22b526e275.webp": {
+          "width": 480,
+          "height": 270,
+          "format": "WEBP",
+          "bytes": 6920,
+          "sha256": "4c22b526e2754fe0fa1537d9f9d6b40518b5059981b63adde80959330a7ddce8"
+        },
+        "moyera-london-london-advisory-hero-poster-480-3e53e087a613.jpg": {
+          "width": 480,
+          "height": 270,
+          "format": "JPEG",
+          "bytes": 13328,
+          "sha256": "3e53e087a613339f55e4583d08f06654b3f45d7d5ffe48e9c8f195928faeacdf"
+        },
+        "moyera-london-london-advisory-hero-poster-640-b3913d00b1e2.webp": {
+          "width": 640,
+          "height": 360,
+          "format": "WEBP",
+          "bytes": 9982,
+          "sha256": "b3913d00b1e2d39a5eb26f7808a2ee7eae6c8f32b218d18a7647d4bb53a39a04"
+        },
+        "moyera-london-london-advisory-hero-poster-640-08d25fb2ce60.jpg": {
+          "width": 640,
+          "height": 360,
+          "format": "JPEG",
+          "bytes": 19667,
+          "sha256": "08d25fb2ce6071b604b9085d973478ed091c73ae3bafa073ade4de8cd3706e4e"
+        },
+        "moyera-london-london-advisory-hero-poster-768-8efe4243f835.webp": {
+          "width": 768,
+          "height": 432,
+          "format": "WEBP",
+          "bytes": 12324,
+          "sha256": "8efe4243f83530fec851a4fa8c90aecd2b80e94b193ceb9cb3316e7247d416b9"
+        },
+        "moyera-london-london-advisory-hero-poster-768-855cda7fad5d.jpg": {
+          "width": 768,
+          "height": 432,
+          "format": "JPEG",
+          "bytes": 25334,
+          "sha256": "855cda7fad5d9607f459f75b9f1af7352095326c87e11c685185977bca624b6c"
+        },
+        "moyera-london-london-advisory-hero-poster-900-d91d445e27dd.webp": {
+          "width": 900,
+          "height": 506,
+          "format": "WEBP",
+          "bytes": 14922,
+          "sha256": "d91d445e27dd0e11641c299ddc4e6832da4f080ae1ce751a0b402ae4c4af0787"
+        },
+        "moyera-london-london-advisory-hero-poster-900-f0e73f00eeac.jpg": {
+          "width": 900,
+          "height": 506,
+          "format": "JPEG",
+          "bytes": 32000,
+          "sha256": "f0e73f00eeac0622c0eb74bce895db0a781dba122fe4b6f8b023492a8ad9bbdc"
+        },
+        "moyera-london-london-advisory-hero-poster-1024-00b33449db60.webp": {
+          "width": 1024,
+          "height": 576,
+          "format": "WEBP",
+          "bytes": 16940,
+          "sha256": "00b33449db609abfd5d0f7d05c21157107680628289911d03b401fdf4da3b670"
+        },
+        "moyera-london-london-advisory-hero-poster-1024-a12e53b9235a.jpg": {
+          "width": 1024,
+          "height": 576,
+          "format": "JPEG",
+          "bytes": 37806,
+          "sha256": "a12e53b9235a608cc7739746081b5cbc5333ee4a9a7330e5480eb1cdb6f37047"
+        },
+        "moyera-london-london-advisory-hero-poster-1280-e8e92229b97a.webp": {
+          "width": 1280,
+          "height": 720,
+          "format": "WEBP",
+          "bytes": 23308,
+          "sha256": "e8e92229b97a2833bc69f91440dbbef5a128af4465c293077588471e7445918b"
+        },
+        "moyera-london-london-advisory-hero-poster-1280-6db2ffacf551.jpg": {
+          "width": 1280,
+          "height": 720,
+          "format": "JPEG",
+          "bytes": 52513,
+          "sha256": "6db2ffacf551624c5b4d3ce01fe95429c05a4378dc612e89542f1c3699800170"
+        },
+        "moyera-london-london-advisory-hero-poster-1600-70893e2a827a.webp": {
+          "width": 1600,
+          "height": 900,
+          "format": "WEBP",
+          "bytes": 31626,
+          "sha256": "70893e2a827a59fa140613be36e50ddfd00cf3d9d186db2af43b90a96bf6d6fa"
+        },
+        "moyera-london-london-advisory-hero-poster-1600-07dc0e5f3735.jpg": {
+          "width": 1600,
+          "height": 900,
+          "format": "JPEG",
+          "bytes": 69540,
+          "sha256": "07dc0e5f3735c9f2f74f3b220a1be4e4494f1462ffc2799a9d0ce80277b01c42"
+        }
+      }
+    }
+  ]
+}

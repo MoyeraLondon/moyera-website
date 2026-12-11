@@ -1,0 +1,33 @@
+{
+  "authorisedOn": "2026-12-08",
+  "sourceVersion": "0.5",
+  "paragraphs": [
+    {
+      "sectionId": "who-we-share-it-with",
+      "original": "Suppliers who support our business: Microsoft 365 (email, video conference provider and document storage), Netlify (website hosting), Revolut (business banking) ",
+      "runs": [
+        {
+          "text": "Suppliers who support our business:",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": " Microsoft 365 (email, video conference provider and document storage), Netlify (website hosting), Revolut (business banking), Resend (website enquiry email delivery), Google (website analytics and advertising measurement, only with your cookie consent)",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    },
+    {
+      "sectionId": "cookies",
+      "original": "Our website uses strictly necessary cookies to make it work. We use analytics or marketing cookies only with your consent, which you can give or withdraw through the cookie banner. ",
+      "runs": [
+        {
+          "text": "Our website uses strictly necessary storage to remember your cookie choice. We use Google analytics and advertising cookies only with your consent, which you can give or withdraw at any time through the cookie banner or “Cookie settings” at the bottom of every page. Our Cookies Policy lists the cookies we use.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ]
+}

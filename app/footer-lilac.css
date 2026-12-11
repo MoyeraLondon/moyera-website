@@ -1,0 +1,218 @@
+/* Shared footer only. Import after footer-refinement.css and responsive.css. */
+.site-footer.footer-london {
+  --footer-column-tracks: repeat(3, minmax(0, 1fr));
+  --footer-column-gap: 36px;
+  width: 100%;
+  background: #e7e1ef;
+  color: #1f1a26;
+  border-top: 0;
+}
+
+/* Let the same full-width lilac surface show through every inner area. */
+.site-footer.footer-london > .wrap,
+.site-footer.footer-london .footer-top,
+.site-footer.footer-london .footer-contact,
+.site-footer.footer-london .footer-socials,
+.site-footer.footer-london .footer-social-links,
+.site-footer.footer-london .footer-bottom,
+.site-footer.footer-london .footer-sitemap,
+.site-footer.footer-london .footer-sitemap nav,
+.site-footer.footer-london .footer-sitemap ul,
+.site-footer.footer-london .footer-colophon,
+.site-footer.footer-london .footer-registration,
+.site-footer.footer-london .footer-brand,
+.site-footer.footer-london .footer-brand .wordmark {
+  background: transparent;
+}
+
+.site-footer.footer-london a,
+.site-footer.footer-london .footer-business-name,
+.site-footer.footer-london .footer-contact > p,
+.site-footer.footer-london .footer-registration,
+.site-footer.footer-london .footer-motto {
+  color: #1f1a26;
+}
+
+.site-footer.footer-london a {
+  text-decoration: none;
+}
+
+.site-footer.footer-london .eyebrow,
+.site-footer.footer-london .footer-top > p,
+.site-footer.footer-london .footer-social-links,
+.site-footer.footer-london .footer-social-links a,
+.site-footer.footer-london .footer-social-links svg {
+  color: #4e3554;
+}
+
+/* Exactly two internal rules: above the sitemap and company details. */
+.site-footer.footer-london .footer-bottom,
+.site-footer.footer-london .footer-bottom > .footer-colophon {
+  border-top: 1px solid rgba(78, 53, 84, 0.25);
+}
+
+/* Two-thirds of the actual compact/refinement divider spacing. */
+.site-footer.footer-london .footer-top {
+  padding-bottom: 20px;
+}
+
+.site-footer.footer-london .footer-bottom {
+  padding-top: 12px;
+  row-gap: calc(32px * 2 / 3);
+}
+
+.site-footer.footer-london .footer-bottom > .footer-colophon {
+  padding-top: 12px;
+}
+
+.site-footer.footer-london a:hover {
+  color: #4e3554;
+  text-decoration-line: underline;
+  text-decoration-color: #4e3554;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.site-footer.footer-london .footer-social-links a:hover {
+  background: transparent;
+}
+
+.site-footer.footer-london a:focus-visible {
+  outline: 2px solid #4e3554;
+  outline-offset: 4px;
+}
+
+/* Both desktop rows use the same three tracks and two gutters. */
+.site-footer.footer-london .footer-bottom > .footer-sitemap {
+  grid-template-columns: var(--footer-column-tracks);
+  column-gap: var(--footer-column-gap);
+  row-gap: 12px;
+}
+
+/* Preserve DOM/reading order: Home, Services, Flagship, then About, etc. */
+.site-footer.footer-london
+  .footer-sitemap
+  nav[aria-labelledby="footer-explore-heading"]
+  ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  column-gap: var(--footer-column-gap);
+}
+
+.site-footer.footer-london .footer-sitemap ul {
+  row-gap: 12px;
+}
+
+.site-footer.footer-london .footer-sitemap li {
+  min-width: 0;
+}
+
+.site-footer.footer-london .footer-sitemap a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding-block: 8px;
+  overflow-wrap: break-word;
+}
+
+.site-footer.footer-london .footer-social-links a {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@media (min-width: 801px) {
+  .site-footer.footer-london .footer-top {
+    grid-template-columns: var(--footer-column-tracks);
+    column-gap: var(--footer-column-gap);
+  }
+
+  .site-footer.footer-london
+    .footer-sitemap
+    nav[aria-labelledby="footer-explore-heading"] {
+    display: grid;
+    grid-column: 1 / span 2;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--footer-column-gap);
+  }
+
+  .site-footer.footer-london
+    .footer-sitemap
+    nav[aria-labelledby="footer-explore-heading"]
+    > .eyebrow,
+  .site-footer.footer-london
+    .footer-sitemap
+    nav[aria-labelledby="footer-explore-heading"]
+    > ul {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer.footer-london
+    .footer-sitemap
+    nav[aria-labelledby="footer-legal-heading"] {
+    grid-column: 3;
+  }
+
+  /* Compact desktop rows; the base 44px target remains on phones/tablets. */
+  .site-footer.footer-london .footer-sitemap a {
+    min-height: 0;
+    padding-block: 0;
+  }
+
+  @supports (grid-template-columns: subgrid) {
+    .site-footer.footer-london
+      .footer-sitemap
+      nav[aria-labelledby="footer-explore-heading"],
+    .site-footer.footer-london
+      .footer-sitemap
+      nav[aria-labelledby="footer-explore-heading"]
+      > ul {
+      grid-template-columns: subgrid;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .site-footer.footer-london .footer-bottom > .footer-sitemap {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 12px;
+  }
+
+  .site-footer.footer-london
+    .footer-sitemap
+    nav[aria-labelledby="footer-explore-heading"]
+    ul {
+    column-gap: 16px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  /* The wrap's row gap is the space above the first divider on phones. */
+  .site-footer.footer-london > .wrap {
+    row-gap: calc(28px * 2 / 3);
+  }
+
+  /* Restore real boxes: display: contents would hide the first divider. */
+  .site-footer.footer-london .footer-top,
+  .site-footer.footer-london .footer-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .site-footer.footer-london .footer-top {
+    padding-bottom: 0;
+  }
+
+  .site-footer.footer-london .footer-bottom {
+    padding-top: calc(28px * 2 / 3);
+    row-gap: calc(28px * 2 / 3);
+  }
+
+  /* Match the scoped refinement selector, which already beats the legacy 20px. */
+  .site-footer.footer-london .footer-bottom > .footer-colophon {
+    padding-top: 12px;
+  }
+}

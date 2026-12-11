@@ -1,0 +1,120 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Governance Consultancy London | MOYERA London"
+    },
+    {
+      "path": "/what-we-do",
+      "title": "What We Do: Governance & Change | MOYERA London"
+    },
+    {
+      "path": "/about",
+      "title": "Governance: Our MOYERA Approach | MOYERA London"
+    },
+    {
+      "path": "/insights",
+      "title": "Insights on Governance & AI | MOYERA London"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact: Book a Discovery Session | MOYERA London"
+    },
+    {
+      "path": "/our-story",
+      "title": "Our Story: African Roots & Change | MOYERA London"
+    },
+    {
+      "path": "/academy",
+      "title": "Academy: AI & Leadership Training | MOYERA London"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy & Your Data Rights | MOYERA London"
+    },
+    {
+      "path": "/cookies",
+      "title": "Cookies Policy & Your Choices | MOYERA London"
+    },
+    {
+      "path": "/training-development",
+      "title": "AI leadership training London | MOYERA London"
+    },
+    {
+      "path": "/digital-transformation-implementation",
+      "title": "Digital transformation consulting | MOYERA London"
+    },
+    {
+      "path": "/ai-strategy-governance",
+      "title": "Governance Consulting for AI | MOYERA London"
+    },
+    {
+      "path": "/academy/executive-digital-transformation",
+      "title": "Executive Digital Transformation | MOYERA London"
+    },
+    {
+      "path": "/academy/ai-for-leaders",
+      "title": "AI for Leaders & Decision-Makers | MOYERA London"
+    },
+    {
+      "path": "/academy/ai-foundations",
+      "title": "AI Foundation Skills Course | MOYERA London"
+    },
+    {
+      "path": "/academy/ai-intermediate",
+      "title": "AI Intermediate Training | MOYERA London"
+    },
+    {
+      "path": "/academy/ai-advanced",
+      "title": "AI Advanced Training Course | MOYERA London"
+    },
+    {
+      "path": "/academy/ai-governance",
+      "title": "AI Governance Training Course | MOYERA London"
+    },
+    {
+      "path": "/academy/project-management",
+      "title": "Project Management Training | MOYERA London"
+    },
+    {
+      "path": "/academy/product-management",
+      "title": "Project & Product Management | MOYERA London"
+    },
+    {
+      "path": "/academy/agile-scrum",
+      "title": "Agile and Scrum Training | MOYERA London"
+    },
+    {
+      "path": "/academy/digital-leadership",
+      "title": "Digital Leadership Training | MOYERA London"
+    },
+    {
+      "path": "/academy/organisational-change",
+      "title": "Organisational Change Management | MOYERA London"
+    },
+    {
+      "path": "/academy/design-thinking",
+      "title": "Design Thinking Training | MOYERA London"
+    },
+    {
+      "path": "/academy/professional-digital-skills",
+      "title": "Digital Skills for Professionals | MOYERA London"
+    },
+    {
+      "path": "/insights/everyones-using-ai-almost-nobody-can-prove-its-working",
+      "title": "Using AI: prove it works | MOYERA London"
+    },
+    {
+      "path": "/insights/why-ai-governance-has-to-come-before-ai-adoption-in-the-public-sector",
+      "title": "AI Governance Before AI Adoption | MOYERA London"
+    },
+    {
+      "path": "/insights/change-adoption-the-part-of-every-tech-rollout-that-gets-underfunded",
+      "title": "Change adoption in tech rollouts | MOYERA London"
+    },
+    {
+      "path": "/insights/:slug",
+      "title": "Published Insight"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+/* Only the comparison after all four programme articles opts into this treatment. */
+.flagship-offers-page .delivery-note.programme-comparison {
+  margin-top: 40px;
+  padding: clamp(24px, 3vw, 36px);
+  border-left: 3px solid #4e3554;
+  background: #f7f4ef;
+  color: #1f1a26;
+}
+
+.flagship-offers-page .programme-comparison > h2 {
+  margin: 0 0 20px;
+  color: #4e3554;
+}
+
+.flagship-offers-page .programme-comparison > h2 em {
+  font-style: italic;
+}
+
+.flagship-offers-page .programme-comparison-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.flagship-offers-page .programme-comparison-columns > div {
+  min-width: 0;
+}
+
+.flagship-offers-page .programme-comparison-columns h3.eyebrow {
+  margin: 0 0 8px;
+  color: #4e3554;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.flagship-offers-page .programme-comparison-columns h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding-block: 6px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.flagship-offers-page .programme-comparison-columns h3 a:focus-visible {
+  outline: 2px solid #4e3554;
+  outline-offset: 4px;
+}
+
+.flagship-offers-page .programme-comparison-columns p {
+  max-width: none;
+  margin: 0 0 8px;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.flagship-offers-page .programme-comparison-columns p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .flagship-offers-page .programme-comparison-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .flagship-offers-page .programme-comparison-columns h3.eyebrow {
+    font-size: 12px !important;
+  }
+}

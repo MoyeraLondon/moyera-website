@@ -1,0 +1,38 @@
+{
+  "name": "MOYERA",
+  "email": "info@moyera.com",
+  "location": "London, United Kingdom",
+  "tagline": "A New Era of Understanding.",
+  "publicOrigin": "https://moyera.com",
+  "socialLinks": [],
+  "shellImage": "/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-1.webp",
+  "studiosImage": "/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-2.webp",
+  "founder": {
+    "name": "",
+    "biography": "",
+    "image": "/images/moyera-london-stephane-forbes-founder-hq.jpg"
+  },
+  "deliveryConfigured": false,
+  "businessMedia": {
+    "london": {
+      "video": "/manus-storage/london-advisory-african-team-v4_f41a71a5.mp4",
+      "poster": "/manus-storage/london-advisory-african-team-poster-v4_e82359b0.webp",
+      "image": "/manus-storage/consultation-v2_2f417dab.webp",
+      "alt": "Illustrative stock photograph of a diverse professional group, including Black professionals, discussing ideas around a conference table.",
+      "credit": "Christina @ wocintechchat.com / Unsplash",
+      "source": "https://unsplash.com/photos/people-on-conference-table-looking-at-talking-woman-Q80LYxv_Tbs",
+      "videoCredit": "Pavel Danilyuk / Pexels",
+      "videoSource": "https://www.pexels.com/video/man-arriving-at-a-business-presentation-8716428/"
+    },
+    "studios": {
+      "video": "/manus-storage/studios-ambient_ba347aae.mp4",
+      "poster": "/manus-storage/studios-poster_c77eda6b.webp",
+      "image": "/manus-storage/moyera-studios-creative-process-v3_eaa09835.webp",
+      "alt": "Behind-the-scenes creative process: a person adjusting another person’s white head wrap during an outdoor shoot.",
+      "credit": "Owner-supplied photography",
+      "source": "Owner-supplied _MG_7812.CR2",
+      "videoCredit": "Nino Souza / Pexels",
+      "videoSource": "https://www.pexels.com/video/close-up-view-of-a-person-using-a-video-camera-12991847/"
+    }
+  }
+}

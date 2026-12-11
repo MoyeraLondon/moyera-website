@@ -1,0 +1,68 @@
+[
+  {
+    "basename": "moyera-london-privacy-policy-hero",
+    "sourceSha256": "2a3bb787dfb18ed4e48187e0246fdc82fdc406352a0d6b3570db906ebec48b52",
+    "sourceWidth": 1920,
+    "sourceHeight": 1279,
+    "quality": 80,
+    "variants": [
+      {
+        "width": 768,
+        "height": 512,
+        "webp": "/images/legal/moyera-london-privacy-policy-hero-768.webp",
+        "webpBytes": 22448,
+        "jpg": "/images/legal/moyera-london-privacy-policy-hero-768.jpg",
+        "jpgBytes": 48732
+      },
+      {
+        "width": 1280,
+        "height": 853,
+        "webp": "/images/legal/moyera-london-privacy-policy-hero-1280.webp",
+        "webpBytes": 40338,
+        "jpg": "/images/legal/moyera-london-privacy-policy-hero-1280.jpg",
+        "jpgBytes": 105421
+      },
+      {
+        "width": 1920,
+        "height": 1279,
+        "webp": "/images/legal/moyera-london-privacy-policy-hero.webp",
+        "webpBytes": 73792,
+        "jpg": "/images/legal/moyera-london-privacy-policy-hero.jpg",
+        "jpgBytes": 218995
+      }
+    ]
+  },
+  {
+    "basename": "moyera-london-cookies-policy-hero",
+    "sourceSha256": "8df583a997ed65efc35699b9d9226a55a2dd5460c51a4d505d697992fdcdb7c3",
+    "sourceWidth": 1920,
+    "sourceHeight": 1277,
+    "quality": 80,
+    "variants": [
+      {
+        "width": 768,
+        "height": 511,
+        "webp": "/images/legal/moyera-london-cookies-policy-hero-768.webp",
+        "webpBytes": 17878,
+        "jpg": "/images/legal/moyera-london-cookies-policy-hero-768.jpg",
+        "jpgBytes": 35829
+      },
+      {
+        "width": 1280,
+        "height": 851,
+        "webp": "/images/legal/moyera-london-cookies-policy-hero-1280.webp",
+        "webpBytes": 33858,
+        "jpg": "/images/legal/moyera-london-cookies-policy-hero-1280.jpg",
+        "jpgBytes": 76995
+      },
+      {
+        "width": 1920,
+        "height": 1277,
+        "webp": "/images/legal/moyera-london-cookies-policy-hero.webp",
+        "webpBytes": 56572,
+        "jpg": "/images/legal/moyera-london-cookies-policy-hero.jpg",
+        "jpgBytes": 151779
+      }
+    ]
+  }
+]

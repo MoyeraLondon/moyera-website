@@ -1,0 +1,94 @@
+/* Related marble banners: distinct crops, unchanged content and geometry. */
+.page-hero.consulting-page-banner {
+  background:
+    linear-gradient(rgba(78, 53, 84, 0.75), rgba(78, 53, 84, 0.75)),
+    image-set(url("/images/moyera-london-marble-texture.webp") type("image/webp"), url("/images/moyera-london-marble-texture.jpg") type("image/jpeg")) var(--banner-photo-position, 50% 50%) / cover no-repeat;
+  height: 300px;
+  min-height: 300px;
+  padding-block: 40px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+.page-hero.consulting-page-banner.services-page-hero {
+  --banner-photo-position: 0% 10%;
+}
+.page-hero.consulting-page-banner.programmes-page-hero {
+  --banner-photo-position: 33% 35%;
+}
+.page-hero.consulting-page-banner.about-page-hero {
+  --banner-photo-position: 67% 65%;
+}
+.page-hero.consulting-page-banner.insights-page-hero {
+  --banner-photo-position: 100% 90%;
+}
+.page-hero.consulting-page-banner > .wrap {
+  width: 100%;
+  border-left: 0;
+  container-type: inline-size;
+}
+.page-hero.consulting-page-banner h1 {
+  font-size: min(clamp(40px, 4.7vw, 66px), 7.2cqw);
+  max-width: none;
+  white-space: nowrap;
+}
+.page-hero.consulting-page-banner h1,
+.page-hero.consulting-page-banner h1 em,
+.page-hero.consulting-page-banner .eyebrow,
+.page-hero.consulting-page-banner .hero-bottom p {
+  color: #fff;
+}
+.page-hero.consulting-page-banner .hero-bottom {
+  min-height: 76px;
+  align-items: center;
+}
+.page-hero.consulting-page-banner .banner-diagnostic-button {
+  background: #fff;
+  color: #4e3554;
+  border: 0;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 48px;
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.page-hero.consulting-page-banner .banner-diagnostic-button:hover,
+.page-hero.consulting-page-banner .banner-diagnostic-button:focus-visible {
+  background: #4e3554;
+  color: #fff;
+}
+@media (max-width: 620px) {
+  .page-hero.consulting-page-banner {
+    height: 400px;
+    min-height: 400px;
+  }
+  .page-hero.consulting-page-banner .hero-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 180px;
+    gap: 20px;
+  }
+  .page-hero.consulting-page-banner .hero-bottom p {
+    margin: 0;
+  }
+  .page-hero.consulting-page-banner .banner-diagnostic-button {
+    max-width: 100%;
+    padding-inline: 16px;
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-hero.consulting-page-banner .banner-diagnostic-button {
+    transition: none;
+  }
+}

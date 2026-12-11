@@ -1,0 +1,218 @@
+/* Native <picture> has no layout box, while all classes/styles stay on its img.
+   display: contents does NOT change DOM parentage. These scoped bridges preserve
+   existing direct-child rules until main updates the original selectors. */
+picture.site-image-picture {
+  display: contents;
+}
+
+/* Banner frame and the approved overlays remain owned by photo-banners.css. */
+.page-hero-photo > picture.site-image-picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+.page-hero-with-photo.services-page-hero .page-hero-photo > picture.site-image-picture > img {
+  top: auto;
+  bottom: 0;
+  height: 200%;
+  object-position: 50% 100%;
+}
+.page-hero-with-photo.about-page-hero .page-hero-photo > picture.site-image-picture > img {
+  object-position: 100% 50%;
+}
+.page-hero-photo--marble > picture.site-image-picture > img {
+  filter: none;
+}
+/* New Insights photograph replaces the old enlarged cottonbro crop. Position is
+   a CSS-only starting point; main confirms woman/right-side framing in preview. */
+.page-hero-with-photo.insights-page-hero .page-hero-photo > picture.site-image-picture > img[data-site-image="insights"] {
+  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 75% 50%;
+  filter: grayscale(1);
+}
+
+/* London service-scope photos. No change to frame proportions or zoom policy. */
+.service-scope-photo > picture.site-image-picture > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.06);
+}
+.service-scope-photo--training > picture.site-image-picture > img {
+  object-position: 50% 50%;
+}
+.service-scope-photo--digital > picture.site-image-picture > img {
+  inset: auto 0 auto auto;
+  top: 65%;
+  width: 165%;
+  max-width: none;
+  height: 165%;
+  object-position: 100% 50%;
+  transform: translateY(-50%);
+}
+.service-scope-photo--ai > picture.site-image-picture > img {
+  object-position: 50% 35%;
+}
+
+/* Programme img class remains on img, not picture; keep overlay siblings intact. */
+.flagship-strip .programme-photo-card > picture.site-image-picture > .programme-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 350ms ease;
+  filter: grayscale(1) contrast(1.08);
+}
+.flagship-strip .programme-photo-card:hover > picture.site-image-picture > .programme-photo,
+.flagship-strip .programme-photo-card:focus-visible > picture.site-image-picture > .programme-photo {
+  transform: scale(1.045);
+}
+
+/* Existing descendants already work through picture; retain CSS-only grayscale
+   for the new colour founder source, without altering its original image bytes. */
+.experience-inline-photo > picture.site-image-picture > img[data-site-image="founder"] {
+  filter: grayscale(1);
+}
+
+/* Legacy/archive visual containers, only when explicitly using SiteImage. */
+.studios-panel > picture.site-image-picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.45;
+}
+.studios-hero > picture.site-image-picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+.project-detail-image > picture.site-image-picture > img {
+  width: 100%;
+  max-height: 760px;
+  object-fit: contain;
+}
+.studio-light-table .stock-story-image > picture.site-image-picture > img {
+  height: calc(100% - 33px);
+  top: 33px;
+  filter: saturate(0.65);
+}
+.consultancy-light-table .stock-story-image > picture.site-image-picture > img {
+  height: calc(100% - 33px);
+  top: 33px;
+  filter: saturate(0.75);
+}
+.studio-light-table .stock-story-image > picture.site-image-picture > img.studio-supplied-photo {
+  position: relative;
+  top: 0;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+}
+
+@media (max-width: 767.98px) {
+  .page-hero-with-photo.about-page-hero .page-hero-photo > picture.site-image-picture > img {
+    object-position: 50% 50%;
+  }
+}
+@media (max-width: 560px) {
+  .studios-hero > picture.site-image-picture > img {
+    object-position: 62% 50%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flagship-strip .programme-photo-card > picture.site-image-picture > .programme-photo {
+    transition: none;
+  }
+  .flagship-strip .programme-photo-card:hover > picture.site-image-picture > .programme-photo,
+  .flagship-strip .programme-photo-card:focus-visible > picture.site-image-picture > .programme-photo {
+    transform: none;
+  }
+}
+
+/* Delivery-only replacements of the existing decorative background layers.
+   Frames, crop positions, overlays and interaction styling remain unchanged. */
+.method-visual-placeholder {
+  position: relative;
+  background-image: none;
+}
+.method-visual-placeholder .method-texture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: none;
+}
+.our-values-marble::before {
+  background-image: none;
+}
+.our-values-marble .values-texture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--marble-position);
+  transform: scale(1.4);
+  transform-origin: var(--marble-position);
+  filter: none;
+}
+
+/* The foreground banner photo is opaque and already includes its approved wash. */
+.page-hero.consulting-page-banner.page-hero-with-photo {
+  background-image: none;
+  background-color: #4e3554;
+}
+.section.muted-section.service-outcomes-section:has(> .editorial-split .outcome-row) {
+  position: relative;
+  isolation: isolate;
+  background-image: none;
+}
+.service-outcomes-section .service-outcomes-texture {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.22;
+  filter: none;
+  pointer-events: none;
+}
+
+/* display:contents does not remove DOM parentage: preserve Home's poster rules. */
+#main > .cinematic-hero.cinematic-homepage > .motion-media > picture.site-image-picture > .motion-poster {
+  filter: none;
+  object-fit: cover;
+  object-position: 100% 50%;
+}
+@media (max-width: 767.98px) {
+  #main > .cinematic-hero.cinematic-homepage > .motion-media > picture.site-image-picture > .motion-poster {
+    object-position: 0% 50%;
+  }
+}

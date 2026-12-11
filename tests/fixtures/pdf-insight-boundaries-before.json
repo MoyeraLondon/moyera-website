@@ -1,0 +1,73 @@
+{
+  "sha": "a6812d87f9906cf938c9b58aa2209d422a1f9428",
+  "protected": {
+    "package.json": "a1b784da7b20c1ebe767a58f29ffde5edc4e8acc62fe4580b7d356f488ac4d39",
+    "pnpm-lock.yaml": "bf8e61b68cfad3e56bc7c938293c4ec3c89369db14a3678c23baa00e7f0a25d3",
+    "next.config.ts": "575a82f9473066df434eb724dc5ada2e62ef701cdd1a9f4d55416a2a0b35912f",
+    "app/layout.tsx": "61c94957854f34b6a748a559e5415b625be2e4e19c6b885069c088d15de5a184",
+    "app/api/contact/route.ts": "ad4c2d1a04a6e8c278f1f25d16a104d925a9fc771a33d13b91a496653ebf0f3f",
+    "app/api/enquiries/route.ts": "f45c6c64069ce145b7c4839ce2dd5cf93ba4c979751ea5eb54dec69fe6eb09d1",
+    "components/ContactEnquiryForm.tsx": "9e39c80c8ea5eeb43c454209f6a47678e251798942a6370f6692c9f01887df3b",
+    "lib/contact-enquiry.ts": "82e528a96c7a56700de6d107e5db2989ade36c25fde9b2f142efd0c75a912113",
+    "components/Header.tsx": "f64838505a400d11caa3dd2f0649cdf2ffd7837b4256e853f6e4a9b20bbeebce",
+    "components/Footer.tsx": "8265ec5b468719c282079f3a6b1006c49babef0368c7f808d6499c7adb274a0b",
+    "components/MotionMedia.tsx": "1a85f60005c51936a5a91e2fc2fc9dbe473136b6243c8eab3f0c1930bef5bf55",
+    "content/site.json": "7ce45fbcb9d56fa2e7312be2c208875ca27256658ddcfe7610bf304c74c611c3",
+    "content/services.json": "6d74b5e248e5ad1667cf13592a2a89bbec9d51dbdb2a22bf2a99d21c46a2e655",
+    "content/courses.json": "7e2e2269ae76293b70a6fc93706ea7858d0abbd87cd9ec0a410463827a0ff41c"
+  },
+  "articles": [
+    {
+      "slug": "ai-governance-before-adoption-public-sector",
+      "title": "Why AI governance has to come before AI adoption in the public sector",
+      "category": "AI Governance",
+      "excerpt": "Public institutions need a clear basis for responsible AI decisions before tools become embedded in everyday services.",
+      "label": "Perspective",
+      "image": "/images/moyera-london-insights-ai-governance.jpg",
+      "body": [
+        {
+          "heading": "Start with public purpose",
+          "text": "AI adoption in the public sector should begin with the public purpose, the decision being supported and the people affected. A clear purpose makes it easier to assess value, proportionality and risk before procurement or implementation begins."
+        },
+        {
+          "heading": "Governance is an enabler",
+          "text": "Clear ownership, acceptable-use rules, human oversight and routes for challenge do not need to slow innovation. They give teams a practical basis for deciding which uses are appropriate and what controls should travel with them."
+        },
+        {
+          "heading": "Adoption follows understanding",
+          "text": "When leaders, professionals and communities understand how a system is intended to work, adoption becomes more deliberate. Governance creates the conditions for responsible experimentation and accountable scale."
+        }
+      ],
+      "author": "MOYERA London",
+      "date": "10 November 2026",
+      "readingTime": "4 min read",
+      "isSample": true
+    },
+    {
+      "slug": "change-adoption-underfunded-tech-rollout",
+      "title": "Change adoption: the part of every tech rollout that gets underfunded",
+      "category": "Digital Transformation",
+      "excerpt": "Technology can be delivered on time and still fail to create value if ownership, confidence and everyday adoption are left until the end.",
+      "label": "Perspective",
+      "image": "/images/moyera-london-insights-change-adoption.jpg",
+      "body": [
+        {
+          "heading": "A rollout is not a result",
+          "text": "Going live marks a delivery milestone, not the end of the change. The value appears when people can use the new process or product confidently and when leaders can see whether it is improving the work."
+        },
+        {
+          "heading": "Fund the human work",
+          "text": "Listening, role-based support, practical training, manager involvement and feedback loops need time and ownership. Treating these as optional extras creates predictable friction after launch."
+        },
+        {
+          "heading": "Adoption is measurable",
+          "text": "Teams can agree signals before implementation: usage, quality, cycle time, confidence, exceptions and unresolved barriers. Evidence makes adoption a leadership responsibility rather than a vague hope."
+        }
+      ],
+      "author": "MOYERA London",
+      "date": "10 November 2026",
+      "readingTime": "4 min read",
+      "isSample": true
+    }
+  ]
+}

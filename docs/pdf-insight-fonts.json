@@ -1,0 +1,28 @@
+[
+  {
+    "family": "lora",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+    "sourceSha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+    "file": "fonts/moyera-london-pdf-lora-v1.woff2",
+    "bytes": 39452,
+    "usedWeights": [
+      400,
+      600,
+      700
+    ],
+    "licence": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt"
+  },
+  {
+    "family": "inter",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+    "sourceSha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "file": "fonts/moyera-london-pdf-inter-v1.woff2",
+    "bytes": 72112,
+    "usedWeights": [
+      400,
+      600,
+      700
+    ],
+    "licence": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt"
+  }
+]

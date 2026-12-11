@@ -1,0 +1,122 @@
+{
+  "sourceFile": "public/manus-storage/moyera-purple-portrait_9e44ab53.jpg",
+  "sourceSha256": "c20728a9bbdc8533d004d275eb24e38ed21fb2976a22afa7bcc7c735235047d2",
+  "originalWidth": 2048,
+  "originalHeight": 1365,
+  "alt": "Profile of a woman with green binary code projected across her face against a purple background.",
+  "quality": 80,
+  "outputs": [
+    {
+      "file": "moyera-london-insights-ai-value-320-ace2936a17ba.webp",
+      "width": 320,
+      "height": 213,
+      "format": "WEBP",
+      "bytes": 3552,
+      "sha256": "ace2936a17ba6d13b227e7766de0d03a8cdf939cfb872a221b431df30842c530"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-320-79ddbba2c378.jpg",
+      "width": 320,
+      "height": 213,
+      "format": "JPEG",
+      "bytes": 6394,
+      "sha256": "79ddbba2c378bae7c248d942489dde4ab8205adbfa7161801fb06e6899390364"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-480-4822b6490ad8.webp",
+      "width": 480,
+      "height": 320,
+      "format": "WEBP",
+      "bytes": 6232,
+      "sha256": "4822b6490ad8f6698623119fee43577171d2dfbf6f565590455b620f4dc6304b"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-480-9f094748158b.jpg",
+      "width": 480,
+      "height": 320,
+      "format": "JPEG",
+      "bytes": 11628,
+      "sha256": "9f094748158b69202847df0448ae6caeb397432e2b7350d613d1d2bac4429fb8"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-640-a827925f8db3.webp",
+      "width": 640,
+      "height": 427,
+      "format": "WEBP",
+      "bytes": 9586,
+      "sha256": "a827925f8db39b96e60f0a4d55b27dd998e12dd204d5f4456641b562890922de"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-640-f3321e47e60e.jpg",
+      "width": 640,
+      "height": 427,
+      "format": "JPEG",
+      "bytes": 18392,
+      "sha256": "f3321e47e60e58326ea50092cc3a3f66523c8c2694829a2df51983b954136c52"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-900-010b03ca6de0.webp",
+      "width": 900,
+      "height": 600,
+      "format": "WEBP",
+      "bytes": 15838,
+      "sha256": "010b03ca6de0da3f9aa98ee4ef5de5c4058ee1ae57cc779d88ec49426556d471"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-900-61b3be01cee6.jpg",
+      "width": 900,
+      "height": 600,
+      "format": "JPEG",
+      "bytes": 32052,
+      "sha256": "61b3be01cee6dc095eeba8a3277ba89efb8d0f06cec5d448e9a60763eabea771"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1024-7139a9c3af4e.webp",
+      "width": 1024,
+      "height": 682,
+      "format": "WEBP",
+      "bytes": 19242,
+      "sha256": "7139a9c3af4e85500ac24cbd069a1c5ec8ed1ffe239fe30309df64a4e13f60f9"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1024-a556cea5404d.jpg",
+      "width": 1024,
+      "height": 682,
+      "format": "JPEG",
+      "bytes": 39727,
+      "sha256": "a556cea5404db1fe1c464b022793c7fa1ccbbc2a952d06932eaed70083c7f614"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1280-f1dd03632a98.webp",
+      "width": 1280,
+      "height": 853,
+      "format": "WEBP",
+      "bytes": 26372,
+      "sha256": "f1dd03632a98c5e9a566302f3b4f24bd16f3786cbb4d4135e192afcd9d35bf1c"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1280-1c3b06632009.jpg",
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 58464,
+      "sha256": "1c3b066320094f6ca753d754a9c068548e07a6b232069d5c75acce61b5117dfc"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1600-04db52c6a65b.webp",
+      "width": 1600,
+      "height": 1066,
+      "format": "WEBP",
+      "bytes": 37332,
+      "sha256": "04db52c6a65ba54b26e3d97d7880cd6b2601ea66e857bdec129ec656e4615d50"
+    },
+    {
+      "file": "moyera-london-insights-ai-value-1600-b6bf4f7b9b8b.jpg",
+      "width": 1600,
+      "height": 1066,
+      "format": "JPEG",
+      "bytes": 86137,
+      "sha256": "b6bf4f7b9b8b652686650b92d091c10d78b5d507b094f2db38e7bc4b7d36f80c"
+    }
+  ]
+}

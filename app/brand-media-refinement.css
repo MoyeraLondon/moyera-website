@@ -1,0 +1,26 @@
+/* Item 2: desaturate only the homepage footage and its fallback poster.
+   Keep the shade and all foreground/control layers outside the filter. */
+.cinematic-hero.cinematic-homepage > .motion-media > .motion-video,
+.cinematic-hero.cinematic-homepage > .motion-media > .motion-poster {
+  filter: grayscale(100%);
+}
+
+/* Replace (rather than stack onto) the legacy .motion-shade and
+   .cinematic-london .motion-shade gradients with one independent plum layer. */
+.cinematic-hero.cinematic-homepage > .motion-media > .motion-shade {
+  background: rgba(78, 53, 84, 0.55);
+}
+
+/* Item 8: DetailPages.ServicePage owns this outcomes section for every service.
+   The outcome-row hook excludes unrelated muted founder/about/portfolio bands.
+   Layer the unchanged brushstroke below the plum wash; cover preserves its ratio.
+   Existing white copy, numbers, dividers, spacing and layout remain untouched. */
+.section.muted-section:has(> .editorial-split .outcome-row) {
+  background-color: #4e3554;
+  background-image:
+    linear-gradient(rgba(78, 53, 84, 0.78), rgba(78, 53, 84, 0.78)),
+    image-set(url("/images/moyera-london-brushstroke-texture.webp") type("image/webp"), url("/images/moyera-london-brushstroke-texture.jpg") type("image/jpeg"));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

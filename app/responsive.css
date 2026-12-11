@@ -1,0 +1,340 @@
+/* Glyph-free list markers, explicitly requested at every viewport. */
+.method-deliverables li::before,
+.method-light .method-deliverables li::before,
+.flagship-offer ul li::before,
+.leadership-card li::before,
+.deliverables-list li::before {
+  content: "";
+  position: absolute;
+  margin: 0;
+  width: 6px;
+  height: 6px;
+  top: calc(0.775em - 3px);
+  left: 0;
+  background: #4e3554;
+  border-radius: 0;
+  display: block;
+  opacity: 1;
+  font-size: 0;
+}
+.flagship-offer ul li, .leadership-card li, .method-deliverables li {
+  position: relative;
+  padding-left: 20px;
+}
+.square-marker {
+  display: inline-block;
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  margin-inline-start: 6px;
+  background: #4e3554;
+  border-radius: 0;
+  vertical-align: middle;
+}
+
+/* All layout overrides below are phone-only: desktop stays as approved. */
+@media (max-width: 767.98px) {
+  html { font-size: 16px; }
+  body { min-width: 0; font-size: 16px; }
+  *, *::before, *::after { box-sizing: border-box; }
+  main, section, article, .wrap, .site-footer, .site-header { min-width: 0; }
+  .wrap, .cinematic-homepage .cinematic-content {
+    width: calc(100% - 40px);
+    max-width: calc(100% - 40px);
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+  .section { padding-block: 40px; }
+  /* :not(.rd *) leaves the November 2026 redesign to its own type scale. */
+  main :where(p, li, dd, label, input, select, textarea):not(.rd *),
+  .site-footer p { font-size: 16px !important; line-height: 1.55; }
+  .eyebrow, .section-tag, .section-tag > span,
+  .section-label, .section-label > span,
+  .cinematic-identity, .cinematic-identity span,
+  .programme-duration, .method-tab-index,
+  .method-panel-mark > span, .footer-motto,
+  .course-facts dt, .offer-at-glance b,
+  .course-level, .course-duration, .sample-label,
+  .method-deliverables strong, .row-index, .form-actions > span,
+  .solid-button, .draft-actions button,
+  .business-home .business-shortcuts a, .cinematic-meta a {
+    font-size: 12px !important;
+    line-height: 1.45;
+  }
+  .contact-email, .field-error { font-size: 16px !important; }
+  .intro-copy .lead, .large-copy, .about-introduction .intro-copy > p {
+    font-size: 20px !important;
+  }
+  main h1, .page-hero h1, .page-hero.consulting-page-banner h1 {
+    font-size: clamp(28px, 8vw, 36px);
+    line-height: 1.15;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    text-wrap: balance;
+  }
+  main h2:not(.eyebrow), .section-heading h2,
+  .flagship-strip .section-heading h2,
+  .end-cta.end-cta-centred h2 {
+    font-size: clamp(28px, 8vw, 34px);
+    line-height: 1.2;
+    max-width: 100%;
+    white-space: normal;
+    text-wrap: balance;
+  }
+  main h3, .consulting-service-groups .service-panel h3 {
+    font-size: 24px;
+    line-height: 1.25;
+    max-width: 100%;
+    min-height: 0;
+    white-space: normal;
+    word-break: normal;
+    text-wrap: balance;
+  }
+  .why-moyera .why-grid h3 { font-size: 21px; white-space: normal; }
+  main .stock-story-copy h2 { font-size: 26px !important; }
+  main .perspective-card h3 { font-size: 22px !important; }
+  .cinematic-hero .cinematic-meta {
+    width: calc(100% - 40px);
+    max-width: calc(100% - 40px);
+    margin-inline: auto;
+    left: 0;
+    right: auto;
+  }
+  main p, main li, .site-footer p { overflow-wrap: break-word; }
+  input, select, textarea { max-width: 100%; min-width: 0; }
+  pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
+  table { max-width: 100%; width: 100%; table-layout: fixed; }
+  td, th { overflow-wrap: break-word; }
+
+  .intro-grid, .editorial-split, .section-heading,
+  .consulting-pillars .pillar-grid, .flagship-strip .offer-grid,
+  .consulting-service-groups .service-panels-london,
+  .service-panels-london, .service-panels-studios,
+  .why-grid, .flagship-offers-page .flagship-offer,
+  .about-principles .why-grid, .approach-timeline,
+  .philosophy-steps, .methodology, .perspective-cards,
+  .course-detail-grid, .article-layout, .contact-grid,
+  .enquiry-form, .project-detail-meta, .portfolio-grid,
+  .world-panels, .studio-services, .academy-teaser > .wrap,
+  .method-panel-grid, .course-facts dl, .insight-grid,
+  .experience-inline, .experience-grid, .stock-story,
+  .contact-gateway, .home-strategy-grid, .leadership-grid,
+  .london-signal-inner, .creative-signal-inner,
+  .studio-motion-reel-inner, .studio-approach-layout,
+  .consultancy-light-table, .studio-image-gallery-grid,
+  .business-shortcuts .wrap, .approach-timeline article {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .intro-grid > *, .editorial-split > *, .section-heading > *,
+  .course-detail-grid > *, .article-layout > *, .contact-grid > *,
+  .enquiry-form > * { min-width: 0; grid-column: auto; max-width: 100%; }
+  .section-heading { display: flex; flex-direction: column; align-items: stretch; }
+  .service-panels-london.service-panels-buttons { grid-auto-rows: 1fr; }
+  .intro-copy { padding-top: 0; }
+  .service-panel, .service-panels-studios .service-panel,
+  .consulting-service-groups .service-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 24px;
+    overflow: visible;
+  }
+  .service-panel h3 { margin-top: 8px; }
+  .service-panel-action { margin-top: auto; min-height: 44px; }
+  .consulting-pillars .pillar-card { min-height: 260px; width: 100%; padding: 24px; }
+  .consulting-pillars .pillar-card h3 { margin-right: 32px; }
+  .flagship-strip .programme-photo-card,
+  .flagship-strip .programme-photo-card:hover,
+  .flagship-strip .programme-photo-card:focus-visible {
+    aspect-ratio: auto;
+    min-height: 440px;
+    padding: 24px;
+  }
+  .flagship-strip .programme-card-copy,
+  .flagship-strip .programme-card-copy h3,
+  .flagship-strip .programme-card-copy > p {
+    max-width: 100%;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+  .flagship-strip .programme-card-copy h3 { font-size: 28px; }
+  .flagship-strip .programme-button { min-height: 44px; margin-top: 24px; }
+  .programme-jump-nav > .wrap { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .programme-jump-nav a { min-height: 48px; font-size: 16px; }
+  .flagship-offers-page .flagship-offer { grid-template-columns: minmax(0, 1fr); }
+  .flagship-offers-page .flagship-offer h2 { font-size: 28px; }
+  .flagship-offers-page .programme-summary { min-width: 0; }
+  .flagship-offers-page .programme-detail-copy > h3 { font-size: 12px; }
+  .programme-detail-photo { width: 100%; }
+  .offer-at-glance { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .offer-at-glance > span { font-size: 16px; }
+  .curriculum-grid { grid-template-columns: minmax(0, 1fr); }
+
+  .london-method-tabs { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .london-method-tabs button {
+    width: 100%;
+    min-width: 0;
+    min-height: 64px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+    transform: none;
+  }
+  .london-method-tabs button .method-icon { width: 36px; height: 36px; margin: 0; }
+  .london-method-tabs button strong { font-size: 16px; }
+  .london-method-panel { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 24px; }
+  .method-panel-mark { min-width: 0; }
+  .method-panel-copy { min-width: 0; }
+  .method-panel-copy h3 { font-size: 26px; }
+  .method-panel-arrow { display: none; }
+
+  a.action-link, .banner-diagnostic-button, .programme-enquiry-button,
+  .pillar-button, .service-panel-action, .form-actions button,
+  .filter-list button, .filters button { min-height: 44px; }
+  .action-link, .page-hero .banner-diagnostic-button,
+  .end-cta .action-link, .flagship-offer .programme-enquiry-button {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    padding-inline: 14px;
+    white-space: normal;
+    text-align: center;
+  }
+  button { min-height: 44px; }
+  .inline-links, .form-actions, .filters, .filter-list { gap: 12px; flex-wrap: wrap; }
+  .course-row, .insight-row, .service-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .course-row > *, .insight-row > *, .service-row > * { grid-column: auto; min-width: 0; }
+  .course-row h3, .insight-row h3 { max-width: 100%; }
+
+  .page-hero.consulting-page-banner, .page-hero {
+    height: auto;
+    min-height: 0;
+    padding-block: 40px;
+  }
+  .page-hero.consulting-page-banner > .wrap { width: calc(100% - 40px); }
+  .page-hero .hero-bottom,
+  .page-hero.consulting-page-banner .hero-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 0;
+    gap: 24px;
+    margin-top: 24px;
+  }
+  .page-hero .hero-bottom p { max-width: 100%; margin: 0; }
+  .page-hero .hero-bottom .inline-links { flex-direction: column; align-items: stretch; }
+
+  .cinematic-hero, .cinematic-hero.cinematic-homepage {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    padding-block: 40px 88px;
+  }
+  .cinematic-hero .cinematic-content,
+  .cinematic-homepage .cinematic-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 0;
+    max-width: calc(100% - 40px);
+    width: calc(100% - 40px);
+    gap: 24px;
+    padding-block: 0;
+    margin-inline: auto;
+  }
+  .cinematic-identity { position: static; margin: 0; border-left: 0; padding-left: 0; }
+  .cinematic-homepage h1,
+  .cinematic-homepage h1 em,
+  .cinematic-hero .cinematic-content h1 {
+    font-size: clamp(28px, 8vw, 34px);
+    line-height: 1.15;
+    margin: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .cinematic-hero .cinematic-bottom,
+  .cinematic-homepage .cinematic-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    margin-top: 0;
+    width: 100%;
+  }
+  .cinematic-bottom p { max-width: 100%; margin: 0; }
+  .cinematic-homepage .cinematic-action,
+  .cinematic-bottom .cinematic-action { width: 100%; margin: 0; min-height: 48px; }
+  .cinematic-homepage .motion-toggle-icon { right: 20px; bottom: 16px; width: 44px; height: 44px; }
+  .cinematic-meta { position: static; width: calc(100% - 40px); margin-inline: auto; }
+
+  .site-header.header-london { padding-inline: 20px; }
+  .site-header.header-london .nav-brand { position: relative; z-index: 122; }
+  .site-header.header-london .menu-toggle { z-index: 122; position: relative; }
+  .site-header.header-london.menu-open { z-index: 120; }
+  .site-header.header-london nav.is-open {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    padding: 96px 20px 28px;
+    border: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 12px;
+    background: #fff;
+    overflow-y: auto;
+    z-index: 121;
+  }
+  .site-header.header-london nav.is-open a {
+    min-height: 56px;
+    width: 100%;
+    margin: 0;
+    font-size: 24px;
+    justify-content: flex-start;
+    padding: 12px 16px;
+  }
+  .site-header.header-london nav.is-open a.header-primary { justify-content: center; }
+
+  .site-footer.footer-london > .wrap,
+  .site-footer.footer-london .footer-top, .site-footer.footer-london .footer-bottom,
+  .site-footer.footer-london .footer-bottom > .footer-sitemap,
+  .site-footer.footer-london .footer-bottom > .footer-colophon {
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px;
+  }
+  .footer-london > .wrap { width: calc(100% - 40px); padding-inline: 0; }
+  .site-footer.footer-london .footer-top { display: contents; }
+  .site-footer.footer-london .footer-bottom { display: contents; }
+  .site-footer.footer-london .footer-top > *, .site-footer.footer-london .footer-bottom > .footer-sitemap,
+  .site-footer.footer-london .footer-bottom > .footer-colophon { grid-column: auto; grid-row: auto; min-width: 0; }
+  .footer-london .footer-brand { align-items: flex-start; }
+  .footer-london .footer-social-links a { width: 44px; height: 44px; }
+  .site-footer.footer-london .footer-sitemap a,
+  .contact-arms a, .contact-email, .linkedin-link, .cinematic-meta a,
+  .business-shortcuts a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 8px;
+  }
+  .footer-london .footer-sitemap { grid-template-columns: minmax(0, 1fr); }
+  .footer-london .footer-colophon { padding-top: 20px; }
+  .footer-london .footer-motto { max-width: 100%; }
+  .experience-inline-photo { width: 100%; min-width: 0; }
+  .experience-inline-photo img { object-fit: cover; }
+  .services-closing h2 { font-size: clamp(22px, 6.3vw, 28px); white-space: nowrap; }
+  .services-closing > .wrap > p:not(.eyebrow) { max-width: 100%; }
+}

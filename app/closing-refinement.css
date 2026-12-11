@@ -1,0 +1,22 @@
+/* Keep the homepage closing design while allowing longer page-specific titles. */
+.end-cta.end-cta-centred h2 {
+  max-width: 100%;
+  white-space: normal;
+}
+
+/* Opt-in Services-page actions; the full service card remains the existing link. */
+.service-panels-london.service-panels-buttons .service-panel-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 44px;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 0;
+  background: #4e3554;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Project Implementation & Change Adoption",
+  "duration": "12–24 weeks",
+  "category": "IMPLEMENTATION",
+  "homeLine": "Deliver your new system or process on time, and make sure people actually use it.",
+  "servicesSubtitle": "New systems that are delivered on time, embedded in daily work, and used by the people they were bought for.",
+  "servicesChallenge": "Most digital projects don't fail on technology. They fail because the rollout is poorly governed, users aren't brought along, and adoption fades once the vendor leaves. The result is expensive software that sits half-used while old workarounds carry on.",
+  "servicesDeliverables": [
+    "A dedicated delivery lead running the project from plan to go-live, with clear stage gates and decision points",
+    "Vendor and stakeholder coordination, so suppliers, IT and the business work to one plan",
+    "A change and communications plan built around the people affected, with champions in each team",
+    "Role-based training, quick-reference guides and go-live support",
+    "Adoption tracking for 90 days after go-live, plus a handover pack so your team owns it from there"
+  ],
+  "heroSubtitle": "We deliver your new system or process, and stay until people are using it.",
+  "challenge": "You've chosen the system. The budget is approved. Now comes the hard part. Most implementations struggle for the same reasons: no single owner holding vendors and teams to one plan, decisions that stall without clear governance, and users who are trained once and then left alone. Six months later, usage is low and the old spreadsheets are back. We treat delivery and adoption as one job, because a system nobody uses hasn't been delivered.",
+  "audience": [
+    "Ministries, public bodies and state-owned enterprises rolling out new digital systems",
+    "Private companies introducing platforms such as e-signature, document management, ERP, CRM or workflow tools",
+    "Organisations that have finished a pilot and are ready to scale it",
+    "Teams whose vendor handles the technology but not the people side of change"
+  ],
+  "stages": [
+    { "title": "Mobilise", "timing": "weeks 1–2", "text": "Confirm scope, governance, roles and success measures. Map who is affected and how." },
+    { "title": "Plan", "timing": "weeks 2–4", "text": "Build the delivery plan with stage gates, a risk log, and a change and communications plan. Appoint champions in each team." },
+    { "title": "Build and prepare", "timing": "weeks 4–12", "text": "Coordinate the vendor and IT, run testing with real users, and produce training and guides by role." },
+    { "title": "Go live", "timing": "weeks 12–16", "text": "Phased rollout, hands-on support in the first weeks, and fast issue resolution." },
+    { "title": "Embed", "timing": "to week 24", "text": "Track adoption, fix blockers, retire old workarounds, and hand over to your team." }
+  ],
+  "deliverables": [
+    "A dedicated delivery lead and a clear governance structure, with stage gates and decision points",
+    "One integrated plan covering vendor, IT and business activity",
+    "A stakeholder map, change plan and communications calendar",
+    "A champion network inside your organisation",
+    "Role-based training, quick-reference guides and go-live support",
+    "An adoption dashboard tracking usage for 90 days after go-live",
+    "A handover pack: process documents, support model and lessons learned"
+  ],
+  "outcomes": [
+    "Go-live on a date you agreed, with decisions made on time",
+    "Staff who know why the change is happening and how it affects their work",
+    "Measurable adoption, not just a launch",
+    "Your own team able to run and improve the system after we leave"
+  ],
+  "why": [
+    { "title": "Governance first", "text": "Every phase has clear owners, gates and reporting to your sponsors." },
+    { "title": "Vendor-neutral", "text": "We don't sell software, so our only interest is your outcome." },
+    { "title": "People-centred", "text": "Change adoption runs alongside delivery from day one, not as an afterthought." },
+    { "title": "Local delivery", "text": "On-site and remote, in English or Portuguese." }
+  ],
+  "engagementDuration": "12–24 weeks, depending on scope and number of sites",
+  "format": "On-site and remote; English or Portuguese",
+  "fee": "Fixed fee, paid by milestone",
+  "faqs": [
+    { "question": "Do you replace our software vendor?", "answer": "No. We work alongside them. They configure the technology; we run the programme and bring your people with it." },
+    { "question": "Can you join a project that's already underway?", "answer": "Yes. We start with a short health check, then reset the plan and governance where needed." },
+    { "question": "How is this different from the Digital Workflow Pilot?", "answer": "The pilot proves a process in one department. This service rolls it out across the organisation and makes it stick." },
+    { "question": "What do you need from us?", "answer": "An executive sponsor, a named project owner, and time from the teams affected." }
+  ],
+  "closingTitle": "Ready to roll out with confidence?",
+  "closingText": "Tell us what you're implementing and we'll show you how we'd deliver it."
+}

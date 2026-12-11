@@ -1,0 +1,145 @@
+/* Opt-in scope list only; Services cards and non-target detail lists are unchanged. */
+.service-scope-accordion {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line, #cfc3e0);
+}
+
+.service-scope-accordion > .service-scope-item {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line, #cfc3e0);
+}
+
+.service-scope-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  margin: 0;
+  padding: 18px 16px;
+  border: 0;
+  background: transparent;
+  color: #4e3554;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+  text-align: left;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 250ms ease,
+    color 250ms ease;
+}
+
+.service-scope-trigger:hover {
+  background: #f7f4ef;
+}
+
+.service-scope-trigger:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.service-scope-trigger:focus-visible {
+  outline: 2px solid #4e3554;
+  outline-offset: -3px;
+  box-shadow: none;
+}
+
+.service-scope-trigger[aria-expanded="true"] {
+  color: #4e3554;
+  font-weight: 500;
+}
+
+.service-scope-title {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.service-scope-icon {
+  position: relative;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  color: #4e3554;
+}
+
+.service-scope-icon::before,
+.service-scope-icon::after {
+  content: "";
+  position: absolute;
+  inset: 7px 0 auto;
+  height: 2px;
+  background: currentColor;
+}
+
+.service-scope-icon::after {
+  inset: 0 auto 0 7px;
+  width: 2px;
+  height: 16px;
+  transform: scaleY(1);
+  transition: transform 250ms ease;
+}
+
+.service-scope-trigger[aria-expanded="true"] .service-scope-icon::after {
+  transform: scaleY(0);
+}
+
+.service-scope-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 250ms ease;
+}
+
+.service-scope-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.service-scope-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.service-scope-copy {
+  padding: 0 16px 20px;
+}
+
+.service-scope-copy > p {
+  max-width: 60ch;
+  margin: 0;
+  color: #1f1a26;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.service-scope-copy a {
+  color: #4e3554;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 767.98px) {
+  .service-scope-trigger {
+    gap: 12px;
+    letter-spacing: 0.02em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-scope-trigger,
+  .service-scope-icon::after,
+  .service-scope-panel {
+    transition: none;
+  }
+}

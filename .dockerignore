@@ -1,0 +1,11 @@
+node_modules
+dist
+.next
+.netlify
+coverage
+*.tsbuildinfo
+.git
+.env
+.env.*
+.manus-logs
+*.manus-starter-*

@@ -1,0 +1,96 @@
+{
+  "id": "project-implementation-change-adoption",
+  "title": "Project Implementation & Change Adoption",
+  "category": "IMPLEMENTATION",
+  "durationLabel": "12–24 WEEKS · TYPICAL ENGAGEMENT",
+  "cardDescription": "Deliver your new system or process with clear governance, and make sure people are ready to use it.",
+  "services": {
+    "subtitle": "New systems and processes delivered through coordinated implementation, with people prepared to adopt new ways of working.",
+    "challenge": [
+      "Organisations invest in new technologies, processes and transformation programmes expecting measurable improvements.",
+      "But implementation can become difficult when responsibilities are unclear, vendors and internal teams work to different plans, decisions are delayed and employees are not properly prepared for change.",
+      "The result can be missed milestones, low adoption, persistent workarounds and benefits that never fully materialise.",
+      "MOYERA brings project delivery and change adoption together, helping organisations manage implementation while preparing their people to work differently."
+    ],
+    "deliverables": [
+      "An accountable MOYERA delivery lead coordinating the implementation, with clear responsibilities across your organisation, technical vendors and delivery partners.",
+      "An integrated delivery plan covering milestones, dependencies, governance, risks and decision points.",
+      "Stakeholder engagement, change impact assessment and a practical communications plan.",
+      "Process assessment and redesign to support new systems and ways of working.",
+      "Role-based training, quick-reference guides and go-live preparation.",
+      "Adoption measurement, issue resolution support and knowledge transfer, as agreed in the project scope."
+    ],
+    "engagement": {
+      "duration": "Typically 12–24 weeks for a defined implementation engagement; larger or more complex programmes scoped separately.",
+      "format": "On-site, remote or hybrid; English or Portuguese, subject to delivery-team availability.",
+      "fee": "Fixed-fee milestones or an agreed delivery retainer, depending on scope and responsibilities."
+    }
+  },
+  "hero": {
+    "subtitle": "We help organisations implement new systems and processes, align delivery teams and embed change into everyday operations."
+  },
+  "challenge": {
+    "heading": "From approved plans to working solutions.",
+    "paragraphs": [
+      "You've selected the technology, agreed the objectives or approved the transformation programme. Now comes the difficult part: making it work in practice.",
+      "Implementation often involves multiple vendors, internal departments, decision-makers and employees, each with different responsibilities and priorities.",
+      "Without clear governance, coordinated delivery and early engagement with users, projects can lose momentum and new systems may struggle to achieve the intended benefits.",
+      "MOYERA connects project implementation with change adoption, helping organisations coordinate delivery and prepare people for new ways of working."
+    ]
+  },
+  "audiences": [
+    {"title": "Public-sector organisations", "text": "Ministries, public bodies and state-owned enterprises implementing digital services, platforms and operational improvements."},
+    {"title": "Private-sector businesses", "text": "Organisations introducing document management, e-signature, ERP, CRM, workflow or other enterprise systems."},
+    {"title": "Organisations scaling successful pilots", "text": "Teams moving from an initial proof of concept or departmental pilot towards wider implementation."},
+    {"title": "Teams needing delivery and adoption support", "text": "Organisations whose technology vendors handle configuration but require additional project coordination, business engagement or change adoption expertise."}
+  ],
+  "methodology": [
+    {"name": "Listen", "subtitle": "Understand the reality", "text": "Assess objectives, existing processes, stakeholders, implementation challenges and organisational readiness.", "activities": "Typical activities include discovery workshops, stakeholder interviews, process mapping and readiness assessment."},
+    {"name": "Align", "subtitle": "Establish the direction", "text": "Agree scope, governance, responsibilities, delivery milestones, success measures and the change adoption approach.", "activities": "Typical activities include delivery planning, stakeholder alignment, risk assessment and communications planning."},
+    {"name": "Build", "subtitle": "Make change happen", "text": "Coordinate technical delivery partners, support process redesign, prepare teams, oversee relevant testing and develop training materials.", "activities": "Typical activities include vendor coordination, process improvement, testing support, training and rollout preparation."},
+    {"name": "Prove", "subtitle": "Demonstrate value", "text": "Support go-live, validate the implemented solution against agreed requirements and measure early adoption.", "activities": "Typical activities include go-live support, issue tracking, performance measurement and adoption reporting."},
+    {"name": "Sustain", "subtitle": "Embed lasting improvement", "text": "Address adoption barriers, transfer knowledge, establish operational ownership and support ongoing improvement.", "activities": "Typical activities include adoption monitoring, handover, support-model development and capability transfer."}
+  ],
+  "methodologyNote": "These stages describe MOYERA's methodology, not rigid project phases or guaranteed weekly milestones. Activities may overlap and are tailored to each engagement.",
+  "deliverables": [
+    "An accountable delivery lead and clear project governance, with defined responsibilities and decision points.",
+    "An integrated implementation plan covering vendor, IT and business activities.",
+    "A stakeholder map, change impact assessment and communications plan.",
+    "Process documentation and redesigned workflows where required.",
+    "Role-based training, practical guides and go-live support.",
+    "Adoption reporting against agreed success measures.",
+    "A structured handover pack covering ownership, support arrangements and lessons learned."
+  ],
+  "deliverablesNote": "Deliverables must be tailored and confirmed in the Statement of Work.",
+  "outcomes": [
+    {"title": "Greater delivery clarity", "text": "Clear ownership, transparent reporting and better coordination across teams and vendors."},
+    {"title": "People prepared for change", "text": "Employees understand what is changing, why it matters and how to work with the new system or process."},
+    {"title": "Measurable adoption", "text": "Progress assessed through agreed indicators, not simply whether a system has launched."},
+    {"title": "Sustainable improvement", "text": "Internal teams equipped to operate, support and improve the implemented solution."}
+  ],
+  "outcomesNote": "These are intended outcomes, not guaranteed contractual results.",
+  "reasons": [
+    {"title": "Governance first", "text": "Clear responsibilities, decision-making structures, risk management and reporting throughout delivery."},
+    {"title": "Vendor-neutral", "text": "Independent delivery coordination focused on client objectives rather than software resale."},
+    {"title": "People-centred", "text": "Change adoption integrated into implementation from the beginning, rather than added after technical delivery."},
+    {"title": "Practical, adaptable delivery", "text": "Support tailored to organisational context, with on-site and remote delivery and English or Portuguese capability subject to team availability."}
+  ],
+  "engagement": {
+    "duration": "Typically 12–24 weeks for a defined engagement; scope and complexity determine the actual timeline.",
+    "format": "On-site, remote or hybrid; English or Portuguese subject to team availability.",
+    "fee": "Fixed-fee milestones or agreed delivery retainer, depending on scope."
+  },
+  "faqs": [
+    {"question": "Do you replace our software vendor?", "answer": "No. We work alongside your technology vendors and internal teams. Technical suppliers remain responsible for their contracted technical deliverables, while MOYERA provides the agreed delivery coordination, governance and change adoption support."},
+    {"question": "Can you join a project that's already underway?", "answer": "Yes. We can begin with a focused delivery health check to understand current progress, risks, responsibilities and adoption challenges before agreeing the appropriate support."},
+    {"question": "How is this different from the Digital Workflow Pilot?", "answer": "The Digital Workflow Pilot tests and validates a process or solution within a limited environment. Project Implementation & Change Adoption supports broader implementation, rollout and sustained organisational adoption."},
+    {"question": "What do you need from us?", "answer": "Typically an executive sponsor, a named client-side project owner, access to relevant delivery teams and appropriate participation from the employees affected by the change."},
+    {"question": "Do you provide technical implementation?", "answer": "Our core role is delivery leadership, governance, process improvement and change adoption. Where specialist technical expertise is needed, we can coordinate with the client's vendors or agreed specialist delivery partners. Technical responsibilities are defined in the project scope."},
+    {"question": "How do you measure adoption?", "answer": "We agree appropriate measures with the client. Depending on the solution, these might include active usage, process completion, training readiness, user feedback, issue resolution and reduction in manual workarounds.\n\nPost-go-live monitoring periods are agreed in the Statement of Work and are not automatically included for a fixed duration."}
+  ],
+  "monitoringNote": "Post-go-live monitoring periods are agreed in the Statement of Work and are not automatically included for a fixed duration.",
+  "closing": {
+    "heading": "Ready to turn your plans into progress?",
+    "text": "Tell us what you're implementing, where the challenges are and what success looks like. We'll explore how MOYERA can support delivery and adoption."
+  }
+}

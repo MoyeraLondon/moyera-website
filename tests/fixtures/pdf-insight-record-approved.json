@@ -1,0 +1,50 @@
+{
+  "slug": "everyones-using-ai-almost-nobody-can-prove-its-working",
+  "title": "Everyone's using AI. Almost nobody can prove it's working.",
+  "category": "Training & Skills",
+  "excerpt": "A five-step roadmap for moving from scattered experiments to value you can measure.",
+  "label": "Perspective",
+  "image": "/images/moyera-london-insights-ai-value.jpg",
+  "body": [
+    {
+      "heading": "",
+      "text": "80%\nsay AI has improved their own productivity\n\n37%\ncan link AI to any effect on profit\n\nSource: McKinsey, The State of AI in 2026\n\nThe gap between those two numbers is where most organisations are stuck.\n\nThe UK tells the same story. The ONS found AI use among businesses with 10 or more staff rose from about 12% to about 35% between late 2023 and mid-2026. Only 10% of those firms use it extensively. The ONS calls adoption so far \"relatively shallow\".\n\nThe problem isn't access to the technology. It's how organisations choose, test and embed it. Here's a route that works."
+    },
+    {
+      "heading": "",
+      "text": "STEP 1\nAssess\nPurpose, data, people, tools and rules.\n\nSTEP 2\nChoose\nFrequent, low-risk, measurable tasks.\n\nSTEP 3\nPilot\nA baseline, one measure, a decision date.\n\nSTEP 4\nGovern\nAn owner, a register, a short policy.\n\nSTEP 5\nAdopt\nRole-based training and new ways of working."
+    },
+    {
+      "heading": "Start with a problem, not a product",
+      "text": "Before you buy anything, check where you stand: what you want to fix, whether your data is fit to use, who understands AI and who decides. Expect your people to be ahead of your policy. Deloitte's GenAI Workforce Survey 2026 found 46% of UK generative AI users rely on free tools at work.\n\nThen pick your first uses carefully. The UK government's AI Adoption Survey 2026 found 65% of businesses not yet using AI lacked a clear business case. Look for tasks that happen often, carry little risk and can be measured today: first drafts, summaries of long reports, sorting enquiries."
+    },
+    {
+      "heading": "Run the pilot like a test",
+      "text": "In 2024, Gartner predicted that at least 30% of generative AI projects would be dropped after proof of concept by the end of 2025. A good pilot is built to avoid becoming one of them:\n\n• Measure the task first, so you have a baseline.\n• Set one success measure, such as time to a first draft.\n• Use real users on real work, with a person checking every output.\n• Agree the decision in advance: scale it, change it or stop it."
+    },
+    {
+      "heading": "",
+      "text": "Stopping a pilot isn't failure. Carrying on with one that doesn't work is."
+    },
+    {
+      "heading": "Scale the work, not just the tool",
+      "text": "Put light governance in place during the pilot: an accountable owner, a register of tools and a short policy on what data never goes in. Then look at the work itself. McKinsey's top performers, about 6% of respondents, tend to redesign workflows around AI rather than bolt it onto old ones.\n\nFinally, invest in people. A lack of AI skills held back 67% of UK businesses already using AI. Train by role: the basics for everyone, hands-on practice for regular users, and judgement on risk and value for leaders."
+    },
+    {
+      "heading": "WHAT TO TAKE AWAY",
+      "text": "• AI use is wide but shallow. Value comes from embedding it, not buying it.\n• Every pilot needs a baseline, one success measure and a decision date.\n• Skills and redesigned work decide whether a good pilot becomes everyday practice."
+    },
+    {
+      "heading": "",
+      "text": "MOYERA helps organisations assess their readiness, run focused pilots and train their teams. We're vendor-neutral and don't resell software. To find your first step, explore Training & Development or book a free Discovery Session."
+    },
+    {
+      "heading": "SOURCES",
+      "text": "1. The state of AI in 2026, McKinsey, August 2026\n2. Artificial intelligence in UK businesses: 2023 to 2026, ONS, July 2026\n3. GenAI Workforce Survey 2026, Deloitte UK\n4. AI Adoption Survey 2026: executive summary, GOV.UK, October 2026\n5. Gartner predicts 30% of generative AI projects will be abandoned after proof of concept, Gartner, July 2024"
+    }
+  ],
+  "author": "MOYERA London",
+  "date": "18 November 2026",
+  "readingTime": "3 min read",
+  "isSample": false
+}

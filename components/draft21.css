@@ -1,0 +1,122 @@
+/* Content 21: opt-in UI fixes, not a global CTA or desktop redesign. */
+@media (max-width: 767px) {
+  #main .draft21-discovery-cta,
+  #main:has(.services-page-hero)
+    .programme-enquiry-button:not(.programme-brochure-button) {
+    display: inline-flex;
+    width: auto;
+    max-width: 100%;
+    min-width: 44px;
+    min-height: 48px;
+    height: auto;
+    padding: 14px 20px;
+    margin-inline: auto;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: normal;
+  }
+
+  #main
+    > .cinematic-hero.cinematic-homepage
+    > .motion-media[data-poster-only="false"]
+    > .motion-video {
+    display: block;
+    object-fit: cover;
+    object-position: 100% 50%;
+  }
+
+  #main .consulting-pillars .pillar-card {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  #main .consulting-pillars .pillar-card > * {
+    text-align: left;
+    align-self: flex-start;
+  }
+
+  #main .consulting-pillars .pillar-card .pillar-number {
+    position: static;
+    margin: 0 0 16px;
+  }
+
+  #main .consulting-pillars .pillar-card h3 {
+    margin-right: 0;
+  }
+
+  #main .consulting-pillars .pillar-card .pillar-button {
+    justify-content: flex-start;
+  }
+}
+
+/* Keep the existing 4:5 frame and monochrome treatment, not the old presenter zoom. */
+#main .approach-page .experience-inline-photo img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: 50% 50%;
+  transform: none;
+  filter: grayscale(1);
+}
+
+.site-footer.footer-london
+  .footer-colophon
+  .footer-registration
+  + .footer-registration {
+  margin-top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main
+    > .cinematic-hero.cinematic-homepage
+    > .motion-media[data-poster-only="false"]
+    > .motion-video,
+  #main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-toggle {
+    display: none;
+  }
+}
+
+/* Baseline audit: increase contrast only on Home's light-surface desktop labels. */
+@media (min-width: 1025px) {
+  #main
+    > :is(
+      .consulting-intro,
+      .consulting-pillars,
+      .flagship-strip,
+      .method-preview,
+      .draft21-home-why
+    )
+    .section-label,
+  #main
+    > :is(
+      .consulting-intro,
+      .consulting-pillars,
+      .flagship-strip,
+      .method-preview,
+      .draft21-home-why
+    )
+    .section-label
+    > span {
+    color: #765c7d;
+    opacity: 1;
+  }
+
+  #main > .draft21-home-why .why-card-number {
+    color: #897293;
+  }
+
+  #main .london-method .method-tab-index {
+    color: #765c7d;
+    opacity: 1;
+  }
+}

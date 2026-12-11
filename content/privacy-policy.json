@@ -1,0 +1,2390 @@
+{
+  "source": "MOYERA_Privacy_Policy_v0.5.docx",
+  "sourcePrintHeader": "Privacy policy  ·  DRAFT",
+  "sourceDraft": true,
+  "masthead": [
+    {
+      "type": "paragraph",
+      "text": "COMPANY POLICY",
+      "runs": [
+        {
+          "text": "COMPANY POLICY",
+          "bold": true,
+          "italic": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Privacy policy",
+      "runs": [
+        {
+          "text": "Privacy policy",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ],
+  "version": {
+    "type": "paragraph",
+    "text": "Version 0.5 · 18 November 2026",
+    "runs": [
+      {
+        "text": "Version 0.5 · 18 November 2026",
+        "bold": false,
+        "italic": false
+      }
+    ]
+  },
+  "introduction": [
+    {
+      "type": "paragraph",
+      "text": "This policy explains how Moyera Ltd (\"MOYERA\", \"we\", \"us\") collects and uses personal data when you visit our website, contact us, book a Discovery Session, attend our training, or work with us as a client, associate or supplier. It applies from 18 Nov. 26. ",
+      "runs": [
+        {
+          "text": "This policy explains how ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Moyera",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Ltd (\"MOYERA\", \"we\", \"us\") collects and uses personal data when you visit our website, contact us, book a Discovery Session, attend our training, or work with us as a client, associate or supplier. It applies from",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " 18 Nov. 26. ",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "number": "1.",
+      "indexNumber": "01",
+      "id": "who-we-are",
+      "title": "Who we are",
+      "heading": {
+        "type": "paragraph",
+        "text": "1. Who we are",
+        "runs": [
+          {
+            "text": "1. Who we are",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "MOYERA is the data controller for the personal data described in this policy. We are a London-based company providing training and development, digital transformation and implementation, and AI strategy and governance services.",
+          "runs": [
+            {
+              "text": "MOYERA is the data controller for the personal data described in this policy. We are a London-based company providing training and development, digital transformation and implementation, and AI strategy and governance services.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "label": "Registered company details",
+          "className": "legal-registered-table",
+          "rows": [
+            [
+              {
+                "text": "Detail",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Detail",
+                    "runs": [
+                      {
+                        "text": "Detail",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "",
+                    "runs": []
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Registered name",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Registered name",
+                    "runs": [
+                      {
+                        "text": "Registered name",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Moyera Ltd",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Moyera Ltd",
+                    "runs": [
+                      {
+                        "text": "Moyera",
+                        "bold": false,
+                        "italic": false
+                      },
+                      {
+                        "text": " Ltd",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Company number",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Company number",
+                    "runs": [
+                      {
+                        "text": "Company number",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "17565927 (registered in England and Wales)",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "17565927 (registered in England and Wales)",
+                    "runs": [
+                      {
+                        "text": "17565927 (registered in England and Wales)",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Registered office",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Registered office",
+                    "runs": [
+                      {
+                        "text": "Registered office",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Unit 1-28, Echo Building, East Bay Lane, Hackney Wick, London E15 2SJ",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Unit 1-28, Echo Building, East Bay Lane, Hackney Wick, London E15 2SJ",
+                    "runs": [
+                      {
+                        "text": "Unit 1-28, Echo Building, East Bay Lane, Hackney Wick, London E15 2SJ",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Privacy contact",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Privacy contact",
+                    "runs": [
+                      {
+                        "text": "Privacy contact",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "info@moyera.com",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "info@moyera.com",
+                    "runs": [
+                      {
+                        "text": "info@moyera.com",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We have assessed our processing and are not required to appoint a Data Protection Officer: we are not a public authority, and our core activities do not involve large-scale monitoring of people or large-scale processing of special category data. We will review this if our work changes. ",
+          "runs": [
+            {
+              "text": "We have assessed our processing and are not required to appoint a Data Protection Officer: we are not a public authority, and our core activities do not involve large-scale monitoring of people or large-scale processing of special category data. We will review this if our work changes. ",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Send any privacy question or request to info@moyera.com.",
+          "runs": [
+            {
+              "text": "Send any privacy question or request to info@moyera.com.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "2.",
+      "indexNumber": "02",
+      "id": "the-personal-data-we-collect",
+      "title": "The personal data we collect",
+      "heading": {
+        "type": "paragraph",
+        "text": "2. The personal data we collect",
+        "runs": [
+          {
+            "text": "2. The personal data we collect",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Identity and contact data: name, job title, organisation, work email address, phone number and business address.",
+                "runs": [
+                  {
+                    "text": "Identity and contact data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " name, job title, organisation, work email address, phone number and business address.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Enquiry and booking data: what you tell us through our contact form, by email or in a Discovery Session, and the courses or services you ask about.",
+                "runs": [
+                  {
+                    "text": "Enquiry and booking data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " what you tell us through our contact form, by email or in a Discovery Session, and the courses or services you ask about.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Training data: attendance, course exercises, feedback, certificates issued, and any accessibility or dietary needs you choose to share so we can support you.",
+                "runs": [
+                  {
+                    "text": "Training data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " attendance, course exercises, feedback, certificates issued, and any accessibility or dietary needs you choose to share so we can support you.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Client engagement data: personal data contained in materials clients give us so we can deliver an agreed service (see section 4).",
+                "runs": [
+                  {
+                    "text": "Client engagement data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " personal data contained in materials clients give us so we can deliver an agreed service (see section 4).",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Financial data: billing contact details, invoices and payment records. We do not store full card numbers.",
+                "runs": [
+                  {
+                    "text": "Financial data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " billing contact details, invoices and payment records. We do not store full card numbers.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Technical data: IP address, browser and device type, and pages visited on our website (see section 11).",
+                "runs": [
+                  {
+                    "text": "Technical data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " IP address, browser and device type, and pages visited on our website (see section 11).",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Marketing data: your marketing preferences and any opt-outs.",
+                "runs": [
+                  {
+                    "text": "Marketing data:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " your marketing preferences and any opt-outs.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "3.",
+      "indexNumber": "03",
+      "id": "how-we-collect-it",
+      "title": "How we collect it",
+      "heading": {
+        "type": "paragraph",
+        "text": "3. How we collect it",
+        "runs": [
+          {
+            "text": "3. How we collect it",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Directly from you when you complete our contact form, email or call us, book a Discovery Session, register for or attend training, or sign a contract with us.",
+                "runs": [
+                  {
+                    "text": "Directly from you",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " when you complete our contact form, email or call us, book a Discovery Session, register for or attend training, or sign a contract with us.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "From your organisation when it books training for you or engages us as a client.",
+                "runs": [
+                  {
+                    "text": "From your organisation",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " when it books training for you or engages us as a client.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Automatically through our website.",
+                "runs": [
+                  {
+                    "text": "Automatically",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " through our website.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "From public sources such as company websites and professional networks like LinkedIn, when we identify a business contact who may be interested in our services. When we collect your details this way, we tell you within one month, or when we first contact you if sooner, including where we found them and how to opt out.",
+                "runs": [
+                  {
+                    "text": "From public sources",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " such as company websites and professional networks like LinkedIn, when we identify a business contact who may be interested in our services. When we collect your details this way, we tell you within one month, or when we first contact you if sooner, including where we found them and how to opt out.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "4.",
+      "indexNumber": "04",
+      "id": "how-we-use-it-and-our-lawful-basis",
+      "title": "How we use it and our lawful basis",
+      "heading": {
+        "type": "paragraph",
+        "text": "4. How we use it and our lawful basis",
+        "runs": [
+          {
+            "text": "4. How we use it and our lawful basis",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "label": "Purposes and lawful bases for using personal data",
+          "className": "legal-basis-table",
+          "rows": [
+            [
+              {
+                "text": "Purpose",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Purpose",
+                    "runs": [
+                      {
+                        "text": "Purpose",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Lawful basis (UK GDPR Article 6)",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Lawful basis (UK GDPR Article 6)",
+                    "runs": [
+                      {
+                        "text": "Lawful basis (UK GDPR Article 6)",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Answer enquiries and hold Discovery Sessions",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Answer enquiries and hold Discovery Sessions",
+                    "runs": [
+                      {
+                        "text": "Answer enquiries and hold Discovery Sessions",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Legitimate interests: responding to people who contact us",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Legitimate interests: responding to people who contact us",
+                    "runs": [
+                      {
+                        "text": "Legitimate interests: responding to people who contact us",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Deliver training and services, and issue certificates",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Deliver training and services, and issue certificates",
+                    "runs": [
+                      {
+                        "text": "Deliver training and services, and issue certificates",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Contract with you; or legitimate interests where your organisation is our client",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Contract with you; or legitimate interests where your organisation is our client",
+                    "runs": [
+                      {
+                        "text": "Contract with you; or legitimate interests where your organisation is our client",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Invoicing, payments and accounts",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Invoicing, payments and accounts",
+                    "runs": [
+                      {
+                        "text": "Invoicing, payments and accounts",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Contract; legal obligation (tax and accounting records)",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Contract; legal obligation (tax and accounting records)",
+                    "runs": [
+                      {
+                        "text": "Contract; legal obligation (tax and accounting records)",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Business-to-business marketing",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Business-to-business marketing",
+                    "runs": [
+                      {
+                        "text": "Business-to-business marketing",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Legitimate interests, or consent where the law requires it (see section 5)",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Legitimate interests, or consent where the law requires it (see section 5)",
+                    "runs": [
+                      {
+                        "text": "Legitimate interests, or consent where the law requires it (see section 5)",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Improve our website, courses and services",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Improve our website, courses and services",
+                    "runs": [
+                      {
+                        "text": "Improve our website, courses and services",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Legitimate interests",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Legitimate interests",
+                    "runs": [
+                      {
+                        "text": "Legitimate interests",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Protect our legal rights and meet regulatory duties",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Protect our legal rights and meet regulatory duties",
+                    "runs": [
+                      {
+                        "text": "Protect our legal rights and meet regulatory duties",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Legal obligation; legitimate interests",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Legal obligation; legitimate interests",
+                    "runs": [
+                      {
+                        "text": "Legal obligation; legitimate interests",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Accessibility and dietary information. Some of this can be health information, which is special category data. We collect only what you choose to tell us, use it only to support your attendance, and share it only with the venue or trainer who needs it. Our Article 6 basis is legitimate interests (running an inclusive session) or contract. Our Article 9 condition is your explicit consent, which you can withdraw at any time. We delete this information within 30 days after the course.",
+          "runs": [
+            {
+              "text": "Accessibility and dietary information.",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Some of this can be health information, which is special category data. We collect only what you choose to tell us, use it only to support your attendance, and share it only with the venue or trainer who needs it. Our ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Article",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " 6 basis is legitimate interests (running an inclusive session) or contract. Our ",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Article",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " 9 condition is your explicit consent, which you can withdraw at any time. We delete this information withi",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "n 30",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " days after the course.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When we act for a client. If a client asks us to handle personal data on its behalf (for example, staff data during a process review), the client is the controller and we are its processor. We then follow the client's written instructions under the MOYERA Data Processing Agreement, as our Master Services Agreement requires.",
+          "runs": [
+            {
+              "text": "When we act for a client.",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " If a client asks us to handle personal data on its behalf (for example, staff data during a process review), the client is the controller and we are its processor. We then follow the client's written instructions under the MOYERA Data Processing Agreement, as our Master Services Agreement requires.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "5.",
+      "indexNumber": "05",
+      "id": "marketing",
+      "title": "Marketing",
+      "heading": {
+        "type": "paragraph",
+        "text": "5. Marketing",
+        "runs": [
+          {
+            "text": "5. Marketing",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "How we market to you depends on who you are:",
+          "runs": [
+            {
+              "text": "How we market to you depends on who you are:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Employees of companies and public bodies (corporate subscribers). We may email you about services relevant to your role without prior consent. Every message identifies MOYERA and lets you opt out in one step.",
+                "runs": [
+                  {
+                    "text": "Employees of companies and public bodies (corporate subscribers).",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " We may email you about services relevant to your role without prior consent. Every message identifies MOYERA and lets you opt out in one step.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Sole traders and partnerships. We email you only if you have consented, or if you bought from us or discussed buying from us and we are telling you about similar services (the \"soft opt-in\"). You can opt out at any time.",
+                "runs": [
+                  {
+                    "text": "Sole traders and partnerships.",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " We email you only if you have consented, or if you bought from us or discussed buying from us and we are telling you about similar services (the \"soft opt-in\"). You can opt out at any time.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Contacts found through public sources or LinkedIn. We treat these by the rules above. Finding your details publicly is never treated as consent.",
+                "runs": [
+                  {
+                    "text": "Contacts found through public sources or LinkedIn.",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " We treat these by the rules above. Finding your details publicly is never treated as consent.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Phone calls. We check numbers against the Telephone Preference Service and the Corporate Telephone Preference Service before making marketing calls.",
+                "runs": [
+                  {
+                    "text": "Phone calls.",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " We check numbers against the Telephone Preference Service and the Corporate Telephone Preference Service before making marketing calls.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We keep a suppression list so we never contact you again after you opt out. We never sell or rent personal data.",
+          "runs": [
+            {
+              "text": "We keep a suppression list so we never contact you again after you opt out. We never sell or rent personal data.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "6.",
+      "indexNumber": "06",
+      "id": "who-we-share-it-with",
+      "title": "Who we share it with",
+      "heading": {
+        "type": "paragraph",
+        "text": "6. Who we share it with",
+        "runs": [
+          {
+            "text": "6. Who we share it with",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We share personal data only where needed for the purposes above:",
+          "runs": [
+            {
+              "text": "We share personal data only where needed for the purposes above:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Suppliers who support our business: Microsoft 365 (email, video conference provider and document storage), Netlify (website hosting), Revolut (business banking) ",
+                "runs": [
+                  {
+                    "text": "Suppliers who support our business:",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " Microsoft 365 (email",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": ", video conference provider",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": " and document storage), Netlify (website hostin",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": "g), ",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": "Revolut",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": " (business banking) ",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": [
+                {
+                  "type": "paragraph",
+                  "text": "They act only on our instructions.",
+                  "runs": [
+                    {
+                      "text": "They act only on our instructions.",
+                      "bold": false,
+                      "italic": false
+                    }
+                  ],
+                  "continuation": true,
+                  "indentTwips": 500
+                }
+              ]
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Associates and subcontractors who help deliver a course or engagement, under written confidentiality and data protection terms.",
+                "runs": [
+                  {
+                    "text": "Associates and subcontractors",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " who help deliver a course or engagement, under written confidentiality and data protection terms.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Your organisation, where it booked training for you (for example, attendance and completion).",
+                "runs": [
+                  {
+                    "text": "Your organisation",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": ", where it booked training for you (for example, attendance and completion).",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Professional advisers such as accountants, lawyers and insurers.",
+                "runs": [
+                  {
+                    "text": "Professional advisers",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": " such as accountants, lawyers and insurers.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Authorities, where the law requires it.",
+                "runs": [
+                  {
+                    "text": "Authorities",
+                    "bold": true,
+                    "italic": false
+                  },
+                  {
+                    "text": ", where the law requires it.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "7.",
+      "indexNumber": "07",
+      "id": "international-transfers",
+      "title": "International transfers",
+      "heading": {
+        "type": "paragraph",
+        "text": "7. International transfers",
+        "runs": [
+          {
+            "text": "7. International transfers",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Delivering work overseas, for example in Africa or South America, does not by itself mean your data leaves the UK. Our main business records are held in Microsoft 365. Even where data is stored in the UK, a provider's support staff may access it from other countries, under the safeguards below.",
+          "runs": [
+            {
+              "text": "Delivering work overseas, for example in Africa or South America, does not by itself mean your data leaves the UK. Our main business records are held in Microsoft 365",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " Even where data is stored in the UK, a provider's support staff may access it from other countries, under the safeguards below.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Personal data is transferred outside the UK only when:",
+          "runs": [
+            {
+              "text": "Personal data is transferred outside the UK only when:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "a supplier stores or accesses it abroad. Each such transfer relies on a UK adequacy regulation, the UK Extension to the EU–US Data Privacy Framework, or the UK International Data Transfer Agreement or Addendum.",
+                "runs": [
+                  {
+                    "text": "a supplier stores or accesses it abroad. Each such transfer relies on a UK adequacy regulation, the UK Extension to the EU–US Data Privacy Framework, or the UK International Data Transfer Agreement or Addendum.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "we must share it with a client, venue or partner abroad to deliver an engagement. We share only what is needed, under a contract that includes the safeguards above.",
+                "runs": [
+                  {
+                    "text": "we must share it with a client, venue or partner abroad to deliver an engagement. We share only what is needed, under a contract that includes the safeguards above.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can ask us for details of the safeguard that applies to your data.",
+          "runs": [
+            {
+              "text": "You can ask us for details of the safeguard that applies to your data.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "8.",
+      "indexNumber": "08",
+      "id": "how-long-we-keep-it",
+      "title": "How long we keep it",
+      "heading": {
+        "type": "paragraph",
+        "text": "8. How long we keep it",
+        "runs": [
+          {
+            "text": "8. How long we keep it",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "label": "Personal data retention periods and reasons",
+          "className": "legal-retention-table",
+          "rows": [
+            [
+              {
+                "text": "Data",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Data",
+                    "runs": [
+                      {
+                        "text": "Data",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Retention period",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Retention period",
+                    "runs": [
+                      {
+                        "text": "Retention period",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Reason",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Reason",
+                    "runs": [
+                      {
+                        "text": "Reason",
+                        "bold": true,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Enquiries that do not lead to work",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Enquiries that do not lead to work",
+                    "runs": [
+                      {
+                        "text": "Enquiries that do not lead to work",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "2 years from last contact",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "2 years from last contact",
+                    "runs": [
+                      {
+                        "text": "2 years from last contact",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Allows follow-up on a live opportunity",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Allows follow-up on a live opportunity",
+                    "runs": [
+                      {
+                        "text": "Allows follow-up on a live opportunity",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Contracts, engagement and financial records",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Contracts, engagement and financial records",
+                    "runs": [
+                      {
+                        "text": "Contracts, engagement and financial records",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "6 years after the engagement or financial year ends",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "6 years after the engagement or financial year ends",
+                    "runs": [
+                      {
+                        "text": "6 years after the engagement or financial year ends",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Limitation period for contract claims; HMRC requirements",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Limitation period for contract claims; HMRC requirements",
+                    "runs": [
+                      {
+                        "text": "Limitation period for contract claims; HMRC requirements",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Certificate verification record (name, course, date, certificate number)",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Certificate verification record (name, course, date, certificate number)",
+                    "runs": [
+                      {
+                        "text": "Certificate verification record (name, course, date, certificate number)",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "6 years after the course",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "6 years after the course",
+                    "runs": [
+                      {
+                        "text": "6 years after the course",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Lets us confirm a certificate if asked",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Lets us confirm a certificate if asked",
+                    "runs": [
+                      {
+                        "text": "Lets",
+                        "bold": false,
+                        "italic": false
+                      },
+                      {
+                        "text": " us confirm a certificate if asked",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Course exercises and individual feedback",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Course exercises and individual feedback",
+                    "runs": [
+                      {
+                        "text": "Course exercises and individual feedback",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "12 months after the course",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "12 months after the course",
+                    "runs": [
+                      {
+                        "text": "12 months after the course",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Course improvement and queries",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Course improvement and queries",
+                    "runs": [
+                      {
+                        "text": "Course improvement and queries",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Accessibility and dietary information",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Accessibility and dietary information",
+                    "runs": [
+                      {
+                        "text": "Accessibility and dietary information",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "30 days after the course",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "30 days after the course",
+                    "runs": [
+                      {
+                        "text": "30 days after the course",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Needed only for the session",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Needed only for the session",
+                    "runs": [
+                      {
+                        "text": "Needed only for the session",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Marketing suppression list",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Marketing suppression list",
+                    "runs": [
+                      {
+                        "text": "Marketing suppression list",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Indefinitely",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Indefinitely",
+                    "runs": [
+                      {
+                        "text": "Indefinitely",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "So we never contact you after you opt out",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "So we never contact you after you opt out",
+                    "runs": [
+                      {
+                        "text": "So",
+                        "bold": false,
+                        "italic": false
+                      },
+                      {
+                        "text": " we never contact you after you opt out",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Client data processed for a client",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Client data processed for a client",
+                    "runs": [
+                      {
+                        "text": "Client data processed for a client",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "As the client instructs, then returned or deleted",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "As the client instructs, then returned or deleted",
+                    "runs": [
+                      {
+                        "text": "As the client instructs, then returned or deleted",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Data processing agreement",
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "text": "Data processing agreement",
+                    "runs": [
+                      {
+                        "text": "Data processing agreement",
+                        "bold": false,
+                        "italic": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When a retention period ends, we securely delete or anonymise the data.",
+          "runs": [
+            {
+              "text": "When a retention period ends, we securely delete or anonymise the data.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "9.",
+      "indexNumber": "09",
+      "id": "security-and-ai-tools",
+      "title": "Security and AI tools",
+      "heading": {
+        "type": "paragraph",
+        "text": "9. Security and AI tools",
+        "runs": [
+          {
+            "text": "9. Security and AI tools",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We protect personal data with access controls, multi-factor authentication, encrypted cloud storage, and confidentiality commitments from everyone who works with us. If a personal data breach is likely to result in a risk to your rights, we report it to the ICO as the law requires, and if it is likely to result in a high risk, we tell you without undue delay.",
+          "runs": [
+            {
+              "text": "We protect personal data with access controls, multi-factor authentication, encrypted cloud storage, and confidentiality commitments from everyone who works with us. If a personal data breach is likely to result in a risk to your rights, we report it to the ICO as the law requires, and if it is likely to result in a high risk, we tell you without undue delay.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We use AI tools to work efficiently, under these rules:",
+          "runs": [
+            {
+              "text": "We use AI tools to work efficiently, under these rules:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "We use only AI providers we have approved, on business plans whose terms say our inputs are not used to train their models.",
+                "runs": [
+                  {
+                    "text": "We use only AI providers we have approved, on business plans whose terms say our inputs are not used to train their models.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "We do not enter personal data, client confidential information or sensitive records into generative AI tools without the client's documented approval.",
+                "runs": [
+                  {
+                    "text": "We do not enter personal data, client confidential information or sensitive records into generative AI tools without the client's documented approval.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "Where approval is given, we use the minimum data needed, check where the provider stores and keeps data, and apply the transfer safeguards in section 7.",
+                "runs": [
+                  {
+                    "text": "Where approval is given, we use the minimum data needed, check where the provider stores and keeps data, and apply the transfer safeguards in section 7.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "If a client has its own AI policy, that policy applies to its data and takes precedence over these rules.",
+                "runs": [
+                  {
+                    "text": "If a client has its own AI policy, that policy applies to its data and takes precedence over these rules.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "We do not make decisions about individuals based solely on automated processing.",
+                "runs": [
+                  {
+                    "text": "We do not make decisions about individuals based solely on automated processing.",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "10.",
+      "indexNumber": "10",
+      "id": "children-and-young-people",
+      "title": "Children and young people",
+      "heading": {
+        "type": "paragraph",
+        "text": "10. Children and young people",
+        "runs": [
+          {
+            "text": "10. Children and young people",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our services are designed for organisations and adults. We also run workshops for young people through partner organisations, such as charities, youth groups and schools. For these sessions:",
+          "runs": [
+            {
+              "text": "Our services are designed for organisations and adults. We also run workshops for young people through partner organisations, such as charities, youth groups and schools. For these sessions:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "the partner organisation usually holds the participants' details and remains responsible for them. We collect only what we need to run the session, such as first names and any support needs the partner shares with us",
+                "runs": [
+                  {
+                    "text": "the partner organisation usually holds the participants' details and remains responsible for them. We collect only what we need to run the session, such as first names and any support needs the partner shares with us",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "we follow the partner's safeguarding policy and our own safeguarding policy, and work alongside the partner's staff",
+                "runs": [
+                  {
+                    "text": "we follow the partner's safeguarding policy and our own safeguarding policy, and work alongside the partner's staff",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "we take photographs or recordings only with the consent the partner's policy requires, which for under-18s includes a parent's or guardian's consent where needed",
+                "runs": [
+                  {
+                    "text": "we take photographs or recordings only with the consent the partner's policy requires, which for under-18s includes a parent's or guardian's consent where needed",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "participants do not enter personal information about themselves or others into AI tools during our sessions, and we use only tools whose terms allow use at the participants' ages",
+                "runs": [
+                  {
+                    "text": "participants do not enter personal information about themselves or others into AI tools during our sessions, and we use only tools whose terms allow use at the participants' ages",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "we delete any participant information we hold within 30 days after the session, unless the partner asks us to return it",
+                "runs": [
+                  {
+                    "text": "we delete any participant information we hold ",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": "within 30",
+                    "bold": false,
+                    "italic": false
+                  },
+                  {
+                    "text": " days after the session, unless the partner asks us to return it",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are a parent or guardian with a question about a session, contact the partner organisation or info@moyera.com.",
+          "runs": [
+            {
+              "text": "If you are a parent or guardian with a question about a session, contact the partner organisation or info@moyera.com.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "11.",
+      "indexNumber": "11",
+      "id": "cookies",
+      "title": "Cookies",
+      "heading": {
+        "type": "paragraph",
+        "text": "11. Cookies",
+        "runs": [
+          {
+            "text": "11. Cookies",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our website uses strictly necessary cookies to make it work. We use analytics or marketing cookies only with your consent, which you can give or withdraw through the cookie banner. ",
+          "runs": [
+            {
+              "text": "Our website uses strictly necessary cookies to make it work. We use analytics or marketing cookies only with your consent, which you can give or withdraw through the cookie banner. ",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "12.",
+      "indexNumber": "12",
+      "id": "your-rights",
+      "title": "Your rights",
+      "heading": {
+        "type": "paragraph",
+        "text": "12. Your rights",
+        "runs": [
+          {
+            "text": "12. Your rights",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under UK data protection law, you have the right to:",
+          "runs": [
+            {
+              "text": "Under UK data protection law, you have the right to:",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "unordered",
+          "numId": "2",
+          "items": [
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "access the personal data we hold about you",
+                "runs": [
+                  {
+                    "text": "access the personal data we hold about you",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "have inaccurate data corrected",
+                "runs": [
+                  {
+                    "text": "have inaccurate data corrected",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "have your data erased in certain circumstances",
+                "runs": [
+                  {
+                    "text": "have your data erased in certain circumstances",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "restrict or object to our processing, including for direct marketing",
+                "runs": [
+                  {
+                    "text": "restrict or object to our processing, including for direct marketing",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "receive your data in a portable format",
+                "runs": [
+                  {
+                    "text": "receive your data in a portable format",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            },
+            {
+              "paragraph": {
+                "type": "paragraph",
+                "text": "withdraw consent at any time, where we rely on consent",
+                "runs": [
+                  {
+                    "text": "withdraw consent at any time, where we rely on consent",
+                    "bold": false,
+                    "italic": false
+                  }
+                ],
+                "list": {
+                  "numId": "2",
+                  "level": 0,
+                  "format": "bullet",
+                  "marker": "•"
+                }
+              },
+              "continuations": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of these rights apply only in certain circumstances. To use any of them, email info@moyera.com. We will respond within one month. We may extend this by up to two further months for complex or numerous requests, and will tell you if we do. There is normally no fee.",
+          "runs": [
+            {
+              "text": "Some of these rights apply only in certain circumstances. To use any of them, email info@moyera.com. We will respond within one month. We may extend this by up to two further months for complex or numerous requests, and will tell you if we do. There is normally no fee.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "13.",
+      "indexNumber": "13",
+      "id": "complaints",
+      "title": "Complaints",
+      "heading": {
+        "type": "paragraph",
+        "text": "13. Complaints",
+        "runs": [
+          {
+            "text": "13. Complaints",
+            "bold": false,
+            "italic": false
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Please contact us first so we can try to resolve your concern. You also have the right to complain to the Information Commissioner's Office (ICO) at ico.org.uk or on 0303 123 1113.",
+          "runs": [
+            {
+              "text": "Please contact us first so we can try to resolve your concern. You also have the right to complain to the Information Commissioner's Office (ICO) at ico.org.uk or on 0303 123 1113.",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

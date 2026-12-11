@@ -1,0 +1,87 @@
+/* The unified Services page; existing service/programme content keeps its styles. */
+.merged-services-nav > .wrap {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.section.merged-programmes-intro {
+  padding-block: 56px 40px;
+  background: #e7e1ef;
+}
+
+.section.flagship-offers-page {
+  padding-top: 56px;
+}
+
+.flagship-offers-page > .wrap > .flagship-offer:first-child {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.merged-programmes-intro > .wrap {
+  display: grid;
+  gap: 24px;
+}
+
+.merged-programmes-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+
+.merged-programmes-intro h2 {
+  margin: 0;
+  color: #4e3554;
+}
+
+.merged-programmes-intro p {
+  max-width: 65ch;
+  margin: 0;
+  color: #1f1a26;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.merged-programmes-intro .programme-jump-nav {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.merged-programmes-intro .programme-jump-nav > .wrap {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 28px;
+}
+
+.merged-programmes-intro .programme-jump-nav a {
+  color: #4e3554;
+}
+
+#services,
+#programmes,
+#delivery {
+  scroll-margin-top: 108px;
+}
+
+@media (max-width: 767.98px) {
+  .merged-services-nav > .wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .merged-programmes-heading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .merged-programmes-intro p {
+    font-size: 16px;
+  }
+
+  .merged-programmes-intro .programme-jump-nav > .wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}

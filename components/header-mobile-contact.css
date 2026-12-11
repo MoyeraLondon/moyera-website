@@ -1,0 +1,28 @@
+.site-header .header-mobile-contact {
+  display: none;
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  .site-header .header-mobile-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: auto;
+    margin-right: 12px;
+    padding: 10px 14px;
+    background: #4e3554;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .site-header.menu-open .header-mobile-contact {
+    display: none;
+  }
+}

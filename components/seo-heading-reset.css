@@ -1,0 +1,67 @@
+/* Import after the site's existing styles. Only semantic opt-ins are reset. */
+#main .service-scope-accordion .service-scope-heading {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-wrap: initial;
+}
+
+/* SectionLabel was a div; retain its existing compact label appearance. */
+#main h2.section-label {
+  color: inherit;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: 0.12em;
+  text-wrap: initial;
+}
+
+/* An existing small section title promoted from H3 to H2. */
+#main .notice-section .seo-notice-heading {
+  margin-block: 16px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+/* Section titles for card collections that previously had no visible heading. */
+#main .seo-section-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Keep the featured card's original H2 hover treatment after promotion to H3. */
+@media (hover: hover) {
+  .insights-featured-article:hover .insights-featured-title {
+    text-decoration: underline;
+    text-underline-offset: 0.12em;
+  }
+}
+
+@media (max-width: 767.98px) {
+  #main h2.section-label {
+    font-size: 12px !important;
+    line-height: 1.45;
+  }
+
+  #main .notice-section .seo-notice-heading {
+    font-size: 24px;
+    line-height: 1.25;
+  }
+}
+
+/* New relationship links reuse ActionLink; this only separates adjacent links. */
+.seo-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 20px;
+}

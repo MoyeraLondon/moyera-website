@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Filters",
+    "file": "components/CatalogueFilters.tsx",
+    "sha256": "c94193cb7dc54ef69542b695d47d30f198d38723a961bf74190169b5e70077d8"
+  },
+  {
+    "name": "CourseComingSoonLabel",
+    "file": "components/CourseCatalogue.tsx",
+    "sha256": "1553cec4278ba9032df57fc285d5ab431007afcfbc8530ba2ad78c909f55f1e8"
+  },
+  {
+    "name": "CourseCatalogue",
+    "file": "components/CourseCatalogue.tsx",
+    "sha256": "5e2e17923ad8ad47eb19f276d7c54a676f954c8071efee7dcbeda195ee0bf61a"
+  },
+  {
+    "name": "ProjectVisual",
+    "file": "components/PortfolioCatalogue.tsx",
+    "sha256": "dbb715095dfb1dae529660ae70d8922b32492f012fa10c77a2cb68321f6b2837"
+  },
+  {
+    "name": "PortfolioCatalogue",
+    "file": "components/PortfolioCatalogue.tsx",
+    "sha256": "fedfa5b440e0ad9b8a3631654afd4b1a351118667eef744e700c6fb09fe297f7"
+  }
+]

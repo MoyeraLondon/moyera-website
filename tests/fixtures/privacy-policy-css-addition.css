@@ -1,0 +1,81 @@
+
+/* Full Word-policy content: privacy-only additions, retaining the legal layout. */
+.legal-policy-page-privacy .legal-privacy-introduction {
+  padding-bottom: 40px;
+}
+
+.legal-policy-page-privacy .legal-privacy-version {
+  margin-bottom: 20px;
+}
+
+.legal-policy-page-privacy .legal-privacy-introduction > p:not(.legal-kicker),
+.legal-policy-page-privacy .legal-privacy-sections .legal-section > p {
+  margin: 0;
+}
+
+.legal-policy-page-privacy .legal-privacy-sections .legal-section > p + p,
+.legal-policy-page-privacy .legal-privacy-sections .legal-section > ul + p,
+.legal-policy-page-privacy .legal-privacy-sections .legal-section > ol + p,
+.legal-policy-page-privacy .legal-privacy-sections .legal-section > table + p {
+  margin-top: 20px;
+}
+
+.legal-policy-page-privacy .legal-privacy-list {
+  margin-block: 20px 0;
+  padding-left: 24px;
+  list-style: disc;
+  overflow-wrap: anywhere;
+}
+
+.legal-policy-page-privacy ol.legal-privacy-list {
+  list-style: decimal;
+}
+
+.legal-policy-page-privacy .legal-privacy-list > li + li {
+  margin-top: 12px;
+}
+
+.legal-policy-page-privacy .legal-privacy-list > li > p {
+  margin: 0;
+}
+
+.legal-policy-page-privacy
+  .legal-privacy-list
+  > li
+  > .legal-privacy-list-continuation {
+  margin-top: 8px;
+}
+
+.legal-policy-page-privacy .legal-privacy-list.legal-rights-grid > li + li {
+  margin-top: 0;
+}
+
+.legal-policy-page-privacy .legal-policy-table p {
+  margin: 0;
+}
+
+.legal-policy-page-privacy .legal-policy-table p + p {
+  margin-top: 12px;
+}
+
+#main .legal-policy-page-privacy .legal-policy-table th p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.legal-policy-page-privacy .legal-privacy-sections a,
+.legal-policy-page-privacy .legal-glance-item p a,
+.legal-policy-page-privacy .legal-contact-response a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 1025px) {
+  .legal-policy-page-privacy .legal-policy-index {
+    max-height: calc(100dvh - 152px);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-width: thin;
+  }
+}

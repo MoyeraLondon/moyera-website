@@ -1,0 +1,23 @@
+/* Root padding alone supplies the sticky-header offset: do not double it. */
+html:has(.flagship-offers-page) {
+  scroll-padding-top: var(--programme-header-height, 110px);
+  scroll-behavior: smooth;
+}
+.flagship-offers-page .flagship-offer {
+  position: relative;
+  scroll-margin-top: 0;
+}
+.programme-legacy-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  scroll-margin-top: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.flagship-offers-page) {
+    scroll-behavior: auto;
+  }
+}

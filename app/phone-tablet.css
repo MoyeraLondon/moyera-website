@@ -1,0 +1,103 @@
+/* Responsive/accessibility opt-ins only. Fine-pointer desktop >1024 is unchanged. */
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  html, body { max-width: 100%; }
+  #main, #main > *, .site-footer { min-width: 0; }
+  #main :where(p, li, dd, label, input, select, textarea), .site-footer p { font-size: 16px; line-height: 1.6; }
+  #main :where(.eyebrow, .section-label, .section-label > span, .programme-duration, .insights-topic-label, .insights-article-meta, .sample-label, .course-coming-soon-label, .pill), .site-footer :where(.eyebrow, .footer-motto, .footer-legal, .footer-small) { font-size: 12px !important; line-height: 1.5; }
+  #main h1 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.12; overflow-wrap: normal; }
+  #main h2:not(.section-label):not(.eyebrow):not(.seo-section-heading) { font-size: clamp(26px, 3.3vw, 36px); line-height: 1.18; }
+  #main h3:not(.service-scope-heading):not(.insights-featured-title) { font-size: clamp(20px, 2.6vw, 28px); line-height: 1.25; }
+  #main .contact-faq-item h3, #main .service-scope-heading { font-size: 16px; line-height: 1.5; }
+  #main :where(button, .action-link, .solid-button, .button, .text-link, .banner-diagnostic-button, .programme-enquiry-button, .cinematic-action), .site-footer a { min-height: 44px; min-width: 44px; }
+  #main a:not(.insights-featured-article):not(.insights-article-card):not(.service-panel):not(.programme-photo-card), .site-footer a { display: inline-flex; align-items: center; }
+  #main a { min-height: 44px; min-width: 44px; max-width: 100%; }
+  #main :where(input, select, textarea) { min-height: 44px; font-size: 16px !important; }
+  #main label:has(input[type="checkbox"]), #main label:has(input[type="radio"]) { min-height: 44px; }
+  #main .contact-form-consent input { min-width: 24px; min-height: 24px; flex-shrink: 0; }
+  .site-footer a { font-size: 16px; }
+  .footer-sitemap ul { gap: 8px; }
+  #main :where(h1,h2,h3,p,li,dd), .site-footer :where(p,li) { max-width: 100%; }
+  #main :where(.editorial-split,.intro-grid,.contact-redesign-grid,.course-detail-grid,.article-layout,.flagship-offer,.delivery-note-columns,.mission-vision-row,.insights-featured-article,.experience-inline) > * { min-width: 0; }
+  .site-header { padding-inline: 20px; }
+  .site-header .menu-toggle { display: inline-flex; width: 44px; height: 44px; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; margin-left: auto; }
+  .site-header nav:not(.is-open) { display: none !important; }
+  .site-header.menu-open { position: fixed; inset: 0; width: 100%; height: 100dvh; z-index: 1000; display: block; background: #f8f5f0; padding: 20px; }
+  .site-header.menu-open .nav-brand { position: absolute; left: 20px; top: 16px; z-index: 2; }
+  .site-header.menu-open .menu-toggle { position: absolute; right: 20px; top: 16px; z-index: 2; }
+  .site-header nav.is-open { position: absolute; inset: 90px 20px 20px; width: auto; height: auto; display: flex !important; flex-direction: column; justify-content: center; align-items: stretch; gap: 16px; background: transparent; padding: 20px 0; overflow-y: auto; }
+  .site-header nav.is-open a { display: flex; justify-content: center; min-height: 60px; padding: 12px 20px; font-size: clamp(30px, 5vw, 46px); line-height: 1.2; color: #4e3554; }
+  .site-header nav.is-open .header-primary { color: #fff; }
+  :where(a,button,input,select,textarea,[tabindex]):focus-visible { outline: 2px solid #4e3554; outline-offset: 4px; }
+  .dark-section :where(a,button):focus-visible, .cinematic-hero :where(a,button):focus-visible { outline-color: #fff; }
+}
+
+/* Tablets, including large touch-only landscape screens. */
+@media (min-width: 768px) and (max-width: 1024px), (pointer: coarse) and (min-width: 768px) and (max-width: 1366px) {
+  #main :where(.pillar-grid,.offer-grid,.why-grid,.service-panels,.insights-latest-grid,.leadership-grid,.footer-sitemap) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #main .service-panels > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  #main .contact-redesign-grid { grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 24px; }
+  #main .contact-enquiry-form { grid-template-columns: minmax(0,1fr); }
+  #main .contact-enquiry-form .full-width { grid-column: 1; }
+}
+
+/* Phones in portrait and short touch-device landscape. */
+@media (max-width: 767.98px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px) {
+  #main :where(.intro-grid,.editorial-split,.pillar-grid,.offer-grid,.why-grid,.service-panels,.flagship-offer,.delivery-note-columns,.mission-vision-row,.experience-inline,.experience-grid,.contact-redesign-grid,.contact-enquiry-form,.insights-featured-article,.insights-latest-grid,.course-detail-grid,.article-layout,.programme-comparison-columns,.london-method-tabs,.london-method-panel,.leadership-grid,.home-strategy-grid) { grid-template-columns: minmax(0,1fr) !important; }
+  #main .service-panels > :last-child:nth-child(odd) { grid-column: auto; }
+  #main .contact-enquiry-form .full-width { grid-column: 1; }
+  #main .cream-hero h1, #main .article-hero h1 { font-size: 28px; }
+  #main .service-panel h3, #main .pillar-card h3 { font-size: 24px; }
+  #main .insights-featured-title, #main .insights-article-card h3 { font-size: 24px; line-height: 1.15; }
+  #main .contact-faq-item h3 { font-size: 16px; }
+  #main .contact-faq-email { text-align: left; }
+  #main .experience-photo { position: relative; width: 100%; }
+  #main .service-scope-photo-sticky { position: static; }
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  #main .section-label > span { color: #4e3554 !important; opacity: 1; }
+  #main .dark-section .section-label > span, #main .section-label.light > span { color: #fff !important; }
+  #main .insights-topic-tab { color: #6f5775; }
+  #main .insights-topic-tab[aria-selected="true"] { color: #4e3554; }
+  .site-header.menu-open .skip-link { display: none; }
+  .site-footer li { font-size: 16px; }
+}
+
+@media (pointer: coarse) and (max-height: 500px) and (max-width: 1024px) {
+  #main > .cinematic-homepage > .motion-media .motion-poster { object-position: 0% 50% !important; }
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  .site-footer.footer-london p, .site-footer.footer-london li, .site-footer.footer-london .footer-contact > p, .site-footer.footer-london .footer-registration { font-size: 16px; }
+  .site-footer.footer-london .footer-sitemap a { min-height: 44px; padding-block: 8px; font-size: 16px; }
+  #main .method-tab-index, #main .why-card-number, #main .founder-placeholder > span, #main .notice-section .eyebrow, #main .notice-section .seo-notice-heading { color: #4e3554 !important; opacity: 1; }
+  #main .insights-notebook .insights-featured-title { font-size: 28px; line-height: 1.15; }
+  #main .catalogue-hero h2, #main .academy-hero h2 { font-size: 24px; max-width: 100%; }
+}
+@media (max-width: 767.98px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px) {
+  #main .cream-hero h1 { font-size: 24px; max-width: 100%; }
+  #main .insights-notebook .insights-featured-title { font-size: 24px; }
+  #main .catalogue-hero h2, #main .academy-hero h2 { font-size: 22px; }
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  #main .section-heading h2 { max-width: 100%; font-size: 24px; }
+}
+@media (max-width: 767.98px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px) {
+  #main > .cinematic-homepage > .motion-media > .motion-shade { background: linear-gradient(90deg, rgba(78,53,84,.45), rgba(78,53,84,.35)) !important; }
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  #main .notice-section :is(p, h2, .eyebrow, .seo-notice-heading) { color: #fff !important; }
+  #main .section-heading > h2 { font-size: 24px !important; max-width: 100%; }
+  #main .contact-enquiry-form :is(input,select,textarea):focus-visible { outline: 2px solid #4e3554; outline-offset: 3px; }
+}
+@media (max-width: 767.98px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px) {
+  #main .programme-jump-nav > .wrap, #main .catalogue-grid { grid-template-columns: minmax(0,1fr) !important; }
+  .site-footer.footer-london .footer-sitemap ul { grid-template-columns: minmax(0,1fr); grid-template-rows: none; grid-auto-flow: row; }
+}
+
+@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
+  #main .section-heading { display: grid; grid-template-columns: minmax(0,1fr); gap: 16px; }
+  #main .contact-enquiry-form :is(input,select,textarea):focus-visible { outline: 2px solid #4e3554 !important; outline-offset: 3px !important; }
+}

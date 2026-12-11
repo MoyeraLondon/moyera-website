@@ -1,0 +1,66 @@
+[
+  {
+    "id": "digital-leadership",
+    "title": "Digital Project, Product & AI Leadership",
+    "duration": "7–14 days",
+    "promise": "Equip your managers and delivery leads to take digital initiatives from idea to impact, using AI responsibly.",
+    "image": "/manus-storage/pexels-mizunokozuki-12903168_fde2e3c5.webp",
+    "focal": "50% 35%",
+    "challenge": "Digital initiatives fail less often for lack of technology than for lack of clear vision, priorities, stakeholder alignment and delivery discipline. AI is now changing how projects are planned and run, and most teams haven't been shown how to use it safely.",
+    "benefits": [
+      "Lead digital initiatives and products from concept to delivery",
+      "Set vision and priorities, align stakeholders and manage scope, risk and cost",
+      "Apply Agile and human-centred design in real delivery",
+      "Use AI responsibly for research, planning, communication and decisions",
+      "Measure results and present outcomes with confidence"
+    ]
+  },
+  {
+    "id": "workflow-pilot",
+    "title": "Digital Workflow Pilot",
+    "duration": "8–12 weeks",
+    "promise": "Prove a digital process works in one department before you roll it out everywhere.",
+    "image": "/manus-storage/pexels-n-voitkevich-7173047_53d08591.webp",
+    "focal": "50% 45%",
+    "challenge": "New systems often go live without anyone measuring whether they made things better. Paper approvals, slow sign-offs and duplicated steps carry on, and the investment is hard to justify.",
+    "benefits": [
+      "Baseline of the current process",
+      "Redesigned process and pilot charter with clear KPIs",
+      "Coordinated platform set-up with your vendor or IT team",
+      "Trained users and adoption support",
+      "Proof-of-value report with a scale, refine or stop recommendation"
+    ]
+  },
+  {
+    "id": "leadership-lab",
+    "title": "Project Implementation & Change Adoption",
+    "duration": "12–28 weeks",
+    "promise": "Deliver your new system or process on time, and make sure people actually use it.",
+    "image": "/manus-storage/pexels-ninthgrid-2149521550-30688593-clean-crop_da6db571.webp",
+    "focal": "50% 50%",
+    "challenge": "Most digital projects don't fail on technology. They fail because the rollout is poorly governed, users aren't brought along, and adoption fades once the vendor leaves. The result is expensive software that sits half-used while old workarounds carry on.",
+    "benefits": [
+      "A dedicated delivery lead running the project from plan to go-live, with clear stage gates and decision points",
+      "Vendor and stakeholder coordination, so suppliers, IT and the business work to one plan",
+      "A change and communications plan built around the people affected, with champions in each team",
+      "Role-based training, quick-reference guides and go-live support",
+      "Adoption tracking for 90 days after go-live, plus a handover pack so your team owns it from there"
+    ]
+  },
+  {
+    "id": "ai-governance-review",
+    "title": "AI Governance & Readiness Review",
+    "duration": "4–6 weeks",
+    "promise": "Know where AI can help, what could go wrong, and what to put in place first.",
+    "image": "/manus-storage/pexels-mikhail-nilov-9304671_00036e2e.webp",
+    "focal": "50% 55%",
+    "challenge": "Staff are already using AI tools, leaders are under pressure to show progress, and nobody is sure what is allowed. Without clear rules and priorities, organisations either stall or adopt AI in ways that create risk.",
+    "benefits": [
+      "AI readiness assessment across data, skills, technology and governance",
+      "Prioritised use-case register, ranked by value, risk and feasibility",
+      "AI acceptable-use policy and governance framework",
+      "AI risk register with proportionate controls",
+      "12-month adoption roadmap and an executive briefing"
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+# Draft only. Next.js dynamic responses use the same headers in next.config.ts.
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://manus.im https://*.manus.im https://*.manus.computer https://*.manuscdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.manus.computer wss://*.manus.computer https://manus.im https://*.manus.im https://*.manuscdn.com; form-action 'self'; frame-ancestors 'self' https://manus.im https://*.manus.im https://manus.ai https://*.manus.ai https://*.manus.computer
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/optimized/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/seo/*
+  Cache-Control: public, max-age=31536000, immutable
+/api/*
+  Cache-Control: private, no-store
+  X-Robots-Tag: noindex, nofollow
+/404
+  X-Robots-Tag: noindex, follow
+
+# Only content-hashed font URLs are immutable.
+/fonts/moyera-london-source-sans-3-cyrillic-400-normal-67173d2915388e05.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-400-normal-b0324c3af47c138a.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-500-normal-990849888ce95c17.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-500-normal-a8b6600fa85eaf7d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-600-normal-31fe183d248fa315.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-600-normal-6e90c78032eeceb6.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-400-normal-5d89d7bc06f9eb95.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-400-normal-a6eac83691f29a58.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-500-normal-23053d810ecebe2b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-500-normal-c905dda23f775c8e.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-600-normal-c039cdfdcc596068.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-cyrillic-ext-600-normal-d9f5a077506965a0.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-400-normal-7f0050bec7f5350c.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-400-normal-a76b2acfde6f84c3.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-500-normal-2f1acbf96d07c209.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-500-normal-b0f1a6490829ae23.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-600-normal-9c71e2cc7b62a688.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-600-normal-f16b9b811ad6b3f3.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-400-normal-2a10434a46d7ad59.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-400-normal-5ff6210332abe9a1.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-500-normal-b7ed015772479aea.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-500-normal-ca138b2735593468.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-600-normal-70b7e6d987d5cf03.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-greek-ext-600-normal-c6f664e15457923c.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-400-normal-0f73f35e08cde0a2.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-400-normal-8969d8c55bd5d6ae.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-500-normal-3b3a8b8e4a422ff7.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-500-normal-6eda935312b6409e.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-600-normal-14527d193b0e30bc.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-600-normal-b41e0cd2be7d4261.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-400-normal-4827f30a859c8e93.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-400-normal-f5706bb057951632.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-500-normal-84cb30b14dd76a51.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-500-normal-85b7787e2b7a8c1e.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-600-normal-0877165c8cefaee2.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-latin-ext-600-normal-5727d1da676bb59d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-400-normal-06d1ea08ca0f42e1.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-400-normal-5b92c8240a0fb27f.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-500-normal-8555b97e80bf12cf.woff
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-500-normal-d2fc896b4a79b032.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-600-normal-59f90792ec62ab0d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/moyera-london-source-sans-3-vietnamese-600-normal-66959cf788541e13.woff
+  Cache-Control: public, max-age=31536000, immutable

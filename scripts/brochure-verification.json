@@ -1,0 +1,282 @@
+{
+  "brochures": [
+    {
+      "output": "/home/ubuntu/moyera/public/brochures/ai-governance-readiness-review.pdf",
+      "bytes": 2549922,
+      "sha256": "612cd3e2ec94aeae15e73797eff4bab9675d238c86f763c9d8a383427d944084",
+      "title": "AI Governance & Readiness Review",
+      "pages": 6,
+      "diagnostic_phrase_replacements": 2,
+      "source_sha256": "69df38959fcc5b7a8a051fcee66ff1d803460d3698f1e35919f4ab1ef5865d6f",
+      "source_unchanged": true,
+      "text_checks": [
+        {
+          "page": 1,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 2,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 3,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 4,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 5,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 6,
+          "only_approved_text_changes": true
+        }
+      ],
+      "pixel_checks": [
+        {
+          "page": 1,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 2,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 3,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 4,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 5,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 6,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        }
+      ],
+      "replacement_typography_caveat": "Original visible display text is rasterized, with only a Glyphless OCR font embedded. Localized replacement display text uses compatible DM Serif Display; footer replacement uses the existing Source Sans 3 Semibold face. No other typography or imagery is changed."
+    },
+    {
+      "output": "/home/ubuntu/moyera/public/brochures/digital-workflow-pilot.pdf",
+      "bytes": 2606337,
+      "sha256": "9d2c9d1ad1bb76fb09a40a856119e61fbe47c824421423a80cbfa6092ef05766",
+      "title": "Digital Workflow Pilot",
+      "pages": 6,
+      "diagnostic_phrase_replacements": 2,
+      "source_sha256": "77d4b53bcb36f61f910b264ee5d99956abbf59b5ade055630ab5706486b1982f",
+      "source_unchanged": true,
+      "text_checks": [
+        {
+          "page": 1,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 2,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 3,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 4,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 5,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 6,
+          "only_approved_text_changes": true
+        }
+      ],
+      "pixel_checks": [
+        {
+          "page": 1,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 2,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 3,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 4,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 5,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 6,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        }
+      ],
+      "replacement_typography_caveat": "Original visible display text is rasterized, with only a Glyphless OCR font embedded. Localized replacement display text uses compatible DM Serif Display; footer replacement uses the existing Source Sans 3 Semibold face. No other typography or imagery is changed."
+    },
+    {
+      "output": "/home/ubuntu/moyera/public/brochures/digital-project-product-ai-leadership.pdf",
+      "bytes": 2541938,
+      "sha256": "029a4e3612e8accc804155257d126233376d14936bb942551abce22dec6a1960",
+      "title": "Digital Project, Product & AI Leadership",
+      "pages": 6,
+      "diagnostic_phrase_replacements": 0,
+      "source_sha256": "52b3d5937e9d0ded9b3c3095f3b1940320e7a884939af2cef26b08823b9d85ca",
+      "source_unchanged": true,
+      "text_checks": [
+        {
+          "page": 1,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 2,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 3,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 4,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 5,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 6,
+          "only_approved_text_changes": true
+        }
+      ],
+      "pixel_checks": [
+        {
+          "page": 1,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 2,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 3,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 4,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 5,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 6,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        }
+      ],
+      "replacement_typography_caveat": "Original visible display text is rasterized, with only a Glyphless OCR font embedded. Localized replacement display text uses compatible DM Serif Display; footer replacement uses the existing Source Sans 3 Semibold face. No other typography or imagery is changed."
+    },
+    {
+      "output": "/home/ubuntu/moyera/public/brochures/ai-digital-leadership-lab.pdf",
+      "bytes": 2605893,
+      "sha256": "7ade56130e3ae4998739b9b30964375248e507216f4385529558a7ea3566b4a9",
+      "title": "AI & Digital Leadership Lab",
+      "pages": 6,
+      "diagnostic_phrase_replacements": 2,
+      "source_sha256": "e0cd875283f0a9f2dcdec8b3a7e24dc292b0564f357a13166cd9608a6b2c654b",
+      "source_unchanged": true,
+      "text_checks": [
+        {
+          "page": 1,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 2,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 3,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 4,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 5,
+          "only_approved_text_changes": true
+        },
+        {
+          "page": 6,
+          "only_approved_text_changes": true
+        }
+      ],
+      "pixel_checks": [
+        {
+          "page": 1,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 2,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 3,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 4,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 5,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        },
+        {
+          "page": 6,
+          "changed_pixels_outside_approved_regions": 0,
+          "original_page_image_stream_identical": true
+        }
+      ],
+      "replacement_typography_caveat": "Original visible display text is rasterized, with only a Glyphless OCR font embedded. Localized replacement display text uses compatible DM Serif Display; footer replacement uses the existing Source Sans 3 Semibold face. No other typography or imagery is changed."
+    }
+  ],
+  "display_font": "DM Serif Display (compatible replacement; raster original face unavailable)",
+  "footer_font": "Source Sans 3 Semibold (existing project asset)"
+}

@@ -1,0 +1,473 @@
+{
+  "version": 1,
+  "slug": "everyones-using-ai-almost-nobody-can-prove-its-working",
+  "source": {
+    "pdf": "/home/ubuntu/upload/MOYERAInsights-EveryonesusingAI.pdf",
+    "text": "/home/ubuntu/insights-post-prep/article.txt",
+    "xml": "/home/ubuntu/insights-post-prep/article.xml",
+    "pages": 1,
+    "pdfPageSizePoints": [960, 2728.0798],
+    "xmlPageSize": [1440, 4092],
+    "wordingPolicy": "Verbatim wording; PDF line wraps joined for prose, with deliberate display breaks retained separately. No factual verification or publication action."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · TRAINING & DEVELOPMENT",
+    "title": "Everyone's using AI. Almost nobody can prove it's working.",
+    "headlineLines": [
+      "Everyone's using AI.",
+      "Almost nobody can prove",
+      "it's working."
+    ],
+    "summary": "A five-step roadmap for moving from scattered experiments to value you can measure.",
+    "summaryLines": [
+      "A five-step roadmap for moving from scattered experiments",
+      "to value you can measure."
+    ],
+    "byline": "By MOYERA London · 3 min read · 18 November 2026",
+    "author": "MOYERA London",
+    "date": "18 November 2026",
+    "readingTime": "3 min read"
+  },
+  "appearance": {
+    "background": "#ffffff",
+    "headingFontFamily": "Lora",
+    "bodyFontFamily": "Inter",
+    "labelFontFamily": "Inter-SemiBold",
+    "headingColor": "#4e3453",
+    "bodyColor": "#1f1a25",
+    "mutedColor": "#5d536f",
+    "ruleColor": "#cfc3df",
+    "linkColor": "#4e3453",
+    "linksUnderlined": true,
+    "headline": { "alignment": "left", "weight": "bold", "preserveDisplayLines": true },
+    "eyebrow": { "uppercase": true, "letterSpacing": "wide" },
+    "bodyLayout": "Narrow centred reading column; statistics, five-step cards, pull quote and takeaway box extend to a wider column.",
+    "headerDecoration": "Fine pale concentric arcs in the upper-right corner.",
+    "rules": "Purple rule above statistics; pale rule beneath header; pale rules above and below pull quote and above sources.",
+    "sourceFontSizeNote": "XML sizes are extraction units, not responsive web CSS sizes; Lora/Inter subsets split glyphs into several nominal sizes."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "ai-value-gap",
+      "layout": "two-columns",
+      "items": [
+        {
+          "value": "80%",
+          "label": "say AI has improved their own productivity",
+          "labelLines": ["say AI has improved their own", "productivity"],
+          "valueColor": "#4e3453"
+        },
+        {
+          "value": "37%",
+          "label": "can link AI to any effect on profit",
+          "labelLines": ["can link AI to any effect on profit"],
+          "valueColor": "#5d536f"
+        }
+      ],
+      "source": {
+        "text": "Source: McKinsey, The State of AI in 2026",
+        "inlines": [
+          { "type": "text", "text": "Source: " },
+          {
+            "type": "link",
+            "text": "McKinsey, The State of AI in 2026",
+            "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-lead",
+      "variant": "lead",
+      "fontFamily": "Lora",
+      "color": "#4e3453",
+      "text": "The gap between those two numbers is where most organisations are stuck.",
+      "displayLines": [
+        "The gap between those two numbers is where most",
+        "organisations are stuck."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-uk",
+      "text": "The UK tells the same story. The ONS found AI use among businesses with 10 or more staff rose from about 12% to about 35% between late 2023 and mid-2026. Only 10% of those firms use it extensively. The ONS calls adoption so far \"relatively shallow\".",
+      "inlines": [
+        { "type": "text", "text": "The UK tells the same story. The " },
+        {
+          "type": "link",
+          "text": "ONS",
+          "href": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026"
+        },
+        { "type": "text", "text": " found AI use among businesses with 10 or more staff rose from about 12% to about 35% between late 2023 and mid-2026. Only 10% of those firms use it extensively. The ONS calls adoption so far \"relatively shallow\"." }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-route",
+      "text": "The problem isn't access to the technology. It's how organisations choose, test and embed it. Here's a route that works."
+    },
+    {
+      "type": "step-cards",
+      "id": "five-step-roadmap",
+      "layout": "five-equal-columns",
+      "appearance": {
+        "background": "#4e3453",
+        "titleColor": "#ffffff",
+        "textColor": "#ffffff",
+        "labelColor": "#cfc3df",
+        "labelWeight": "semibold",
+        "titleFontFamily": "Lora",
+        "textFontFamily": "Inter",
+        "corners": "slightly-rounded"
+      },
+      "items": [
+        {
+          "label": "STEP 1",
+          "title": "Assess",
+          "text": "Purpose, data, people, tools and rules.",
+          "displayLines": ["Purpose, data,", "people, tools and", "rules."]
+        },
+        {
+          "label": "STEP 2",
+          "title": "Choose",
+          "text": "Frequent, low-risk, measurable tasks.",
+          "displayLines": ["Frequent, low-risk,", "measurable tasks."]
+        },
+        {
+          "label": "STEP 3",
+          "title": "Pilot",
+          "text": "A baseline, one measure, a decision date.",
+          "displayLines": ["A baseline, one", "measure, a decision", "date."]
+        },
+        {
+          "label": "STEP 4",
+          "title": "Govern",
+          "text": "An owner, a register, a short policy.",
+          "displayLines": ["An owner, a", "register, a short", "policy."]
+        },
+        {
+          "label": "STEP 5",
+          "title": "Adopt",
+          "text": "Role-based training and new ways of working.",
+          "displayLines": ["Role-based training", "and new ways of", "working."]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "start-with-a-problem",
+      "heading": "Start with a problem, not a product",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before you buy anything, check where you stand: what you want to fix, whether your data is fit to use, who understands AI and who decides. Expect your people to be ahead of your policy. Deloitte's GenAI Workforce Survey 2026 found 46% of UK generative AI users rely on free tools at work.",
+          "inlines": [
+            { "type": "text", "text": "Before you buy anything, check where you stand: what you want to fix, whether your data is fit to use, who understands AI and who decides. Expect your people to be ahead of your policy. Deloitte's " },
+            {
+              "type": "link",
+              "text": "GenAI Workforce Survey 2026",
+              "href": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"
+            },
+            { "type": "text", "text": " found 46% of UK generative AI users rely on free tools at work." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Then pick your first uses carefully. The UK government's AI Adoption Survey 2026 found 65% of businesses not yet using AI lacked a clear business case. Look for tasks that happen often, carry little risk and can be measured today: first drafts, summaries of long reports, sorting enquiries.",
+          "inlines": [
+            { "type": "text", "text": "Then pick your first uses carefully. The UK government's " },
+            {
+              "type": "link",
+              "text": "AI Adoption Survey 2026",
+              "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+            },
+            { "type": "text", "text": " found 65% of businesses not yet using AI lacked a clear business case. Look for tasks that happen often, carry little risk and can be measured today: first drafts, summaries of long reports, sorting enquiries." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "run-the-pilot",
+      "heading": "Run the pilot like a test",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 2024, Gartner predicted that at least 30% of generative AI projects would be dropped after proof of concept by the end of 2025. A good pilot is built to avoid becoming one of them:",
+          "inlines": [
+            { "type": "text", "text": "In 2024, Gartner " },
+            {
+              "type": "link",
+              "text": "predicted",
+              "href": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025"
+            },
+            { "type": "text", "text": " that at least 30% of generative AI projects would be dropped after proof of concept by the end of 2025. A good pilot is built to avoid becoming one of them:" }
+          ]
+        },
+        {
+          "type": "bullet-list",
+          "id": "pilot-test-checklist",
+          "items": [
+            {
+              "text": "Measure the task first, so you have a baseline.",
+              "inlines": [
+                { "type": "text", "text": "Measure the task first,", "marks": ["bold"] },
+                { "type": "text", "text": " so you have a baseline." }
+              ]
+            },
+            {
+              "text": "Set one success measure, such as time to a first draft.",
+              "inlines": [
+                { "type": "text", "text": "Set one success measure,", "marks": ["bold"] },
+                { "type": "text", "text": " such as time to a first draft." }
+              ]
+            },
+            {
+              "text": "Use real users on real work, with a person checking every output.",
+              "inlines": [
+                { "type": "text", "text": "Use real users on real work,", "marks": ["bold"] },
+                { "type": "text", "text": " with a person checking every output." }
+              ]
+            },
+            {
+              "text": "Agree the decision in advance: scale it, change it or stop it.",
+              "inlines": [
+                { "type": "text", "text": "Agree the decision in advance:", "marks": ["bold"] },
+                { "type": "text", "text": " scale it, change it or stop it." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "stopping-a-pilot",
+      "text": "Stopping a pilot isn't failure. Carrying on with one that doesn't work is.",
+      "displayLines": [
+        "Stopping a pilot isn't failure. Carrying on with one",
+        "that doesn't work is."
+      ],
+      "appearance": {
+        "fontFamily": "Lora",
+        "color": "#4e3453",
+        "alignment": "center",
+        "fontStyle": "normal",
+        "topRule": true,
+        "bottomRule": true,
+        "quoteMarks": false
+      }
+    },
+    {
+      "type": "section",
+      "id": "scale-the-work",
+      "heading": "Scale the work, not just the tool",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put light governance in place during the pilot: an accountable owner, a register of tools and a short policy on what data never goes in. Then look at the work itself. McKinsey's top performers, about 6% of respondents, tend to redesign workflows around AI rather than bolt it onto old ones.",
+          "inlines": [
+            { "type": "text", "text": "Put light governance in place during the pilot: an accountable owner, a register of tools and a short policy on what data never goes in. Then look at the work itself. McKinsey's top performers, about 6% of respondents, tend to " },
+            {
+              "type": "link",
+              "text": "redesign workflows around AI",
+              "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+            },
+            { "type": "text", "text": " rather than bolt it onto old ones." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, invest in people. A lack of AI skills held back 67% of UK businesses already using AI. Train by role: the basics for everyone, hands-on practice for regular users, and judgement on risk and value for leaders.",
+          "inlines": [
+            { "type": "text", "text": "Finally, invest in people. A lack of AI skills held back " },
+            {
+              "type": "link",
+              "text": "67% of UK businesses already using AI",
+              "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+            },
+            { "type": "text", "text": ". Train by role: the basics for everyone, hands-on practice for regular users, and judgement on risk and value for leaders." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "WHAT TO TAKE AWAY",
+      "appearance": {
+        "background": "#1f1a25",
+        "textColor": "#ffffff",
+        "headingColor": "#cfc3df",
+        "headingFontFamily": "Inter-SemiBold",
+        "headingLetterSpacing": "wide",
+        "corners": "slightly-rounded"
+      },
+      "listStyle": "bullets",
+      "items": [
+        { "text": "AI use is wide but shallow. Value comes from embedding it, not buying it." },
+        { "text": "Every pilot needs a baseline, one success measure and a decision date." },
+        { "text": "Skills and redesigned work decide whether a good pilot becomes everyday practice." }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "MOYERA helps organisations assess their readiness, run focused pilots and train their teams. We're vendor-neutral and don't resell software. To find your first step, explore Training & Development or book a free Discovery Session.",
+      "inlines": [
+        { "type": "text", "text": "MOYERA helps organisations assess their readiness, run focused pilots and train their teams. We're vendor-neutral and don't resell software. To find your first step, " },
+        {
+          "type": "link",
+          "text": "explore Training & Development",
+          "href": null,
+          "intent": "training-development",
+          "destinationStatus": "unresolved-no-embedded-pdf-url",
+          "marks": ["underline"],
+          "color": "#4e3453"
+        },
+        { "type": "text", "text": " or " },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": null,
+          "intent": "discovery-session",
+          "destinationStatus": "unresolved-no-embedded-pdf-url",
+          "marks": ["underline"],
+          "color": "#4e3453"
+        },
+        { "type": "text", "text": "." }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "SOURCES",
+      "listStyle": "numbered",
+      "appearance": {
+        "topRule": true,
+        "fontFamily": "Inter",
+        "fontSize": "smaller-than-body",
+        "textColor": "#5d536f",
+        "linkColor": "#4e3453",
+        "headingFontFamily": "Inter-SemiBold",
+        "headingLetterSpacing": "wide"
+      },
+      "items": [
+        {
+          "number": 1,
+          "text": "The state of AI in 2026, McKinsey, August 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "The state of AI in 2026",
+              "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+            },
+            {
+              "type": "link",
+              "text": ",",
+              "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+              "color": "#5d536f",
+              "marks": []
+            },
+            { "type": "text", "text": " McKinsey, August 2026" }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Artificial intelligence in UK businesses: 2023 to 2026, ONS, July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Artificial intelligence in UK businesses: 2023 to 2026",
+              "href": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026"
+            },
+            { "type": "text", "text": ", ONS, July 2026" }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "GenAI Workforce Survey 2026, Deloitte UK",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "GenAI Workforce Survey 2026",
+              "href": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"
+            },
+            {
+              "type": "link",
+              "text": ",",
+              "href": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html",
+              "color": "#5d536f",
+              "marks": []
+            },
+            { "type": "text", "text": " Deloitte UK" }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "AI Adoption Survey 2026: executive summary, GOV.UK, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI Adoption Survey 2026: executive summary",
+              "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+            },
+            { "type": "text", "text": ", GOV.UK, October 2026" }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Gartner predicts 30% of generative AI projects will be abandoned after proof of concept, Gartner, July 2024",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Gartner predicts 30% of generative AI projects will be abandoned after proof of concept",
+              "href": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025"
+            },
+            {
+              "type": "link",
+              "text": ",",
+              "href": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025",
+              "color": "#5d536f",
+              "marks": []
+            },
+            { "type": "text", "text": " Gartner, July 2024" }
+          ],
+          "displayLines": [
+            "Gartner predicts 30% of generative AI projects will be abandoned after proof of concept, Gartner,",
+            "July 2024"
+          ]
+        }
+      ]
+    }
+  ],
+  "linkAudit": {
+    "embeddedPdfLinkAnnotations": 15,
+    "distinctEmbeddedSourceUrls": 5,
+    "ctaUrlsEmbedded": false,
+    "unresolvedCtaLabels": ["explore Training & Development", "book a free Discovery Session"],
+    "mappingPolicy": "No CTA destination chosen; defer any relative site-route mapping to the main implementation.",
+    "type3Repairs": [
+      "GenAI Workforce Survey 2026",
+      "AI Adoption Survey 2026",
+      "predicted",
+      "redesign workflows around AI",
+      "67% of UK businesses already using AI",
+      "The state of AI in 2026",
+      "Artificial intelligence in UK businesses: 2023 to 2026",
+      "AI Adoption Survey 2026: executive summary",
+      "Gartner predicts 30% of generative AI projects will be abandoned after proof of concept",
+      "McKinsey, The State of AI in 2026"
+    ],
+    "repairNote": "Adjacent glyph fragments were reassembled with spaces at PDF line wraps. Private-use Type3 glyphs in source numbering and the source-4 colon were resolved against the supplied full text and visible PDF."
+  },
+  "imagePreparation": {
+    "placeholder": "/images/moyera-london-insights-ai-value.jpg",
+    "suppliedPortraitStatus": "Not opened, displayed, processed or copied; actual preparation deferred to main implementation."
+  }
+}

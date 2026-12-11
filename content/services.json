@@ -1,0 +1,118 @@
+[
+  {
+    "slug": "training-development",
+    "arm": "london",
+    "title": "Training & Development",
+    "short": "Build capability that lasts.",
+    "overview": "We design practical learning experiences that equip leaders, professionals and teams with the knowledge and confidence to work differently. Training can support transformation before, during and after implementation.",
+    "offerings": [
+      "Digital transformation and digital leadership",
+      "AI Foundation (Intermediate and Advanced coming soon)",
+      "AI for business and leadership",
+      "Digital Project, Product & AI Leadership (flagship): A 7–14-day, 10-module programme in project and product management, Agile, human-centred design and applied AI. (Certification is available through accredited partners.)",
+      "Project & Product Management",
+      "Agile ways of working",
+      "Change management and digital adoption",
+      "Human-centred design"
+    ],
+    "outcomes": [
+      "Applied knowledge and usable frameworks",
+      "Greater confidence to act",
+      "Capability that supports sustainable adoption"
+    ],
+    "audience": "For leaders, managers and teams who want practical skills they can use straight away, through workshops, programmes or training designed around your organisation."
+  },
+  {
+    "slug": "digital-transformation",
+    "arm": "london",
+    "title": "Digital Transformation & Implementation",
+    "short": "Make transformation meaningful.",
+    "overview": "We help organisations understand their current capabilities, identify opportunities for improvement and deliver practical transformation programmes.",
+    "offerings": [
+      "Digital transformation strategy",
+      "Digital maturity and readiness assessments",
+      "Business process improvement and redesign",
+      "Transformation roadmaps",
+      "Project and programme management",
+      "Product management advisory",
+      "Digital implementation leadership",
+      "Stakeholder engagement and organisational change",
+      "Technology adoption and benefits realisation"
+    ],
+    "outcomes": [
+      "A shared view of digital priorities and readiness",
+      "A practical, sequenced roadmap for change",
+      "Clear responsibilities and adoption considerations"
+    ],
+    "audience": "Organisations navigating digital change, from public institutions and enterprises to growing businesses."
+  },
+  {
+    "slug": "ai-strategy-governance",
+    "arm": "london",
+    "title": "AI Strategy, Enablement & Adoption",
+    "short": "Adopt AI with clarity and confidence.",
+    "overview": "AI brings important choices about value, capability and responsibility. We help leaders assess readiness, define a purposeful adoption strategy and establish governance that supports considered decisions.",
+    "offerings": [
+      "AI readiness and maturity assessments",
+      "AI strategy and implementation roadmaps",
+      "AI governance frameworks",
+      "Responsible AI policies",
+      "AI use-case identification and prioritisation",
+      "AI risk assessment and advisory",
+      "Workforce AI enablement",
+      "AI adoption and change management",
+      "AI literacy and leadership workshops"
+    ],
+    "outcomes": [
+      "A clearer understanding of relevant AI opportunities",
+      "Prioritised use cases and an implementation direction",
+      "Practical governance, accountability and risk considerations"
+    ],
+    "audience": "Leaders and institutions considering AI adoption or strengthening oversight of existing AI initiatives."
+  },
+  {
+    "slug": "branding-creative-strategy",
+    "arm": "studios",
+    "title": "Branding & Creative Strategy",
+    "short": "An identity with something to say.",
+    "overview": "A strong identity grows from understanding. We clarify what a brand stands for, the people it needs to reach and the visual language that gives its story a distinctive, coherent expression.",
+    "offerings": [
+      "Brand identity",
+      "Brand positioning",
+      "Creative direction",
+      "Brand foundations",
+      "Mood boards",
+      "Campaign concepts",
+      "Visual storytelling",
+      "Content strategy"
+    ],
+    "outcomes": [
+      "An articulated brand foundation and position",
+      "A coherent visual and verbal direction",
+      "Creative ideas shaped around a meaningful story"
+    ],
+    "audience": "Brands, founders, organisations and cultural initiatives seeking an intentional identity or creative direction."
+  },
+  {
+    "slug": "media-production",
+    "arm": "studios",
+    "title": "Media Production",
+    "short": "Stories, thoughtfully brought to life.",
+    "overview": "From an image to a moving story, production is a way of making ideas tangible. We shape photography, film and digital content around the message, the medium and the people it is intended to reach.",
+    "offerings": [
+      "Photography",
+      "Film and video production",
+      "Music videos",
+      "Social media content",
+      "Campaign production",
+      "Creative production",
+      "Editorial and branded content"
+    ],
+    "outcomes": [
+      "A clear creative treatment and production scope",
+      "Visual content with a consistent narrative intention",
+      "Assets planned for their intended channels and audiences"
+    ],
+    "audience": "Brands, artists and organisations looking for purposeful visual storytelling and creative production."
+  }
+]

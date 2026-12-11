@@ -1,0 +1,166 @@
+/* Programme details only; imported after the shared consulting styles. */
+.programme-jump-nav {
+  background: #fff;
+  border-bottom: 1px solid #cfc3e0;
+  padding-block: 24px;
+}
+
+.programme-jump-nav > .wrap {
+  display: grid;
+  gap: 16px 28px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.programme-jump-nav a {
+  align-items: center;
+  color: #4e3554;
+  display: flex;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  min-height: 44px;
+  text-decoration: underline;
+  text-decoration-color: #cfc3e0;
+  text-underline-offset: 5px;
+}
+
+.programme-jump-nav a:hover,
+.programme-jump-nav a:focus-visible {
+  text-decoration-color: #4e3554;
+}
+
+.flagship-offers-page .flagship-offer {
+  align-items: start;
+  gap: clamp(32px, 3.5vw, 56px);
+  grid-template-columns: minmax(440px, 0.95fr) minmax(0, 1.05fr);
+}
+
+.flagship-offers-page .programme-summary,
+.flagship-offers-page .programme-detail-copy {
+  min-width: 0;
+}
+
+.flagship-offers-page .flagship-offer h2 {
+  font-size: clamp(30px, 2.65vw, 40px);
+  line-height: 1.12;
+  max-width: none;
+  overflow-wrap: normal;
+  text-wrap: balance;
+  white-space: normal;
+  word-break: normal;
+}
+
+.flagship-offers-page .programme-detail-photo {
+  aspect-ratio: 4 / 3;
+  background: transparent;
+  border-radius: 0;
+  isolation: isolate;
+  margin: 28px 0 0;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.flagship-offers-page .programme-detail-photo img {
+  display: block;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 100%;
+}
+
+.flagship-offers-page .programme-enquiry-button {
+  align-items: center;
+  background: #4e3554;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 700;
+  gap: 0;
+  justify-content: center;
+  letter-spacing: 0.07em;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 14px 18px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color 180ms ease;
+}
+
+.flagship-offers-page .programme-enquiry-button:hover,
+.flagship-offers-page .programme-enquiry-button:focus-visible {
+  background: #654b70;
+  color: #fff;
+}
+
+@media (max-width: 959px) {
+  .programme-jump-nav > .wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .flagship-offers-page .flagship-offer {
+    gap: 32px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flagship-offers-page .programme-detail-copy > h3:first-child {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 620px) {
+  .programme-jump-nav > .wrap {
+    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flagship-offers-page .flagship-offer h2 {
+    font-size: clamp(24px, 7.5vw, 34px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flagship-offers-page .programme-enquiry-button {
+    transition: none;
+  }
+}
+
+/* The requested people-photo treatment is CSS-only; tint and text stay separate. */
+.flagship-strip .programme-photo-card > .programme-photo,
+.flagship-offers-page .programme-detail-photo img,
+.experience-inline-photo img {
+  filter: grayscale(1) contrast(1.08);
+}
+
+/* Only the leadership curriculum needs extra separation before its facts row. */
+#digital-project-product-ai-leadership .curriculum-grid + .offer-at-glance {
+  margin-top: 40px;
+}
+
+/* Matched programme PDFs sit beside the unchanged booking action. */
+.flagship-offers-page .programme-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+}
+.flagship-offers-page .programme-brochure-button {
+  background: #fff;
+  border: 1px solid #4e3554;
+  color: #4e3554;
+}
+.flagship-offers-page .programme-brochure-button:hover,
+.flagship-offers-page .programme-brochure-button:focus-visible {
+  background: #4e3554;
+  color: #fff;
+}
+@media (max-width: 767.98px) {
+  .flagship-offers-page .programme-actions {
+    flex-direction: column;
+  }
+  .flagship-offers-page .programme-actions > .programme-enquiry-button {
+    width: 100%;
+  }
+}

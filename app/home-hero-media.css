@@ -1,0 +1,29 @@
+/* Supplied Method animation: override only Home, never legacy London/Studios. */
+#main > .cinematic-hero.cinematic-homepage > .motion-media,
+#main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-video,
+#main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-poster {
+  filter: none;
+}
+#main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-shade {
+  filter: none;
+  background: linear-gradient(90deg, rgba(78, 53, 84, 0.2) 0%, rgba(78, 53, 84, 0) 100%);
+}
+#main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-video,
+#main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-poster {
+  object-fit: cover;
+  object-position: 100% 50%;
+}
+@media (max-width: 767.98px) {
+  #main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-video {
+    display: none;
+  }
+  #main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-poster {
+    /* The phone crop retains the poster's dark text-side background. */
+    object-position: 0% 50%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main > .cinematic-hero.cinematic-homepage > .motion-media > .motion-video {
+    display: none;
+  }
+}

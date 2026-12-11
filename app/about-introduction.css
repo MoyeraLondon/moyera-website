@@ -1,0 +1,60 @@
+.about-introduction {
+  background: #fff;
+  padding-bottom: 32px;
+}
+
+.about-introduction > .editorial-split {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: start;
+}
+
+.about-introduction .about-introduction-copy {
+  min-width: 0;
+}
+
+.about-introduction .about-introduction-copy > p {
+  margin: 0;
+  color: #1f1a26;
+}
+
+.about-introduction .about-introduction-copy > p + p {
+  margin-top: 20px;
+}
+
+.about-introduction .about-introduction-copy > .about-introduction-lead {
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+@media (max-width: 767.98px) {
+  .about-introduction > .editorial-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .about-introduction .about-introduction-copy > .about-introduction-lead {
+    font-size: 20px !important;
+    line-height: 1.5;
+  }
+}
+
+/* Final supplied speaker portrait: no colour processing, at the existing width. */
+.approach-page .experience-inline-photo {
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  align-self: start;
+  border-radius: 0;
+}
+
+.approach-page .experience-inline-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  filter: none;
+}

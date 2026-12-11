@@ -1,0 +1,180 @@
+.contact-faq-section {
+  padding: 72px 0;
+  background: #f7f4ef;
+}
+
+.contact-faq-section .contact-faq-label {
+  margin: 0 0 18px;
+  text-align: center;
+  color: #4e3554;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.contact-faq-section h2 {
+  margin: 0 0 40px;
+  text-align: center;
+}
+
+.contact-faq-section .contact-faq-accordion {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #cfc3e0;
+}
+
+.contact-faq-section .contact-faq-item {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid #cfc3e0;
+}
+
+.contact-faq-section .contact-faq-item h3 {
+  margin: 0;
+  font-size: 20px !important;
+  font-weight: 400;
+  line-height: 1.35;
+  text-transform: none;
+}
+
+.contact-faq-section .contact-faq-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  margin: 0;
+  padding: 16px 0;
+  border: 0;
+  background: transparent;
+  color: #4e3554;
+  font: inherit;
+  font-size: 20px !important;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: left;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.contact-faq-section .contact-faq-trigger:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.contact-faq-section .contact-faq-trigger:focus-visible {
+  outline: 2px solid #4e3554;
+  outline-offset: -2px;
+  box-shadow: none;
+}
+
+.contact-faq-section .contact-faq-question {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.contact-faq-section .contact-faq-icon {
+  position: relative;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  color: #4e3554;
+}
+
+.contact-faq-section .contact-faq-icon::before,
+.contact-faq-section .contact-faq-icon::after {
+  position: absolute;
+  content: "";
+  background: currentColor;
+}
+
+.contact-faq-section .contact-faq-icon::before {
+  inset: 7px 0 auto;
+  height: 2px;
+}
+
+.contact-faq-section .contact-faq-icon::after {
+  inset: 0 auto 0 7px;
+  width: 2px;
+  height: 16px;
+  transform: scaleY(1);
+  transition: transform 250ms ease;
+}
+
+.contact-faq-section .contact-faq-trigger[aria-expanded="true"] .contact-faq-icon::after {
+  transform: scaleY(0);
+}
+
+.contact-faq-section .contact-faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 250ms ease;
+}
+
+.contact-faq-section .contact-faq-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.contact-faq-section .contact-faq-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.contact-faq-section .contact-faq-panel-inner p {
+  max-width: 70ch;
+  margin: 0;
+  padding: 0 0 24px;
+  color: #1f1a26;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.contact-faq-section .contact-faq-email {
+  width: 100%;
+  max-width: 860px;
+  margin: 32px auto 0;
+  text-align: right;
+  color: #1f1a26;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.contact-faq-section .contact-faq-email a {
+  color: #4e3554;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 767.98px) {
+  .contact-faq-section {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .contact-faq-section > .wrap {
+    width: 100%;
+  }
+
+  .contact-faq-section .contact-faq-trigger {
+    gap: 12px;
+  }
+
+  .contact-faq-section .contact-faq-email {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-faq-section .contact-faq-icon::after,
+  .contact-faq-section .contact-faq-panel {
+    transition: none;
+  }
+}

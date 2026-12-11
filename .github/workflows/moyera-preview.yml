@@ -1,0 +1,114 @@
+name: MOYERA private insight preview
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS action payload
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Require a private repository and main dispatch
+        env:
+          REPOSITORY_PRIVATE: ${{ github.event.repository.private }}
+          EVENT_REF: ${{ github.ref }}
+        run: |
+          if [ "$REPOSITORY_PRIVATE" != "true" ] || [ "$EVENT_REF" != "refs/heads/main" ]; then
+            echo 'Preview requires a private repository and a main-branch workflow dispatch.' >&2
+            exit 1
+          fi
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.23.5'
+      - name: Verify repository privacy before checkout
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          API_URL: ${{ github.api_url }}
+        run: |
+          node --input-type=module <<'NODE'
+          const response = await fetch(`${process.env.API_URL}/repos/${process.env.REPOSITORY}`, {
+            headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: 'application/vnd.github+json' },
+            signal: AbortSignal.timeout(10000),
+          });
+          if (!response.ok) throw new Error('Could not verify repository privacy.');
+          const repository = await response.json();
+          if (repository.private !== true || repository.full_name?.toLowerCase() !== process.env.REPOSITORY.toLowerCase()) {
+            throw new Error('The matching repository must still be private before preview.');
+          }
+          NODE
+      - name: Mask dispatched preview payload
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile } from 'node:fs/promises';
+          const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
+          const payload = event.inputs?.payload;
+          if (typeof payload !== 'string' || !payload) throw new Error('Missing dispatch payload.');
+          const escaped = payload.replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+          console.log(`::add-mask::${escaped}`);
+          NODE
+      - name: Check out the dispatched production commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: true # Required only for the read-only editorial fetch below.
+      - name: Install locked dependencies without lifecycle scripts
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.18.0 --activate
+          pnpm install --frozen-lockfile --ignore-scripts
+      - name: Prepare only the selected article
+        id: prepare
+        env:
+          CMS_PAYLOAD: ${{ inputs.payload }}
+        run: node scripts/prepare-insight-preview.mjs
+      - name: Remove checkout credentials before building
+        run: |
+          git config --local --unset-all 'http.https://github.com/.extraheader' || true
+      - name: Build the temporary production workspace
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: pnpm build
+      - name: Capture the local branded article
+        env:
+          PREVIEW_SLUG: ${{ steps.prepare.outputs.slug }}
+          PREVIEW_OUTPUT_DIR: ${{ runner.temp }}/moyera-insight-preview
+        run: |
+          CHROME_PATH="$(command -v google-chrome)"
+          export CHROME_PATH
+          node scripts/capture-insight-preview.mjs
+      - name: Recheck repository privacy before upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          API_URL: ${{ github.api_url }}
+        run: |
+          node --input-type=module <<'NODE'
+          const response = await fetch(`${process.env.API_URL}/repos/${process.env.REPOSITORY}`, {
+            headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: 'application/vnd.github+json' },
+            signal: AbortSignal.timeout(10000),
+          });
+          if (!response.ok) throw new Error('Could not verify repository privacy.');
+          const repository = await response.json();
+          if (repository.private !== true || repository.full_name?.toLowerCase() !== process.env.REPOSITORY.toLowerCase()) {
+            throw new Error('The matching repository must still be private before upload.');
+          }
+          NODE
+      - name: Upload private screenshots
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: moyera-insight-preview
+          path: |
+            ${{ runner.temp }}/moyera-insight-preview/desktop.png
+            ${{ runner.temp }}/moyera-insight-preview/mobile.png
+          retention-days: 1
+          if-no-files-found: error

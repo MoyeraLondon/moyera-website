@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "moyera-identity-study",
+    "title": "The shape of clarity",
+    "category": "Brand Identity",
+    "label": "Conceptual identity study",
+    "description": "A conceptual exploration of the MOYERA stacked wordmark, editorial typography and the interplay of dark purple and pale lavender. This is a brand study, not a completed client commission.",
+    "medium": "Identity / typography",
+    "visual": "identity",
+    "image": ""
+  },
+  {
+    "slug": "contour-study",
+    "title": "Contour, in quiet light",
+    "category": "Photography",
+    "label": "Conceptual still-life study",
+    "description": "An AI-generated shell-inspired still-life that explores natural layers, quiet light and tactile form. Created as original website artwork; not client work or a photograph of a commercial product.",
+    "medium": "Still life / form",
+    "visual": "shell",
+    "image": "/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-1.webp"
+  },
+  {
+    "slug": "drape-study",
+    "title": "A story in the folds",
+    "category": "Creative Direction",
+    "label": "Conceptual art-direction study",
+    "description": "An AI-generated editorial composition of draped fabric and architectural colour. This concept illustrates an expressive visual direction and is not a completed commercial campaign.",
+    "medium": "Art direction / editorial",
+    "visual": "drape",
+    "image": "/manus-storage/async-images/TxGXV2Gz7FFtPFtPMR5PHu/image-2.webp"
+  }
+]
