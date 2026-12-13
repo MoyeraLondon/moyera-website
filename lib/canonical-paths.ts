@@ -1,5 +1,6 @@
 import { programmeSectionHref } from "./programme-sections";
 import type { Article, Service } from "./content";
+import { INSIGHT_DOCUMENT_SLUGS } from "./insight-document-slugs";
 
 export const PUBLIC_ORIGIN = "https://moyera.com";
 export const SERVICE_PATHS: Readonly<Record<string, string>> = {
@@ -50,8 +51,10 @@ export function canonicalArticlePath(
   article: Pick<Article, "slug"> & Partial<Pick<Article, "title" | "markdown">>
 ): string {
   // Published CMS records retain the filename/UUID slug, including after title edits.
+  // So do article documents: their slug is the approved URL.
   // Only the older catalogue uses the approved title-derived URL migration.
-  return `/insights/${article.markdown !== undefined ? article.slug : article.title ? titleSlug(article.title) : article.slug}`;
+  const fixed = article.markdown !== undefined || INSIGHT_DOCUMENT_SLUGS.includes(article.slug);
+  return `/insights/${fixed ? article.slug : article.title ? titleSlug(article.title) : article.slug}`;
 }
 
 export function servicePath(service: Pick<Service, "slug" | "arm">): string {

@@ -18,7 +18,7 @@ import {
   programmesForService,
   serviceForArticle,
 } from "@/lib/service-programme-links";
-import { PDF_INSIGHT_SLUG } from "@/lib/pdf-insight";
+import { insightDocument } from "@/lib/insight-documents";
 import { PdfInsightArticle } from "./PdfInsightArticle";
 import { SERVICE_PATHS } from "@/lib/canonical-paths";
 import { getDraftSeo } from "@/lib/seo-draft";
@@ -263,7 +263,8 @@ export function CoursePage({ course }: { course: Course }) {
   );
 }
 export function ArticlePage({ article }: { article: Article }) {
-  if (!article.markdown && article.slug === PDF_INSIGHT_SLUG) return <PdfInsightArticle />;
+  const document = article.markdown ? undefined : insightDocument(article.slug);
+  if (document) return <PdfInsightArticle document={document} />;
 
   const arm = articleBusiness(article);
   const relatedService = serviceForArticle(article);

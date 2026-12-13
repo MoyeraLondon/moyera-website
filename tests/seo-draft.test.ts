@@ -15,14 +15,15 @@ import {
   siteStructuredData,
 } from "../lib/structured-data";
 import { articlePath } from "../lib/business";
+import { insightFaqs } from "../lib/insight-documents";
 import { NextRequest } from "next/server";
 import { proxy } from "../proxy";
 
 const data = await getContent();
 const routes = allRoutes(data);
 describe("content 21 + 22 draft SEO", () => {
-  it("preserves 28 public routes after retiring the standalone Implementation page", () => {
-    expect(routes).toHaveLength(28);
+  it("preserves 29 public routes after retiring the standalone Implementation page", () => {
+    expect(routes).toHaveLength(29); // +1 Insights article document (9 Dec 2026).
     expect(routes.map(route => route.path)).toContain("/what-we-do");
     expect(routes.map(route => route.path)).not.toContain(
       "/what-we-do/project-implementation-change-adoption"
@@ -111,7 +112,14 @@ describe("content 21 + 22 draft SEO", () => {
       const faq = graph.find(node => node["@type"] === "FAQPage");
       const visible = getDraftSeo(route.path, data).faqs;
       expect(visible).toEqual([]);
-      expect(faq).toBeUndefined();
+      // Article documents mark up only their own visible FAQ section, word for word.
+      const article = data.articles.find(item => articlePath(item) === route.path);
+      const articleFaqs = article && article.markdown === undefined ? insightFaqs(article.slug) : [];
+      if (articleFaqs.length) {
+        expect(faq?.mainEntity).toEqual(articleFaqs.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })));
+      } else {
+        expect(faq).toBeUndefined();
+      }
     }
   });
 });

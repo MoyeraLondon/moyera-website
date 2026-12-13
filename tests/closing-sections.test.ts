@@ -84,7 +84,7 @@ describe("supplied Method artwork and closing homepage sections", () => {
     }
     expect(urls.some(entry => entry.url.includes("/london/academy/"))).toBe(false);
     expect(urls.some(entry => entry.url === "https://moyera.com/academy/ai-foundations")).toBe(true);
-    expect(urls).toHaveLength(26);
+    expect(urls).toHaveLength(27); // +1 Insights article document (9 Dec 2026).
     expect(await robots()).toEqual({
       sitemap: "https://moyera.com/sitemap.xml",
       rules: ["*", "GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "OAI-SearchBot"].map(userAgent => ({

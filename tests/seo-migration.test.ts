@@ -16,6 +16,7 @@ import nextConfig from "../next.config";
 import { getContent, type Content } from "../lib/content";
 import { allRoutes, legacyDestination, metadataFor } from "../lib/routes";
 import { articlePath } from "../lib/business";
+import { insightFaqs } from "../lib/insight-documents";
 import { absolutePublicUrl, canonicalArticlePath, PUBLIC_ORIGIN, SERVICE_PATHS, titleSlug } from "../lib/canonical-paths";
 import { SEO_ICONS, SEO_SHARE_IMAGE } from "../lib/seo-assets";
 import { seoRedirects } from "../lib/seo-redirects";
@@ -145,7 +146,7 @@ describe("SEO exact metadata and fixed public identity", () => {
     const sitemapPaths = allRoutes(data).filter(route => !samplePaths.has(route.path) && (route.path !== "/insights" || data.articles.some(article => !article.isSample))).map(route => route.path);
     expect(entries.map(entry => entry.url).sort()).toEqual(sitemapPaths.map(path => `${SEO_ORIGIN}${path}`).sort());
     expect(new Set(entries.map(entry => entry.url)).size).toBe(entries.length);
-    expect(entries).toHaveLength(26);
+    expect(entries).toHaveLength(27); // +1 Insights article document (9 Dec 2026).
     expect(entries.some(entry => (entry.images ?? []).length > 0)).toBe(true);
     const cmsImageUrls = new Set(data.articles.filter(article => !article.isSample && article.markdown !== undefined && article.image).map(article => `${SEO_ORIGIN}${article.image}`));
     // Approved reconciled CMS uses the reviewed clean-crop programme photo;
@@ -332,7 +333,7 @@ describe("SEO factual and nonduplicated structured data", () => {
       for (const item of items) expect(item.item).toMatch(/^https:\/\/moyera\.com\//);
     }
   });
-  it("root layout owns one shared Organization per page and only Contact owns its exact FAQPage", async () => {
+  it("root layout owns one shared Organization per page; Contact and article documents own only their exact visible FAQPage", async () => {
     for (const { path } of allRoutes(data)) {
       const child = await Page(props(path));
       const html = renderToStaticMarkup(await RootLayout({ children: child }));
@@ -340,7 +341,14 @@ describe("SEO factual and nonduplicated structured data", () => {
       const records = schemaNodes(html);
       expect(records.filter(record => [record["@type"]].flat().includes("Organization")), path).toEqual([organization]);
       const faqs = records.filter(record => record["@type"] === "FAQPage");
-      expect(faqs, path).toHaveLength(path === "/contact" ? 1 : 0);
+      // Contact owns the site FAQ; an article document may mark up only its own visible FAQ.
+      const article = data.articles.find(item => articlePath(item) === path);
+      const articleFaqs = article && article.markdown === undefined ? insightFaqs(article.slug) : [];
+      expect(faqs, path).toHaveLength(path === "/contact" || articleFaqs.length ? 1 : 0);
+      if (articleFaqs.length) {
+        expect(faqs[0].mainEntity).toEqual(articleFaqs.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })));
+        for (const item of articleFaqs) expect(html, path).toContain(`<h3>${item.question.replace(/'/g, "&#x27;")}</h3>`);
+      }
       if (path === "/contact") {
         expect(faqs[0].mainEntity).toEqual(CONTACT_FAQ_ITEMS.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })));
         expect(faqs[0].mainEntity).toHaveLength(8);

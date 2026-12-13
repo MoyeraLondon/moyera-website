@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "slug": "ai-training-for-employees",
+  "source": {
+    "wordingPolicy": "Approved draft wording of 9 December 2026; 21% figure re-attributed to its primary Ipsos survey; Article 4 link switched to the English page."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · TRAINING & DEVELOPMENT",
+    "title": "Free AI training is everywhere. Your staff still need practice.",
+    "headlineLines": [
+      "Free AI training is everywhere.",
+      "Your staff still need practice."
+    ],
+    "summary": "What AI training do employees actually need? Short online courses build awareness. Role-specific practice is what changes work.",
+    "byline": "By MOYERA London · 6 min read · 9 December 2026",
+    "author": "MOYERA London",
+    "date": "9 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "photo",
+    "src": "/images/insights/ai-training-for-employees-hero.jpg",
+    "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other.",
+    "wash": "plum"
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "ai-training-stats",
+      "layout": "two-columns",
+      "ariaLabel": "AI training and skills findings",
+      "items": [
+        {
+          "value": "36%",
+          "label": "of workers feel they have had enough AI training, unchanged on 2025"
+        },
+        {
+          "value": "67%",
+          "label": "of UK businesses using AI were affected by limited AI skills, expertise or knowledge"
+        }
+      ],
+      "source": {
+        "text": "Sources: BCG, AI at Work, June 2026 (11,749 workers); AI Adoption Survey 2026, GOV.UK, October 2026",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "BCG, AI at Work, June 2026",
+            "href": "https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf"
+          },
+          {
+            "type": "text",
+            "text": " (11,749 workers); "
+          },
+          {
+            "type": "link",
+            "text": "AI Adoption Survey 2026, GOV.UK, October 2026",
+            "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: Employees need two kinds of AI training. A short online course teaches the basics: what AI is and how to use it safely. Changing how work gets done takes practice on real tasks from each role, clear rules and protected time. Give everyone the basics, then train each team on its own work.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " Employees need two kinds of AI training. A short online course teaches the basics: what AI is and how to use it safely. Changing how work gets done takes practice on real tasks from each role, clear rules and protected time. Give everyone the basics, then train each team on its own work."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-free-training",
+      "text": "There has never been more free AI training. The UK government aims to give 10 million workers AI skills by 2030. Some of its courses take under 20 minutes."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-monday",
+      "text": "That is useful. It is not the same as your team using AI well on Monday morning."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-practice",
+      "text": "A course tells people what AI can do. Practice shows them how to do their own job with it."
+    },
+    {
+      "type": "section",
+      "id": "is-free-training-enough",
+      "heading": "Is free AI training enough for your staff?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It is a good start. In January 2026 the government expanded AI Skills Boost, a programme run with industry partners. Courses are checked against Skills England's AI foundation skills benchmark, and people who finish get a virtual badge.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "It is a good start. In January 2026 the government expanded "
+            },
+            {
+              "type": "link",
+              "text": "AI Skills Boost",
+              "href": "https://gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030"
+            },
+            {
+              "type": "text",
+              "text": ", a programme run with industry partners. Courses are checked against Skills England's AI foundation skills benchmark, and people who finish get a virtual badge."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Research published with the announcement shows the gap. In an Ipsos survey for the government, only 21% of people in work felt confident using AI tools at work. That survey ran in early 2024.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Research published with the announcement shows the gap. In an "
+            },
+            {
+              "type": "link",
+              "text": "Ipsos survey for the government",
+              "href": "https://www.gov.uk/government/publications/ai-skills-for-life-and-work-general-public-survey-findings/ai-skills-for-life-and-work-general-public-survey-findings"
+            },
+            {
+              "type": "text",
+              "text": ", only 21% of people in work felt confident using AI tools at work. That survey ran in early 2024."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A free course covers the general basics well. It cannot know your processes, your data rules, your approved tools or your customers. Those are where most of the risk and most of the value sit."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "why-staff-cant-use-ai",
+      "heading": "Why can't staff use AI at work after training?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The skills gap is real, and it is not closing on its own. The government's AI Adoption Survey 2026 interviewed 3,503 UK businesses. Limited AI skills, expertise or knowledge affected 67% of businesses already using AI and 78% of those planning to. These were the most significant barriers it found.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The skills gap is real, and it is not closing on its own. The government's "
+            },
+            {
+              "type": "link",
+              "text": "AI Adoption Survey 2026",
+              "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+            },
+            {
+              "type": "text",
+              "text": " interviewed 3,503 UK businesses. Limited AI skills, expertise or knowledge affected 67% of businesses already using AI and 78% of those planning to. These were the most significant barriers it found."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Workers say the same. BCG's AI at Work 2026 survey of 11,749 people found only 36% feel they have had sufficient training. Of frontline workers, 66% get limited or no guidance on using the time AI saves (BCG, June 2026).",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Workers say the same. BCG's "
+            },
+            {
+              "type": "link",
+              "text": "AI at Work 2026",
+              "href": "https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf"
+            },
+            {
+              "type": "text",
+              "text": " survey of 11,749 people found only 36% feel they have had sufficient training. Of frontline workers, 66% get limited or no guidance on using the time AI saves ("
+            },
+            {
+              "type": "link",
+              "text": "BCG, June 2026",
+              "href": "https://www.bcg.com/press/3june2026-ai-reshaping-jobs-faster-than-companies-reshaping-work"
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The barrier is often time, not content. Research by DWP and Skills England (July 2026) asked employers about barriers. Most often they named lack of protected time, limited staff capacity and cost. 34% said practical, contextualised learning was missing from the training on offer.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The barrier is often time, not content. "
+            },
+            {
+              "type": "link",
+              "text": "Research by DWP and Skills England",
+              "href": "https://www.gov.uk/government/publications/skills-for-ai-what-works-for-ai-upskilling-in-the-uk/insight-briefing-based-on-research-what-works-for-ai-upskilling-in-the-uk"
+            },
+            {
+              "type": "text",
+              "text": " (July 2026) asked employers about barriers. Most often they named lack of protected time, limited staff capacity and cost. 34% said practical, contextualised learning was missing from the training on offer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-training-employees-need",
+      "heading": "What AI training do employees actually need?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same research backs \"training linked to real job tasks and decisions\". It is more likely to change how people work. In practice, that means four layers. Most organisations only buy the first."
+        },
+        {
+          "type": "table",
+          "id": "training-layers",
+          "caption": "Four layers of AI training",
+          "columns": [
+            "Layer",
+            "Who",
+            "What it covers",
+            "Format"
+          ],
+          "rows": [
+            [
+              {
+                "text": "1. Foundations",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "1. Foundations",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Everyone"
+              },
+              {
+                "text": "What AI is, safe use, and your AI policy"
+              },
+              {
+                "text": "Short online course, free ones included"
+              }
+            ],
+            [
+              {
+                "text": "2. Role practice",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "2. Role practice",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Each team"
+              },
+              {
+                "text": "Three to five real tasks from their own work, and how to check outputs"
+              },
+              {
+                "text": "Hands-on workshop with the tools you have approved"
+              }
+            ],
+            [
+              {
+                "text": "3. Leading AI work",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "3. Leading AI work",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Managers"
+              },
+              {
+                "text": "Choosing use cases, redesigning workflows, deciding what to do with saved time"
+              },
+              {
+                "text": "Workshop, then a follow-up review"
+              }
+            ],
+            [
+              {
+                "text": "4. Ongoing support",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "4. Ongoing support",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Champions"
+              },
+              {
+                "text": "Prompt guides, answering questions, sharing what works"
+              },
+              {
+                "text": "Peer network and a monthly check-in"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Layer 3 matters more than it looks. In BCG's survey, people at companies redesigning workflows were 24 percentage points more likely to report measurable business improvement. That is a link in survey data, not proof of cause. But tools alone rarely change how work is done."
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "course-vs-practice",
+      "text": "A course teaches what AI can do. Practice on your own work teaches what it should do for you."
+    },
+    {
+      "type": "section",
+      "id": "good-role-specific-training",
+      "heading": "What does good role-specific AI training look like?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "It uses your real work. People practise on tasks they do every week, with documents that are safe to use.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "It uses your real work.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " People practise on tasks they do every week, with documents that are safe to use."
+                }
+              ]
+            },
+            {
+              "text": "It teaches checking, not just prompting. AI tools still make things up. Staff need a habit of reviewing outputs before they use them.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "It teaches checking, not just prompting.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " AI tools still make things up. Staff need a habit of reviewing outputs before they use them."
+                }
+              ]
+            },
+            {
+              "text": "It is built around your rules. Training should explain your AI policy, what data is off limits and which tools are approved.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "It is built around your rules.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Training should explain your AI policy, what data is off limits and which tools are approved."
+                }
+              ]
+            },
+            {
+              "text": "It is short and repeated. In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "It is short and repeated.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide."
+                }
+              ]
+            },
+            {
+              "text": "It comes with time. Protect a few hours for people to try tools on live work, then bring back questions.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "It comes with time.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Protect a few hours for people to try tools on live work, then bring back questions."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "does-the-law-require-it",
+      "heading": "Does the law require AI training?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sometimes. Article 4 of the EU AI Act, amended in July 2026, covers AI literacy. Providers and deployers of AI systems must take measures to support their staff's AI literacy. It can apply to UK organisations that serve the EU market. It does not prescribe a course or a number of hours.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Sometimes. "
+            },
+            {
+              "type": "link",
+              "text": "Article 4 of the EU AI Act",
+              "href": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
+            },
+            {
+              "type": "text",
+              "text": ", amended in July 2026, covers AI literacy. Providers and deployers of AI systems must take measures to support their staff's AI literacy. It can apply to UK organisations that serve the EU market. It does not prescribe a course or a number of hours."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Even where no AI law applies, your data protection duties do. If staff put personal data into AI tools, training is part of how you show you manage that risk."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "did-training-work",
+      "heading": "How do you know if AI training worked?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Course completions do not count. Measure whether work changed. Track weekly use by team and time on named tasks. Check output quality and staff confidence, before and after. For a fuller method, read how to prove AI is working.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Course completions do not count. Measure whether work changed. Track weekly use by team and time on named tasks. Check output quality and staff confidence, before and after. For a fuller method, read "
+            },
+            {
+              "type": "link",
+              "text": "how to prove AI is working",
+              "href": "/insights/everyones-using-ai-almost-nobody-can-prove-its-working"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick one team and tick each statement that is true today."
+        },
+        {
+          "type": "self-check",
+          "id": "ai-training-check",
+          "heading": "MOYERA AI training check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "Everyone has done a short AI foundations course.",
+            "Each team has practised AI on its own real tasks.",
+            "Staff know which AI tools are approved and what data is off limits.",
+            "Staff check AI outputs before they use them.",
+            "People get protected time to learn and try tools.",
+            "Managers have agreed what to do with time AI saves.",
+            "Each team has a go-to person for AI questions.",
+            "We measure changes in work, not course completions."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Strong foundations. Keep measuring and sharing what works."
+            },
+            {
+              "min": 4,
+              "text": "A good start. Add role practice and manager support before you scale."
+            },
+            {
+              "min": 0,
+              "text": "Awareness, not adoption yet. Start with one team and its real tasks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Have your staff done the free courses, yet AI still isn't part of daily work? The gap is usually practice, not awareness. MOYERA's training is practical and built around your own tasks and rules. Explore Training & Development or book a free Discovery Session to find where your team's gaps are.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Have your staff done the free courses, yet AI still isn't part of daily work? The gap is usually practice, not awareness. MOYERA's training is practical and built around your own tasks and rules. "
+        },
+        {
+          "type": "link",
+          "text": "Explore Training & Development",
+          "href": "/training-development"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " to find where your team's gaps are."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "Free AI courses are a good, cheap first step for everyone. They build awareness, not habits."
+        },
+        {
+          "text": "Limited AI skills affected 67% of UK businesses using AI in 2026. Only 36% of workers feel trained enough."
+        },
+        {
+          "text": "Role practice, manager support and protected time turn awareness into everyday use."
+        },
+        {
+          "text": "Judge training by changes in work, not by course completions."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What AI training do employees need?",
+          "answer": "Most employees need two things. First, a short foundation course on what AI is and how to use it safely. Second, hands-on practice on real tasks from their own role, using the tools and rules their organisation has approved. Managers also need help choosing use cases and checking quality."
+        },
+        {
+          "question": "Is free AI training worth doing?",
+          "answer": "Yes, as a first step. Free courses, such as those on the UK government's AI Skills Hub, teach the basics quickly and cost nothing. They cannot teach your processes, data rules or approved tools. Pair them with role-specific practice so the learning changes how work gets done."
+        },
+        {
+          "question": "How long should AI training for staff take?",
+          "answer": "Foundations can take under an hour. Role practice needs protected time over several weeks. People need to try tools on real work and come back with questions. In one UK government Copilot pilot, at least two hours of self-led training was linked to higher user satisfaction."
+        },
+        {
+          "question": "Does the EU AI Act require AI training?",
+          "answer": "Article 4 of the EU AI Act covers AI literacy. Providers and deployers of AI systems must take measures to support their staff's AI literacy. It applies to organisations within the Act's scope, which can include UK firms serving the EU market. It does not set a fixed course or number of hours."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own tasks, tools and rules. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own tasks, tools and rules. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030, GOV.UK, January 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030",
+              "href": "https://gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, January 2026"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "AI Skills for Life and Work: General Public Survey Findings, Ipsos for DSIT and DCMS (GOV.UK), January 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI Skills for Life and Work: General Public Survey Findings",
+              "href": "https://www.gov.uk/government/publications/ai-skills-for-life-and-work-general-public-survey-findings/ai-skills-for-life-and-work-general-public-survey-findings"
+            },
+            {
+              "type": "text",
+              "text": ", Ipsos for DSIT and DCMS (GOV.UK), January 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "AI adoption survey report 2026: executive summary, GOV.UK, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI adoption survey report 2026: executive summary",
+              "href": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, October 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "AI at Work: Strategy Matters More Than Tools, Boston Consulting Group, June 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI at Work: Strategy Matters More Than Tools",
+              "href": "https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", Boston Consulting Group, June 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "AI is reshaping jobs faster than companies are reshaping work, Boston Consulting Group press release, June 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI is reshaping jobs faster than companies are reshaping work",
+              "href": "https://www.bcg.com/press/3june2026-ai-reshaping-jobs-faster-than-companies-reshaping-work"
+            },
+            {
+              "type": "text",
+              "text": ", Boston Consulting Group press release, June 2026"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Skills for AI: what works for AI upskilling in the UK (insight briefing), Department for Work and Pensions and Skills England, July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Skills for AI: what works for AI upskilling in the UK (insight briefing)",
+              "href": "https://www.gov.uk/government/publications/skills-for-ai-what-works-for-ai-upskilling-in-the-uk/insight-briefing-based-on-research-what-works-for-ai-upskilling-in-the-uk"
+            },
+            {
+              "type": "text",
+              "text": ", Department for Work and Pensions and Skills England, July 2026"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "AI Act, Article 4: AI literacy (consolidated text), European Commission AI Act Service Desk, July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI Act, Article 4: AI literacy (consolidated text)",
+              "href": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
+            },
+            {
+              "type": "text",
+              "text": ", European Commission AI Act Service Desk, July 2026"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Microsoft 365 Copilot pilot: DBT evaluation report, Department for Business and Trade, August 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Microsoft 365 Copilot pilot: DBT evaluation report",
+              "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report"
+            },
+            {
+              "type": "text",
+              "text": ", Department for Business and Trade, August 2025"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

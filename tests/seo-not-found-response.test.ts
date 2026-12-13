@@ -15,7 +15,7 @@ const request = (path: string) => new NextRequest(`https://preview.example.test$
 describe("SEO early error-response boundary", () => {
   it("passes every declared canonical route through without application noindex response headers", async () => {
     const routes = allRoutes(await getContent());
-    expect(routes).toHaveLength(28); // Approved removal of the standalone Implementation route.
+    expect(routes).toHaveLength(29); // +1 Insights article document (9 Dec 2026). // Approved removal of the standalone Implementation route.
     for (const { path } of routes) {
       const response = proxy(request(path));
       expect(response.status, path).toBe(200);

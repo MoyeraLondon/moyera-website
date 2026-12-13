@@ -271,11 +271,11 @@ describe("PDF Insights: native responsive portrait, fonts and canonical discover
     expect(articlePath(data.articles[0])).toBe(PDF_ARTICLE_PATH);
     const routes = allRoutes(data);
     // Owner-approved standalone implementation removal leaves 28 concrete routes.
-    expect(routes).toHaveLength(28);
+    expect(routes).toHaveLength(29); // +1 Insights article document (9 Dec 2026).
     expect(routes.filter(route => route.path === PDF_ARTICLE_PATH)).toHaveLength(1);
     expect(legacyDestination(PDF_ARTICLE_PATH, data)).toBeUndefined();
     const manifest = JSON.parse(await readFile("public/manus-routes.json", "utf8"));
-    expect(manifest.routes).toHaveLength(29);
+    expect(manifest.routes).toHaveLength(30);
     expect(manifest.routes.filter((route: { path: string }) => route.path === PDF_ARTICLE_PATH)).toEqual([{ path: PDF_ARTICLE_PATH, title: "Using AI: prove it works | MOYERA London" }]);
     expect(manifest.routes.filter((route: { path: string }) => route.path.includes(":"))).toEqual([{ path: "/insights/:slug", title: "Published Insight" }]);
     expect(manifest.routes.filter((route: { path: string }) => !route.path.includes(":")).map((route: { path: string }) => route.path).sort()).toEqual(routes.map(route => route.path).sort());

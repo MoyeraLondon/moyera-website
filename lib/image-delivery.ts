@@ -4,6 +4,7 @@ import {
   type ImageVariant,
 } from "./image-delivery-data";
 import { PDF_INSIGHT_IMAGE } from "./pdf-insight-image-data";
+import { INSIGHT_HERO_IMAGES } from "./insight-hero-image-data";
 
 export type ImagePlacement = "full" | "card";
 export type ImageFormat = "avif" | "webp" | "jpg" | "png";
@@ -16,7 +17,7 @@ export function imageVariantUrl(asset: ImageDeliveryAsset, variant: ImageVariant
   return token ? `/images/optimized/${asset.basename}-${variant[0]}-${token}.${format}` : undefined;
 }
 
-for (const asset of [...IMAGE_DELIVERY_ASSETS, PDF_INSIGHT_IMAGE]) {
+for (const asset of [...IMAGE_DELIVERY_ASSETS, PDF_INSIGHT_IMAGE, ...INSIGHT_HERO_IMAGES]) {
   byRole.set(asset.role, asset);
   for (const source of asset.aliases) {
     if (!bySource.has(source)) bySource.set(source, asset);

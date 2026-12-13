@@ -25,11 +25,15 @@ for item in json.loads((ROOT / "content/services.json").read_text()):
         routes.append({"path": service_paths[item["slug"]], "title": item["title"]})
 for item in json.loads((ROOT / "content/courses.json").read_text()):
     routes.append({"path": f'/academy/{item["slug"]}', "title": item["title"]})
+document_slugs = set(re.findall(r'"([a-z0-9-]+)"', (ROOT / "lib/insight-document-slugs.ts").read_text().split("[", 1)[1]))
 for item in json.loads((ROOT / "content/articles.json").read_text()):
     if item["category"] == "Creativity & Culture":
         continue
     title = ''.join(c for c in unicodedata.normalize('NFD', item['title']) if not unicodedata.combining(c))
     slug = re.sub(r'[^a-z0-9]+', '-', title.lower().replace('&', ' and ').replace('’', '').replace("'", '')).strip('-')
+    # Article documents keep their approved slug as the URL (lib/insight-document-slugs.ts).
+    if item["slug"] in document_slugs:
+        slug = item["slug"]
     routes.append({"path": f'/insights/{slug}', "title": item["title"]})
 # Published CMS entries are loaded at request time, so declare the route pattern
 # rather than a snapshot that becomes stale after an editorial publish/unpublish.
