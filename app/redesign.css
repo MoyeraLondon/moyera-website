@@ -483,6 +483,9 @@
 /* ---------- Insights ---------- */
 .rd .rd-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: #fff; border-top: 6px solid var(--plum); }
 .rd .rd-feature__photo { min-height: 440px; }
+/* A plum chart graphic in place of a photo: show it whole, never cropped. */
+.rd .rd-photo--graphic { background: #4e3453; }
+.rd .rd-photo--graphic img { object-fit: contain; }
 .rd .rd-feature__body { display: flex; flex-direction: column; gap: 14px; padding: 48px; justify-content: center; }
 .rd .rd-feature__title { font-family: var(--serif); font-weight: 600; font-size: 40px; line-height: 1.2; color: var(--dark); }
 .rd .rd-feature:hover .rd-feature__title, .rd .rd-insight:hover .rd-h3 { color: var(--plum); }

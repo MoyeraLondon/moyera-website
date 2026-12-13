@@ -261,5 +261,33 @@
       "The title ends with the exact required suffix and is within the 50–60 character range; the description is within the 140–160 character range.",
       "FAQ answers are grounded in the supplied service overview, offerings, outcomes and scope paragraphs, without adding a 90-day offer, duration or pricing claim."
     ]
+  },
+  "/insights/microsoft-365-copilot-rollout": {
+    "id": "copilot-rollout",
+    "path": "/insights/microsoft-365-copilot-rollout",
+    "primaryKeyword": "how to roll out Microsoft 365 Copilot",
+    "title": "Copilot rollout: lessons from UK trials | MOYERA London",
+    "description": "Copilot licences are not adoption. What four UK government evaluations found, and how to roll out Microsoft 365 Copilot so staff actually use it.",
+    "h1": "You bought Copilot licences. That isn't adoption yet.",
+    "summary": "This insight draws on four UK government evaluations of Microsoft 365 Copilot to show how to roll it out so people use it: choose use cases, train each team on its own tasks, set clear data rules and measure use, task time and quality against a baseline.",
+    "faqs": [],
+    "notes": [
+      "Title shortened to carry the required suffix within 60 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
+  },
+  "/insights/ai-training-for-employees": {
+    "id": "ai-training-employees",
+    "path": "/insights/ai-training-for-employees",
+    "primaryKeyword": "AI training for employees",
+    "title": "AI training for employees: what staff need | MOYERA London",
+    "description": "Free AI courses build awareness, not habits. What AI training employees actually need to use AI at work, what 2026 evidence says, plus a quick self-check.",
+    "h1": "Free AI training is everywhere. Your staff still need practice.",
+    "summary": "This insight sets out the AI training employees need: a short foundations course for everyone, then practice on real tasks for each team, support for managers and ongoing help from champions, judged by changes in work rather than course completions.",
+    "faqs": [],
+    "notes": [
+      "Title shortened to carry the required suffix within 60 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }

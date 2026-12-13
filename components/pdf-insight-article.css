@@ -481,3 +481,267 @@
     gap: 28px;
   }
 }
+
+/* Blocks used by later Insights articles (Copilot rollout, AI training).
+   Same palette, type and column widths as the approved article above. */
+.pdf-insight-article .pdf-insight-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.pdf-insight-article .pdf-insight-hero-photo {
+  position: relative;
+  overflow: hidden;
+}
+
+.pdf-insight-article .pdf-insight-hero-photo .pdf-insight-portrait {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.pdf-insight-article .pdf-insight-hero-photo--plum .pdf-insight-portrait {
+  filter: grayscale(1) contrast(1.04);
+}
+
+.pdf-insight-article .pdf-insight-hero-photo--plum::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(78, 53, 84, 0.22);
+  pointer-events: none;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(10px, 1.6vw, 16px);
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0;
+  padding: clamp(20px, 4vw, 40px);
+  border-radius: 5px;
+  background: var(--pdf-plum);
+  color: #ffffff;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-title {
+  font-family: var(--pdf-serif);
+  font-size: clamp(22px, 3.2vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-rows {
+  display: grid;
+  gap: clamp(8px, 1.4vw, 14px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-rows li {
+  display: grid;
+  grid-template-columns: minmax(0, 11em) minmax(0, 1fr) 4.2em;
+  gap: 12px;
+  align-items: center;
+  font-size: clamp(14px, 1.7vw, 16px);
+  line-height: 1.3;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-track {
+  display: block;
+  height: clamp(14px, 2.2vw, 22px);
+  background: rgba(207, 195, 223, 0.18);
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-bar {
+  display: block;
+  height: 100%;
+  background: var(--pdf-rule);
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-value {
+  font-family: var(--pdf-serif);
+  font-size: clamp(17px, 2.2vw, 22px);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.pdf-insight-article .pdf-insight-hero-chart-caption {
+  color: var(--pdf-rule);
+  font-size: clamp(12px, 1.4vw, 14px);
+  line-height: 1.5;
+}
+
+.pdf-insight-article .pdf-insight-answer {
+  margin-block: 34px 28px;
+  padding: 4px 0 4px 22px;
+  border-left: 4px solid var(--pdf-plum);
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.pdf-insight-article .pdf-insight-table-wrap {
+  margin-block: 24px;
+  overflow-x: auto;
+}
+
+.pdf-insight-article .pdf-insight-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.pdf-insight-article .pdf-insight-table th {
+  padding: 10px 12px;
+  background: var(--pdf-plum);
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.pdf-insight-article .pdf-insight-table a {
+  display: inline;
+}
+
+.pdf-insight-article .pdf-insight-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--pdf-rule);
+  vertical-align: top;
+}
+
+.pdf-insight-article .pdf-insight-table tbody tr:nth-child(even) td {
+  background: #f7f4ef;
+}
+
+.pdf-insight-article .pdf-insight-check {
+  min-width: 0;
+  margin-block: 24px;
+  padding: 22px 24px 20px;
+  border: 1px solid var(--pdf-rule);
+  border-radius: 5px;
+}
+
+.pdf-insight-article .pdf-insight-check legend {
+  padding-inline: 6px;
+}
+
+.pdf-insight-article .pdf-insight-check-note {
+  margin-bottom: 12px;
+  color: var(--pdf-muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.pdf-insight-article .pdf-insight-check-item {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  min-height: 44px;
+  padding-block: 10px;
+  border-top: 1px solid var(--pdf-rule);
+  font-size: 16px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.pdf-insight-article .pdf-insight-check-item input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--pdf-plum);
+}
+
+.pdf-insight-article .pdf-insight-check-result {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: 5px;
+  background: var(--pdf-plum);
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.pdf-insight-article .pdf-insight-check-result strong {
+  font-family: var(--pdf-serif);
+  font-size: 36px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.pdf-insight-article .pdf-insight-faq h3 {
+  margin: 26px 0 0;
+  color: var(--pdf-ink);
+  font-family: var(--pdf-serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pdf-insight-article .pdf-insight-faq .pdf-insight-paragraph {
+  margin-block: 8px 0;
+}
+
+.pdf-insight-article .pdf-insight-about {
+  margin-block: 36px;
+  padding-block: 20px;
+  border-top: 1px solid var(--pdf-rule);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (max-width: 639px) {
+  .pdf-insight-article .pdf-insight-hero-chart {
+    aspect-ratio: auto;
+  }
+
+  .pdf-insight-article .pdf-insight-hero-chart-rows li {
+    grid-template-columns: minmax(0, 7em) minmax(0, 1fr) 3.6em;
+    gap: 8px;
+  }
+
+  .pdf-insight-article .pdf-insight-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .pdf-insight-article .pdf-insight-table tr {
+    display: grid;
+    padding-block: 8px;
+    border-bottom: 1px solid var(--pdf-rule);
+  }
+
+  .pdf-insight-article .pdf-insight-table td {
+    display: grid;
+    grid-template-columns: 7.5em minmax(0, 1fr);
+    gap: 10px;
+    padding: 4px 0;
+    border: 0;
+    background: none !important;
+    font-size: 15px;
+  }
+
+  .pdf-insight-article .pdf-insight-table td::before {
+    content: attr(data-label);
+    color: var(--pdf-muted);
+    font-weight: 600;
+  }
+
+  .pdf-insight-article .pdf-insight-answer {
+    font-size: 17px;
+  }
+}

@@ -2,6 +2,7 @@ import { programmeSectionId } from "./programme-sections";
 import type { Content } from "./content";
 import { absolutePublicUrl, PUBLIC_ORIGIN, SERVICE_PATHS, STATIC_REDIRECTS } from "./canonical-paths";
 import { articlePath } from "./business";
+import { insightFaqs } from "./insight-documents";
 import { getImageDelivery, imageDelivery } from "./image-delivery";
 import { SEO_ICONS } from "./seo-assets";
 import { LEGAL_UPDATED_DATE } from "./legal-policy";
@@ -135,6 +136,16 @@ export function pageStructuredData(route: string, data: Content) {
         : { "@type": "Person", name: article.author },
       publisher: { "@id": ORGANIZATION_ID }, image,
       mainEntityOfPage: { "@type": "WebPage", "@id": `${url}#webpage` }, inLanguage: "en-GB",
+    });
+    // Only an article's own visible "Frequently asked questions" section, word for word.
+    const faqs = cms ? [] : insightFaqs(article.slug);
+    if (faqs.length) nodes.push({
+      "@type": "FAQPage", "@id": `${url}#faq`, url, inLanguage: "en-GB",
+      isPartOf: { "@id": `${url}#webpage` },
+      mainEntity: faqs.map(item => ({
+        "@type": "Question", name: item.question,
+        acceptedAnswer: { "@type": "Answer", text: item.answer },
+      })),
     });
   }
   return { "@context": "https://schema.org", "@graph": nodes };
