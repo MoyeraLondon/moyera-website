@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import articleDocument from "../content/article-documents/everyones-using-ai-almost-nobody-can-prove-its-working.json";
 import { PDF_INSIGHT_DOWNLOAD_URL } from "../lib/pdf-insight";
+import { InsightSelfCheck } from "./InsightSelfCheck";
 import { SiteImage } from "./SiteImage";
 import "./pdf-insight-article.css";
 
@@ -35,19 +36,44 @@ type ArticleBlock =
   | {
       type: "statistics";
       id: string;
+      ariaLabel?: string;
       items: { value: string; label: string }[];
       source: TextContent;
     }
   | {
       type: "step-cards";
       id: string;
+      ariaLabel?: string;
       items: { label: string; title: string; text: string }[];
     }
   | {
       type: "section";
       id: string;
       heading: string;
-      blocks: (ParagraphBlock | BulletBlock)[];
+      blocks: ArticleBlock[];
+    }
+  | (TextContent & { type: "answer"; id: string })
+  | (TextContent & { type: "about"; id: string })
+  | {
+      type: "table";
+      id: string;
+      caption: string;
+      columns: string[];
+      rows: TextContent[][];
+    }
+  | {
+      type: "self-check";
+      id: string;
+      heading: string;
+      note: string;
+      items: string[];
+      verdicts: { min: number; text: string }[];
+    }
+  | {
+      type: "faq";
+      id: string;
+      heading: string;
+      items: { question: string; answer: string }[];
     }
   | {
       type: "pull-quote";
@@ -64,10 +90,23 @@ type ArticleBlock =
       type: "sources";
       id: string;
       heading: string;
+      /** null: no original PDF; absent: the approved article's PDF download. */
+      download?: string | null;
       items: (TextContent & { number: number })[];
     };
 
-type ArticleDocument = {
+type ArticleHero =
+  | { type: "photo"; src: string; alt: string; wash?: "plum" }
+  | {
+      type: "chart";
+      title: string;
+      ariaLabel: string;
+      rows: { label: string; value: number; display: string }[];
+      caption: string;
+    };
+
+export type ArticleDocument = {
+  slug: string;
   header: {
     eyebrow: string;
     title: string;
@@ -75,10 +114,12 @@ type ArticleDocument = {
     summary: string;
     byline: string;
   };
+  /** Absent: the approved article's portrait. */
+  hero?: ArticleHero;
   blocks: ArticleBlock[];
 };
 
-const document = articleDocument as ArticleDocument;
+const approvedDocument = articleDocument as unknown as ArticleDocument;
 const intentDestinations: Record<string, string> = {
   "training-development": "/training-development",
   "discovery-session": "/contact",
@@ -162,7 +203,7 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
           id={block.id}
           className="pdf-insight-statistics pdf-insight-wide"
           role="group"
-          aria-label="AI productivity and profit"
+          aria-label={block.ariaLabel ?? "AI productivity and profit"}
         >
           <ul className="pdf-insight-statistic-grid">
             {block.items.map(item => (
@@ -185,7 +226,7 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
           key={key}
           id={block.id}
           className="pdf-insight-steps pdf-insight-wide"
-          aria-label="Five-step AI roadmap"
+          aria-label={block.ariaLabel ?? "Five-step AI roadmap"}
           role="list"
         >
           {block.items.map(step => (
@@ -269,18 +310,175 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
               </li>
             ))}
           </ol>
-          <p className="pdf-insight-download">
-            <a href={PDF_INSIGHT_DOWNLOAD_URL} download>
-              Download original PDF
-            </a>
-          </p>
+          {block.download !== null && (
+            <p className="pdf-insight-download">
+              <a href={block.download ?? PDF_INSIGHT_DOWNLOAD_URL} download>
+                Download original PDF
+              </a>
+            </p>
+          )}
         </footer>
+      );
+    case "answer":
+      return (
+        <p
+          key={key}
+          id={block.id}
+          className="pdf-insight-answer pdf-insight-reading"
+        >
+          {renderText(block)}
+        </p>
+      );
+    case "table":
+      return (
+        <div
+          key={key}
+          id={block.id}
+          className="pdf-insight-table-wrap pdf-insight-reading"
+          role="region"
+          aria-label={block.caption}
+          tabIndex={0}
+        >
+          <table className="pdf-insight-table">
+            <caption className="pdf-insight-visually-hidden">
+              {block.caption}
+            </caption>
+            <thead>
+              <tr>
+                {block.columns.map(column => (
+                  <th key={column} scope="col">
+                    {column}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row, rowIndex) => (
+                <tr key={rowIndex}>
+                  {row.map((cell, cellIndex) => (
+                    <td key={cellIndex} data-label={block.columns[cellIndex]}>
+                      <span>{renderText(cell)}</span>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    case "self-check":
+      return (
+        <InsightSelfCheck
+          key={key}
+          id={block.id}
+          heading={block.heading}
+          note={block.note}
+          items={block.items}
+          verdicts={block.verdicts}
+        />
+      );
+    case "faq":
+      return (
+        <section
+          key={key}
+          id={block.id}
+          className="pdf-insight-section pdf-insight-faq pdf-insight-reading"
+          aria-labelledby={`${block.id}-heading`}
+        >
+          <h2 id={`${block.id}-heading`}>{block.heading}</h2>
+          {block.items.map(item => (
+            <div key={item.question} className="pdf-insight-faq-item">
+              <h3>{item.question}</h3>
+              <p className="pdf-insight-paragraph">{item.answer}</p>
+            </div>
+          ))}
+        </section>
+      );
+    case "about":
+      return (
+        <aside
+          key={key}
+          id={block.id}
+          className="pdf-insight-about pdf-insight-reading"
+          aria-label="About MOYERA London"
+        >
+          <p>{renderText(block)}</p>
+        </aside>
       );
   }
 }
 
-export function PdfInsightArticle() {
-  const { header, blocks } = document;
+function renderHero(hero: ArticleHero | undefined): ReactNode {
+  if (!hero) {
+    return (
+      <div className="pdf-insight-portrait-frame">
+        <SiteImage
+          className="pdf-insight-portrait"
+          src="/images/moyera-london-insights-ai-value.jpg"
+          alt="Portrait accompanying MOYERA London's insight on measuring AI value"
+          decorative={false}
+          priority
+          loading="eager"
+          sizes="(max-width: 800px) calc(100vw - 40px), 760px"
+        />
+      </div>
+    );
+  }
+  if (hero.type === "photo") {
+    return (
+      <div
+        className={`pdf-insight-portrait-frame pdf-insight-hero-photo${hero.wash === "plum" ? " pdf-insight-hero-photo--plum" : ""}`}
+      >
+        <SiteImage
+          className="pdf-insight-portrait"
+          src={hero.src}
+          alt={hero.alt}
+          decorative={false}
+          priority
+          loading="eager"
+          sizes="(max-width: 800px) calc(100vw - 40px), 760px"
+        />
+      </div>
+    );
+  }
+  return (
+    <figure
+      className="pdf-insight-portrait-frame pdf-insight-hero-chart"
+      role="img"
+      aria-label={hero.ariaLabel}
+    >
+      <p className="pdf-insight-hero-chart-title" aria-hidden="true">
+        {hero.title}
+      </p>
+      <ul className="pdf-insight-hero-chart-rows" aria-hidden="true">
+        {hero.rows.map(row => (
+          <li key={row.label}>
+            <span className="pdf-insight-hero-chart-label">{row.label}</span>
+            <span className="pdf-insight-hero-chart-track">
+              <span
+                className="pdf-insight-hero-chart-bar"
+                style={{ width: `${Math.max(0, Math.min(100, row.value))}%` }}
+              />
+            </span>
+            <strong className="pdf-insight-hero-chart-value">
+              {row.display}
+            </strong>
+          </li>
+        ))}
+      </ul>
+      <figcaption className="pdf-insight-hero-chart-caption">
+        {hero.caption}
+      </figcaption>
+    </figure>
+  );
+}
+
+export function PdfInsightArticle({
+  document = approvedDocument,
+}: {
+  document?: ArticleDocument;
+} = {}) {
+  const { header, blocks, hero } = document;
 
   return (
     <article
@@ -303,17 +501,7 @@ export function PdfInsightArticle() {
           </h1>
           <p className="pdf-insight-summary">{header.summary}</p>
           <p className="pdf-insight-byline">{header.byline}</p>
-          <div className="pdf-insight-portrait-frame">
-            <SiteImage
-              className="pdf-insight-portrait"
-              src="/images/moyera-london-insights-ai-value.jpg"
-              alt="Portrait accompanying MOYERA London's insight on measuring AI value"
-              decorative={false}
-              priority
-              loading="eager"
-              sizes="(max-width: 800px) calc(100vw - 40px), 760px"
-            />
-          </div>
+          {renderHero(hero)}
         </header>
       </div>
       <div className="pdf-insight-content">{blocks.map(renderBlock)}</div>

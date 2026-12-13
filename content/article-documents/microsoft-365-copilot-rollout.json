@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "slug": "microsoft-365-copilot-rollout",
+  "source": {
+    "wordingPolicy": "Approved draft wording of 9 December 2026; service link corrected to the live Digital Transformation & Implementation page."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · DIGITAL TRANSFORMATION & IMPLEMENTATION",
+    "title": "You bought Copilot licences. That isn't adoption yet.",
+    "headlineLines": [
+      "You bought Copilot licences.",
+      "That isn't adoption yet."
+    ],
+    "summary": "How to roll out Microsoft 365 Copilot successfully: what four UK government evaluations say about training, use cases and measurement.",
+    "byline": "By MOYERA London · 5 min read · 9 December 2026",
+    "author": "MOYERA London",
+    "date": "9 December 2026",
+    "readingTime": "5 min read"
+  },
+  "hero": {
+    "type": "chart",
+    "title": "One pilot, 1,000 licences",
+    "ariaLabel": "Chart: in the Department for Business and Trade Copilot pilot, 100% of 1,000 staff had a licence, 64% used it in an average week and 21% on an average day.",
+    "rows": [
+      {
+        "label": "Had a licence",
+        "value": 100,
+        "display": "100%"
+      },
+      {
+        "label": "Used it in an average week",
+        "value": 64,
+        "display": "64%"
+      },
+      {
+        "label": "Used it on an average day",
+        "value": 21,
+        "display": "21%"
+      }
+    ],
+    "caption": "Department for Business and Trade Microsoft 365 Copilot pilot, October to December 2024. Average active users. On working days only, daily use averaged 30%."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "copilot-training-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Copilot training findings",
+      "items": [
+        {
+          "value": "89%",
+          "label": "of DWP's Copilot trial users learned to use it by exploring on their own"
+        },
+        {
+          "value": "2 hours",
+          "label": "of self-led training was linked to higher satisfaction in DBT's Copilot pilot"
+        }
+      ],
+      "source": {
+        "text": "Sources: DWP, January 2026; Department for Business and Trade, August 2025",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "DWP, January 2026",
+            "href": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "Department for Business and Trade, August 2025",
+            "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: A Copilot licence gives people access, not new habits. UK government trials found real time savings in drafting and summarising. Results in Excel and slides were weak, and daily use was uneven. Most staff taught themselves. Before you buy more licences, choose use cases, train each team on its own tasks and measure a baseline.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " A Copilot licence gives people access, not new habits. UK government trials found real time savings in drafting and summarising. Results in Excel and slides were weak, and daily use was uneven. Most staff taught themselves. Before you buy more licences, choose use cases, train each team on its own tasks and measure a baseline."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-easy-part",
+      "text": "Buying Microsoft 365 Copilot is the easy part. A finance team can approve licences in an afternoon."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-value",
+      "text": "Changing how people write, search and run meetings is slower. It is also where the value sits."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-evaluations",
+      "text": "The UK government has run one of the largest public tests of Copilot, and four evaluations are now published. Together they show what separates a licence from adoption."
+    },
+    {
+      "type": "section",
+      "id": "what-the-trials-found",
+      "heading": "What did the UK government's Copilot trials find?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each evaluation used different methods, so the headline numbers differ. Read them as evidence from early rollouts, not a forecast for your organisation."
+        },
+        {
+          "type": "table",
+          "id": "copilot-evaluations",
+          "caption": "Four UK government evaluations of Microsoft 365 Copilot",
+          "columns": [
+            "Evaluation",
+            "Scale",
+            "Headline finding"
+          ],
+          "rows": [
+            [
+              {
+                "text": "GDS cross-government experiment, June 2025",
+                "inlines": [
+                  {
+                    "type": "link",
+                    "text": "GDS cross-government experiment",
+                    "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", June 2025"
+                  }
+                ]
+              },
+              {
+                "text": "About 20,000 staff in 12 organisations, October to December 2024"
+              },
+              {
+                "text": "26 minutes a day saved, self-reported. The report found training \"was essential to achieve benefits of the tool\"."
+              }
+            ],
+            [
+              {
+                "text": "Department for Business and Trade pilot, August 2025",
+                "inlines": [
+                  {
+                    "type": "link",
+                    "text": "Department for Business and Trade pilot",
+                    "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", August 2025"
+                  }
+                ]
+              },
+              {
+                "text": "1,000 licences, October to December 2024"
+              },
+              {
+                "text": "72% satisfied, but no robust evidence that time saved improved productivity."
+              }
+            ],
+            [
+              {
+                "text": "DWP trial, January 2026",
+                "inlines": [
+                  {
+                    "type": "link",
+                    "text": "DWP trial",
+                    "href": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", January 2026"
+                  }
+                ]
+              },
+              {
+                "text": "3,549 staff, October 2024 to March 2025"
+              },
+              {
+                "text": "An estimated 19 minutes a day saved across eight routine tasks."
+              }
+            ],
+            [
+              {
+                "text": "HMRC trial, July 2026",
+                "inlines": [
+                  {
+                    "type": "link",
+                    "text": "HMRC trial",
+                    "href": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", July 2026"
+                  }
+                ]
+              },
+              {
+                "text": "3,000 randomly allocated licences plus 500 volunteers, September to December 2024"
+              },
+              {
+                "text": "83% of licence holders used it. Self-reported savings of about 60 minutes a week."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most of these figures are self-reported. DBT went further and watched staff complete set tasks. That is why its findings are the most useful for planning a rollout."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "where-copilot-helps",
+      "heading": "Where does Copilot help, and where doesn't it?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In DBT's observed tests, Copilot users summarised a report in about 13 minutes. Without it, staff took about 42. Their summaries were also more accurate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other tasks went the other way. In Excel data analysis, Copilot users were slower, at about 25 minutes against 21, and less accurate. They made slides about seven minutes faster, but the quality was worse. Writing emails took about the same time."
+        },
+        {
+          "type": "paragraph",
+          "text": "The other evaluations point the same way. GDS found drafting documents saved the most time, while Excel and PowerPoint use stayed low. DWP users found Copilot weaker for Excel and data-heavy work. And 22% of DBT diary respondents spotted made-up content, so outputs still need checking."
+        },
+        {
+          "type": "paragraph",
+          "text": "So start where the evidence is strongest: drafting, summarising, meeting notes and finding information. Treat spreadsheets and slides as tests, not promises."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "licence-is-not-adoption",
+      "heading": "Why isn't a licence the same as adoption?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three patterns appear across the evaluations."
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "Daily use is lower than licence counts suggest. In DBT's pilot, 64% of licence holders used Copilot in an average week. Only 21% used it on an average day, or 30% on working days.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Daily use is lower than licence counts suggest.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " In DBT's pilot, 64% of licence holders used Copilot in an average week. Only 21% used it on an average day, or 30% on working days."
+                }
+              ]
+            },
+            {
+              "text": "People teach themselves. At DWP, 89% learned by exploring the tool. Users asked for role-specific training, short single-feature sessions and a prompt \"cheat sheet\". HMRC users called for more practical, tailored training and time to learn.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "People teach themselves.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " At DWP, 89% learned by exploring the tool. Users asked for role-specific training, short single-feature sessions and a prompt \"cheat sheet\". HMRC users called for more practical, tailored training and time to learn."
+                }
+              ]
+            },
+            {
+              "text": "Doubt about the rules holds people back. 46% of HMRC staff who did not use their licence named security and data privacy as the main reason. At DBT, uncertainty about security and acceptable-use policies made users cautious.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Doubt about the rules holds people back.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " 46% of HMRC staff who did not use their licence named security and data privacy as the main reason. At DBT, uncertainty about security and acceptable-use policies made users cautious."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Training made a measurable difference. At DBT, staff with at least two hours of self-led training were more satisfied. They were also likelier to recommend Copilot. That is an association in survey data, not proof of cause. But it matches what users asked for everywhere."
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "access-vs-adoption",
+      "text": "Access is a buying decision. Adoption is a change in how people work, and it needs managing."
+    },
+    {
+      "type": "section",
+      "id": "how-to-roll-out",
+      "heading": "How do you roll out Microsoft 365 Copilot successfully?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At MOYERA we use one method for every change programme: Listen. Align. Build. Prove. Sustain. Applied to a Copilot rollout, it looks like this."
+        }
+      ]
+    },
+    {
+      "type": "step-cards",
+      "id": "moyera-method-copilot",
+      "layout": "five-cards",
+      "ariaLabel": "The MOYERA Method applied to a Copilot rollout",
+      "items": [
+        {
+          "label": "STEP 1",
+          "title": "Listen",
+          "text": "Find the tasks that eat time in each team, and the worries people have about data."
+        },
+        {
+          "label": "STEP 2",
+          "title": "Align",
+          "text": "Pick three to five use cases, agree acceptable-use rules and time those tasks now."
+        },
+        {
+          "label": "STEP 3",
+          "title": "Build",
+          "text": "Train each team on its own tasks, in short sessions, with a prompt guide."
+        },
+        {
+          "label": "STEP 4",
+          "title": "Prove",
+          "text": "Compare results with the baseline. Check quality, not just minutes saved."
+        },
+        {
+          "label": "STEP 5",
+          "title": "Sustain",
+          "text": "Name champions, review use monthly and move unused licences."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "it-and-managers",
+      "text": "Your IT team can switch Copilot on. Your managers decide whether anyone uses it well."
+    },
+    {
+      "type": "section",
+      "id": "how-to-measure",
+      "heading": "How should you measure a Copilot rollout?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Self-reported time saved is a start, not a result. DBT found time savings without robust evidence of higher productivity. You need to know what people did with the time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Measure four things. Track weekly and daily use by team. Time two or three named tasks before and after. Check output quality. Ask where saved time went. For a fuller method, read how to prove AI is working.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Measure four things. Track weekly and daily use by team. Time two or three named tasks before and after. Check output quality. Ask where saved time went. For a fuller method, read "
+            },
+            {
+              "type": "link",
+              "text": "how to prove AI is working",
+              "href": "/insights/everyones-using-ai-almost-nobody-can-prove-its-working"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before your next licence renewal, try this quick check."
+        },
+        {
+          "type": "self-check",
+          "id": "copilot-rollout-check",
+          "heading": "MOYERA Copilot rollout check",
+          "note": "A quick self-check to start a conversation, not a formal assessment. Tick each statement that is true today.",
+          "items": [
+            "We have chosen specific use cases for each team.",
+            "Staff know what data they may and may not use with Copilot.",
+            "Training uses real tasks from people's own roles.",
+            "People get protected time to learn, at least two hours.",
+            "We timed key tasks before rollout.",
+            "We track weekly and daily use by team.",
+            "Each team has a named champion or go-to person.",
+            "We move unused licences to teams that will use them."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Strong foundations. Focus on proving and sustaining the value."
+            },
+            {
+              "min": 4,
+              "text": "Workable, with gaps. Fill them before you buy more licences."
+            },
+            {
+              "min": 0,
+              "text": "High risk of paying for unused licences. Start with use cases, rules and training."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Are your licences live but use patchy? The fix is usually use cases and training, not more licences. MOYERA is vendor-neutral and does not resell software. We help teams choose use cases, train by role and measure what changes. Book a free Discovery Session or explore Digital Transformation & Implementation.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Are your licences live but use patchy? The fix is usually use cases and training, not more licences. MOYERA is vendor-neutral and does not resell software. We help teams choose use cases, train by role and measure what changes. "
+        },
+        {
+          "type": "link",
+          "text": "Book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "explore Digital Transformation & Implementation",
+          "href": "/digital-transformation-implementation"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "A licence gives access. Adoption needs use cases, training and rules people trust."
+        },
+        {
+          "text": "Copilot did best at drafting and summarising in UK government trials, and worst at Excel analysis and slides."
+        },
+        {
+          "text": "Most staff taught themselves, and asked for short, role-specific training."
+        },
+        {
+          "text": "Measure use, task time and quality against a baseline, not self-reported minutes alone."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Does Microsoft 365 Copilot save time?",
+          "answer": "UK government evaluations found self-reported savings. They ranged from about 60 minutes a week at HMRC to 26 minutes a day in the GDS experiment. Most figures are self-reported. But the Department for Business and Trade found no robust evidence of higher productivity. Measure your own results."
+        },
+        {
+          "question": "What training do staff need for Copilot?",
+          "answer": "Short, role-specific training on real tasks works better than a general demo. In UK government trials, most users taught themselves and asked for role-based sessions and quick-reference prompt guides. The Department for Business and Trade linked at least two hours of self-led training to higher satisfaction."
+        },
+        {
+          "question": "Which tasks is Copilot best at?",
+          "answer": "In UK government trials, Copilot helped most with drafting documents, summarising reports and meetings, and searching for information. It was weaker for Excel analysis, scheduling and slides. In one observed test, Copilot users were slower and less accurate at Excel analysis than colleagues without it."
+        },
+        {
+          "question": "How do you measure Copilot adoption?",
+          "answer": "Track daily and weekly use by team, not just licences issued. Time two or three named tasks before and after rollout. Check output quality, because errors still happen. Ask what people did with the time saved. Review unused licences each month and move them to teams that will use them."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. We help public bodies, charities and professional firms turn digital and AI plans into measurable change. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. We help public bodies, charities and professional firms turn digital and AI plans into measurable change. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Microsoft 365 Copilot Experiment: Cross-Government Findings Report, Government Digital Service (GOV.UK), June 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Microsoft 365 Copilot Experiment: Cross-Government Findings Report",
+              "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html"
+            },
+            {
+              "type": "text",
+              "text": ", Government Digital Service (GOV.UK), June 2025"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Microsoft 365 Copilot pilot: DBT evaluation report (PDF), Department for Business and Trade, August 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Microsoft 365 Copilot pilot: DBT evaluation report",
+              "href": "https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report"
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "link",
+              "text": "PDF",
+              "href": "https://assets.publishing.service.gov.uk/media/68adbe409e1cebdd2c96a19d/dbt-microsoft-365-copilot-evaluation.pdf"
+            },
+            {
+              "type": "text",
+              "text": "), Department for Business and Trade, August 2025"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Discover DBT's M365 Copilot evaluation report, Digital Trade blog (GOV.UK), September 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Discover DBT's M365 Copilot evaluation report",
+              "href": "https://digitaltrade.blog.gov.uk/2025/09/25/discover-dbts-m365-copilot-evaluation-report"
+            },
+            {
+              "type": "text",
+              "text": ", Digital Trade blog (GOV.UK), September 2025"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "An Evaluation of DWP's Microsoft 365 Copilot Trial, Department for Work and Pensions, January 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "An Evaluation of DWP's Microsoft 365 Copilot Trial",
+              "href": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial"
+            },
+            {
+              "type": "text",
+              "text": ", Department for Work and Pensions, January 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Evaluating the impact of Microsoft Copilot in HMRC, HM Revenue & Customs, July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Evaluating the impact of Microsoft Copilot in HMRC",
+              "href": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc"
+            },
+            {
+              "type": "text",
+              "text": ", HM Revenue & Customs, July 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

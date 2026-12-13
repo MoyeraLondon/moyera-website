@@ -10,6 +10,9 @@ const LISTING_PHOTO: Record<string, string> = {
   "everyones-using-ai-almost-nobody-can-prove-its-working": "/manus-storage/pexels-theo-decker-5955023_2be6b62a.webp",
 };
 const photoFor = (article: Article) => LISTING_PHOTO[article.slug] ?? article.image;
+/** Plum graphics stand in for a photo; they keep their colour on the listing. */
+const LISTING_GRAPHIC = new Set(["microsoft-365-copilot-rollout"]);
+const isPhoto = (article: Article) => !LISTING_GRAPHIC.has(article.slug);
 
 function Meta({ article }: { article: Article }) {
   return (
@@ -17,7 +20,9 @@ function Meta({ article }: { article: Article }) {
       <span className="rd-insight__topic">{insightTopic(article)}</span>
       <span className="rd-insight__meta">
         {article.date}
-        {article.author ? ` · ${article.author}, Co-Founder` : null}
+        {article.author
+          ? ` · ${article.author}${article.author === "MOYERA London" ? "" : ", Co-Founder"}`
+          : null}
       </span>
     </>
   );
@@ -48,7 +53,7 @@ export function RdInsights({ data }: { data: Content }) {
           {featured ? (
             <Link href={articlePath(featured)} className="rd-feature" aria-labelledby={`rd-art-${featured.slug}`}>
               {photoFor(featured) ? (
-                <Photo src={photoFor(featured)} className="rd-feature__photo" sizes="(max-width: 767px) 100vw, 640px" grayscale />
+                <Photo src={photoFor(featured)} className={`rd-feature__photo${isPhoto(featured) ? "" : " rd-photo--graphic"}`} sizes="(max-width: 767px) 100vw, 640px" grayscale={isPhoto(featured)} />
               ) : null}
               <div className="rd-feature__body">
                 <Meta article={featured} />
@@ -74,7 +79,7 @@ export function RdInsights({ data }: { data: Content }) {
                   aria-labelledby={`rd-art-${article.slug}`}
                 >
                   {photoFor(article) ? (
-                    <Photo src={photoFor(article)} className="rd-insight__photo" card sizes="(max-width: 767px) 100vw, 640px" grayscale />
+                    <Photo src={photoFor(article)} className={`rd-insight__photo${isPhoto(article) ? "" : " rd-photo--graphic"}`} card sizes="(max-width: 767px) 100vw, 640px" grayscale={isPhoto(article)} />
                   ) : null}
                   <div className="rd-insight__body">
                     <Meta article={article} />
