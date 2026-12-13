@@ -114,5 +114,19 @@
     "readingTime": "6 min read",
     "isSample": false,
     "publicationDate": "2026-12-09"
+  },
+  {
+    "slug": "ai-session-young-people-east-london",
+    "title": "Young people don't need an AI lecture. They need a go.",
+    "category": "Training & Skills",
+    "excerpt": "What we learned running a free, hands-on AI session for young people at The Wickers Charity in East London.",
+    "label": "Perspective",
+    "image": "/images/insights/ai-session-young-people-east-london-hero.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "13 December 2026",
+    "readingTime": "3 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-13"
   }
 ]

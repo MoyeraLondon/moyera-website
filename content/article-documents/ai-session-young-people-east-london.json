@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "slug": "ai-session-young-people-east-london",
+  "source": {
+    "wordingPolicy": "Founder-approved draft wording, 13 December 2026. Facts supplied by the founders only; no invented results, quotes or names. Charity named with its written permission; photo used with consent."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · TRAINING & DEVELOPMENT",
+    "title": "Young people don't need an AI lecture. They need a go.",
+    "headlineLines": [
+      "Young people don't need",
+      "an AI lecture. They need a go."
+    ],
+    "summary": "What we learned running a free, hands-on AI session for young people at The Wickers Charity in East London.",
+    "byline": "By MOYERA London · 3 min read · 13 December 2026",
+    "author": "MOYERA London",
+    "date": "13 December 2026",
+    "readingTime": "3 min read"
+  },
+  "hero": {
+    "type": "photo",
+    "src": "/images/insights/ai-session-young-people-east-london-hero.jpg",
+    "alt": "A MOYERA facilitator leads an AI session with young people around a meeting table, with a slide on screen asking \"Where have you already met AI?\"",
+    "wash": "plum"
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "session-facts",
+      "layout": "two-columns",
+      "ariaLabel": "The session in numbers",
+      "items": [
+        {
+          "value": "7",
+          "label": "young people aged 13 to 16 took part"
+        },
+        {
+          "value": "2 hours",
+          "label": "eight short parts, from a prompting challenge to team pitches"
+        }
+      ],
+      "source": {
+        "text": "Source: MOYERA London session at The Wickers Charity, 26 November 2026"
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: On 26 November 2026 we ran a free, two-hour AI session for seven young people aged 13 to 16 at The Wickers Charity in East London. The parts that worked best were hands-on: an AI music demo, a prompting challenge and a safety game. The group was keen to learn, and a second session is being arranged for early 2027.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " On 26 November 2026 we ran a free, two-hour AI session for seven young people aged 13 to 16 at The Wickers Charity in East London. The parts that worked best were hands-on: an AI music demo, a prompting challenge and a safety game. The group was keen to learn, and a second session is being arranged for early 2027."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-wickers",
+      "text": "The Wickers Charity works with young people in East London. On 26 November we ran a free AI pilot session there."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-plan",
+      "text": "We planned the evening around activities. The young people would try AI, make something with it and judge each other's work."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-next",
+      "text": "Here is what we ran, what worked and what comes next."
+    },
+    {
+      "type": "section",
+      "id": "what-the-session-covered",
+      "heading": "What did the session cover?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The session ran from 5pm to 7pm, in person, in eight parts."
+        },
+        {
+          "type": "numbered-list",
+          "items": [
+            {
+              "text": "Welcome and icebreaker. Getting the group talking before any screens came out.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Welcome and icebreaker.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Getting the group talking before any screens came out."
+                }
+              ]
+            },
+            {
+              "text": "What AI is. A plain explanation, including where AI already shows up in everyday life.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "What AI is.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A plain explanation, including where AI already shows up in everyday life."
+                }
+              ]
+            },
+            {
+              "text": "Prompting challenge. Seeing how the way you ask changes the answer you get.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Prompting challenge.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Seeing how the way you ask changes the answer you get."
+                }
+              ]
+            },
+            {
+              "text": "AI music demo. Watching AI create music.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "AI music demo.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Watching AI create music."
+                }
+              ]
+            },
+            {
+              "text": "Safety game. Safe use, taught as a game rather than a list of rules.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Safety game.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Safe use, taught as a game rather than a list of rules."
+                }
+              ]
+            },
+            {
+              "text": "Team creator challenge. Teams used AI to make something of their own.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Team creator challenge.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Teams used AI to make something of their own."
+                }
+              ]
+            },
+            {
+              "text": "Team pitches and judging. Each team presented its work.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Team pitches and judging.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Each team presented its work."
+                }
+              ]
+            },
+            {
+              "text": "Careers, takeaways and feedback. Where AI skills could lead, and what the group thought of the evening.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Careers, takeaways and feedback.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Where AI skills could lead, and what the group thought of the evening."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-worked-best",
+      "heading": "What worked best?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "The AI music demo. It was one of the strongest parts of the evening.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The AI music demo.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " It was one of the strongest parts of the evening."
+                }
+              ]
+            },
+            {
+              "text": "Understanding prompting. The prompting challenge showed that better questions get better answers.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Understanding prompting.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The prompting challenge showed that better questions get better answers."
+                }
+              ]
+            },
+            {
+              "text": "Safety, and where AI already is. The safety game, and spotting AI in everyday life, landed well.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Safety, and where AI already is.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The safety game, and spotting AI in everyday life, landed well."
+                }
+              ]
+            },
+            {
+              "text": "Their appetite to learn. The group was keen to learn more about AI.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Their appetite to learn.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The group was keen to learn more about AI."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "appetite-to-learn",
+      "text": "The appetite to learn was there. Our job was to give it something to do."
+    },
+    {
+      "type": "section",
+      "id": "advice-for-youth-ai-sessions",
+      "heading": "What would we tell anyone planning an AI session for young people?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One evening is a small sample, so read these as our approach, not research findings."
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "Start from what they already use. Showing where AI already sits in everyday life makes the topic real.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Start from what they already use.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Showing where AI already sits in everyday life makes the topic real."
+                }
+              ]
+            },
+            {
+              "text": "Let them make something. A team challenge and a pitch turn a talk into a workshop.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Let them make something.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A team challenge and a pitch turn a talk into a workshop."
+                }
+              ]
+            },
+            {
+              "text": "Teach safety by doing. A game sticks better than a list of warnings.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Teach safety by doing.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A game sticks better than a list of warnings."
+                }
+              ]
+            },
+            {
+              "text": "End with the future. A short careers section links AI to what comes next for them.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "End with the future.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A short careers section links AI to what comes next for them."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-happens-next",
+      "heading": "What happens next?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The feedback we received on LinkedIn after the session was very positive. We are now arranging a second session with The Wickers Charity for late January or February 2027."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Running a youth programme, a charity team or a community group? MOYERA's AI training is practical and non-accredited, and built around the people in the room. Explore Training & Development or book a free Discovery Session.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Running a youth programme, a charity team or a community group? MOYERA's AI training is practical and non-accredited, and built around the people in the room. "
+        },
+        {
+          "type": "link",
+          "text": "Explore Training & Development",
+          "href": "/training-development"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "Seven young people aged 13 to 16 joined a free, two-hour AI session at The Wickers Charity."
+        },
+        {
+          "text": "The music demo, the prompting challenge and the safety game worked best."
+        },
+        {
+          "text": "Hands-on activities, team challenges and a careers close kept the focus on doing."
+        },
+        {
+          "text": "A second session is being arranged for late January or February 2027."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Who was the AI session for?",
+          "answer": "It was for young people supported by The Wickers Charity in East London. Seven young people aged 13 to 16 took part. The session was free and ran in person for two hours, from 5pm to 7pm on 26 November 2026."
+        },
+        {
+          "question": "What did the young people do in the session?",
+          "answer": "They learned what AI is and where it already appears in everyday life. They took a prompting challenge, watched an AI music demo and played a safety game. Then they worked in teams to make something with AI, pitched it and talked about careers."
+        },
+        {
+          "question": "Is MOYERA's AI training accredited?",
+          "answer": "No. MOYERA's AI training is practical and non-accredited. Sessions are built around the people taking part, their questions and the tools they use. Book a free Discovery Session to talk through what your group needs."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around the people in the room. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around the people in the room. We are vendor-neutral and do not resell software."
+        }
+      ]
+    }
+  ]
+}

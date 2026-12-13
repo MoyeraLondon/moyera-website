@@ -275,5 +275,19 @@
       "Title shortened to carry the required suffix within 60 characters (checked with Python).",
       "Visible FAQ is marked up as FAQPage from the article document."
     ]
+  },
+  "/insights/ai-session-young-people-east-london": {
+    "id": "wickers-ai-session",
+    "path": "/insights/ai-session-young-people-east-london",
+    "primaryKeyword": "AI session for young people",
+    "title": "AI session for young people in East London | MOYERA London",
+    "description": "What worked when we ran a free, hands-on AI session for young people aged 13 to 16 at The Wickers Charity in East London, and what we'd do again.",
+    "h1": "Young people don't need an AI lecture. They need a go.",
+    "summary": "This insight describes a free, two-hour, hands-on AI session MOYERA ran for seven young people aged 13 to 16 at The Wickers Charity in East London: what it covered, what worked best and what comes next.",
+    "faqs": [],
+    "notes": [
+      "Title and description checked with Python for length.",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }

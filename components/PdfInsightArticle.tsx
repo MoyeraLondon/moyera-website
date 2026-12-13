@@ -25,7 +25,7 @@ type ParagraphBlock = TextContent & {
 };
 
 type BulletBlock = {
-  type: "bullet-list";
+  type: "bullet-list" | "numbered-list";
   id?: string;
   items: TextContent[];
 };
@@ -251,6 +251,18 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
           <h2 id={`${block.id}-heading`}>{block.heading}</h2>
           {block.blocks.map(renderBlock)}
         </section>
+      );
+    case "numbered-list":
+      return (
+        <ol
+          key={key}
+          id={block.id}
+          className="pdf-insight-bullets pdf-insight-numbered pdf-insight-reading"
+        >
+          {block.items.map((item, itemIndex) => (
+            <li key={itemIndex}>{renderText(item)}</li>
+          ))}
+        </ol>
       );
     case "bullet-list":
       return (

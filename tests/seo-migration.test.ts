@@ -146,7 +146,7 @@ describe("SEO exact metadata and fixed public identity", () => {
     const sitemapPaths = allRoutes(data).filter(route => !samplePaths.has(route.path) && (route.path !== "/insights" || data.articles.some(article => !article.isSample))).map(route => route.path);
     expect(entries.map(entry => entry.url).sort()).toEqual(sitemapPaths.map(path => `${SEO_ORIGIN}${path}`).sort());
     expect(new Set(entries.map(entry => entry.url)).size).toBe(entries.length);
-    expect(entries).toHaveLength(27); // +1 Insights article document (9 Dec 2026).
+    expect(entries).toHaveLength(28); // +2 Insights article documents (9 and 13 Dec 2026).
     expect(entries.some(entry => (entry.images ?? []).length > 0)).toBe(true);
     const cmsImageUrls = new Set(data.articles.filter(article => !article.isSample && article.markdown !== undefined && article.image).map(article => `${SEO_ORIGIN}${article.image}`));
     // Approved reconciled CMS uses the reviewed clean-crop programme photo;

@@ -15,6 +15,9 @@ HEROES = [
     {"role": "insights-ai-training-for-employees", "slug": "ai-training-for-employees",
      "master": "public/images/insights/ai-training-for-employees-hero.jpg",
      "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other."},
+    {"role": "insights-ai-session-young-people-east-london", "slug": "ai-session-young-people-east-london",
+     "master": "public/images/insights/ai-session-young-people-east-london-hero.jpg",
+     "alt": "A MOYERA facilitator leads an AI session with young people around a meeting table, with a slide on screen asking \"Where have you already met AI?\""},
 ]
 AVIF = features.check("avif")
 assets = []

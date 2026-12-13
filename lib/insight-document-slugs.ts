@@ -6,4 +6,5 @@
 export const INSIGHT_DOCUMENT_SLUGS: readonly string[] = [
   "everyones-using-ai-almost-nobody-can-prove-its-working",
   "ai-training-for-employees",
+  "ai-session-young-people-east-london",
 ];

@@ -73,5 +73,77 @@ export const INSIGHT_HERO_IMAGES = [
         "7cb98a075e4b"
       ]
     ]
+  },
+  {
+    "role": "insights-ai-session-young-people-east-london",
+    "basename": "moyera-london-insights-ai-session-young-people-east-london",
+    "alt": "A MOYERA facilitator leads an AI session with young people around a meeting table, with a slide on screen asking \"Where have you already met AI?\"",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ai-session-young-people-east-london-hero.jpg",
+      "/images/insights/ai-session-young-people-east-london-hero.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "7638c788e664",
+        "24e7a31f09ff",
+        null,
+        "4baa3e9c9d87"
+      ],
+      [
+        480,
+        270,
+        "3182160f0314",
+        "31043925c26a",
+        null,
+        "0711af72a458"
+      ],
+      [
+        640,
+        360,
+        "c26e58107bf9",
+        "ce7d03143225",
+        null,
+        "fcb74acae269"
+      ],
+      [
+        900,
+        506,
+        "c59ead795508",
+        "d579cefbef19",
+        null,
+        "db7807217f26"
+      ],
+      [
+        1024,
+        576,
+        "6be4e158a059",
+        "1baa5bd5ea66",
+        null,
+        "548b5babf785"
+      ],
+      [
+        1280,
+        720,
+        "4fe287b942fc",
+        "37817bd6dd28",
+        null,
+        "d2a36efbd632"
+      ],
+      [
+        1600,
+        900,
+        "2e4f247132eb",
+        "b00ce7c0fbd6",
+        null,
+        "77a9f3000e9d"
+      ]
+    ]
   }
 ] as const satisfies readonly ImageDeliveryAsset[];

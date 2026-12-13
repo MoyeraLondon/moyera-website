@@ -577,6 +577,14 @@
   line-height: 1.5;
 }
 
+.pdf-insight-article .pdf-insight-numbered {
+  list-style: decimal;
+}
+
+.pdf-insight-article .pdf-insight-numbered li::marker {
+  font-weight: 700;
+}
+
 .pdf-insight-article .pdf-insight-answer {
   margin-block: 34px 28px;
   padding: 4px 0 4px 22px;

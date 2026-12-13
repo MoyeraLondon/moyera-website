@@ -276,7 +276,7 @@ describe("speed-only immutable boundaries and whole-site wording", () => {
     expect(Object.keys(pagesBefore)).toHaveLength(32);
     const cmsPaths = cmsRecords.map(record => `/insights/${record.slug}`);
     // Later article documents (9 Dec 2026) join the historical fixture's routes.
-    const documentPaths = ["/insights/ai-training-for-employees"];
+    const documentPaths = ["/insights/ai-training-for-employees", "/insights/ai-session-young-people-east-london"];
     const expected = [...new Set(Object.keys(pagesBefore).map(path => legalFixtureRoute(canonicalFixtureLink(path)).replace(/^\/services(?=\/|$)/, "/what-we-do"))), PDF_ARTICLE_PATH, ...documentPaths, ...cmsPaths];
     expect(new Set(expected).size).toBe(expected.length);
     expect(allRoutes(data).map(route => route.path).sort()).toEqual(expected.sort());
