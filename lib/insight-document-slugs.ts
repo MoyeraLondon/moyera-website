@@ -5,6 +5,5 @@
  */
 export const INSIGHT_DOCUMENT_SLUGS: readonly string[] = [
   "everyones-using-ai-almost-nobody-can-prove-its-working",
-  "microsoft-365-copilot-rollout",
   "ai-training-for-employees",
 ];

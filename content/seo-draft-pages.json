@@ -262,20 +262,6 @@
       "FAQ answers are grounded in the supplied service overview, offerings, outcomes and scope paragraphs, without adding a 90-day offer, duration or pricing claim."
     ]
   },
-  "/insights/microsoft-365-copilot-rollout": {
-    "id": "copilot-rollout",
-    "path": "/insights/microsoft-365-copilot-rollout",
-    "primaryKeyword": "how to roll out Microsoft 365 Copilot",
-    "title": "Copilot rollout: lessons from UK trials | MOYERA London",
-    "description": "Copilot licences are not adoption. What four UK government evaluations found, and how to roll out Microsoft 365 Copilot so staff actually use it.",
-    "h1": "You bought Copilot licences. That isn't adoption yet.",
-    "summary": "This insight draws on four UK government evaluations of Microsoft 365 Copilot to show how to roll it out so people use it: choose use cases, train each team on its own tasks, set clear data rules and measure use, task time and quality against a baseline.",
-    "faqs": [],
-    "notes": [
-      "Title shortened to carry the required suffix within 60 characters (checked with Python).",
-      "Visible FAQ is marked up as FAQPage from the article document."
-    ]
-  },
   "/insights/ai-training-for-employees": {
     "id": "ai-training-employees",
     "path": "/insights/ai-training-for-employees",

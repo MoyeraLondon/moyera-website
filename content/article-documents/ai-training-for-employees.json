@@ -404,7 +404,7 @@
               ]
             },
             {
-              "text": "It is short and repeated. In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide. See what the Copilot trials teach.",
+              "text": "It is short and repeated. In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide.",
               "inlines": [
                 {
                   "type": "text",
@@ -415,16 +415,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide. See "
-                },
-                {
-                  "type": "link",
-                  "text": "what the Copilot trials teach",
-                  "href": "/insights/microsoft-365-copilot-rollout"
-                },
-                {
-                  "type": "text",
-                  "text": "."
+                  "text": " In one UK government trial, Copilot users asked for short, single-feature sessions and a prompt guide."
                 }
               ]
             },

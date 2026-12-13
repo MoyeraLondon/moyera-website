@@ -15,9 +15,6 @@ HEROES = [
     {"role": "insights-ai-training-for-employees", "slug": "ai-training-for-employees",
      "master": "public/images/insights/ai-training-for-employees-hero.jpg",
      "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other."},
-    {"role": "insights-microsoft-365-copilot-rollout", "slug": "microsoft-365-copilot-rollout",
-     "master": "public/images/insights/microsoft-365-copilot-rollout-card.jpg",
-     "alt": "Chart: in the Department for Business and Trade Copilot pilot, 100% of 1,000 staff had a licence, 64% used it in an average week and 21% on an average day."},
 ]
 AVIF = features.check("avif")
 assets = []

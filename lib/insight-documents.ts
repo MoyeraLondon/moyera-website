@@ -1,12 +1,10 @@
 import aiValue from "../content/article-documents/everyones-using-ai-almost-nobody-can-prove-its-working.json";
-import copilotRollout from "../content/article-documents/microsoft-365-copilot-rollout.json";
 import aiTraining from "../content/article-documents/ai-training-for-employees.json";
 import type { ArticleDocument } from "../components/PdfInsightArticle";
 
 /** Every Insights article laid out like the approved live article, by slug. */
 export const INSIGHT_DOCUMENTS: Readonly<Record<string, ArticleDocument>> = {
   [aiValue.slug]: aiValue as unknown as ArticleDocument,
-  [copilotRollout.slug]: copilotRollout as unknown as ArticleDocument,
   [aiTraining.slug]: aiTraining as unknown as ArticleDocument,
 };
 
