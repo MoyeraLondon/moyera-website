@@ -753,3 +753,372 @@
     font-size: 17px;
   }
 }
+
+/* Guide layout (opt-in per article document: "layout": "guide").
+   Reading progress, an "On this page" menu, share links, and richer blocks. */
+.pdf-insight-article .pdf-insight-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 3px;
+  pointer-events: none;
+}
+
+.pdf-insight-article .pdf-insight-progress span {
+  display: block;
+  height: 100%;
+  background: var(--pdf-plum);
+  transform-origin: left center;
+}
+
+.pdf-insight-article .pdf-insight-guide {
+  position: relative;
+  width: 100%;
+  max-width: 1140px;
+  margin-inline: auto;
+}
+
+.pdf-insight-article .pdf-insight-guide .pdf-insight-wide {
+  max-width: 760px;
+}
+
+.pdf-insight-article .pdf-insight-guide [id] {
+  scroll-margin-top: 96px;
+}
+
+.pdf-insight-article .pdf-insight-toc {
+  max-width: 760px;
+  margin: 0 auto 8px;
+}
+
+.pdf-insight-article .pdf-insight-toc-title,
+.pdf-insight-article .pdf-insight-toc-list {
+  display: none;
+}
+
+.pdf-insight-article .pdf-insight-toc-mobile {
+  border: 1px solid var(--pdf-rule);
+  border-radius: 5px;
+  padding: 0 18px;
+}
+
+.pdf-insight-article .pdf-insight-toc-mobile summary {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  color: var(--pdf-plum);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pdf-insight-article .pdf-insight-toc ol {
+  margin: 0;
+  padding: 0 0 12px;
+  list-style: none;
+}
+
+.pdf-insight-article .pdf-insight-toc li a {
+  display: block;
+  padding: 7px 0;
+  color: var(--pdf-ink);
+  font-size: 15px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.pdf-insight-article .pdf-insight-toc li a:hover,
+.pdf-insight-article .pdf-insight-toc li a:focus-visible {
+  color: var(--pdf-plum);
+  text-decoration: underline;
+}
+
+.pdf-insight-article .pdf-insight-share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.pdf-insight-article .pdf-insight-share-label {
+  color: var(--pdf-muted);
+  font-weight: 600;
+}
+
+.pdf-insight-article .pdf-insight-share a,
+.pdf-insight-article .pdf-insight-share button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--pdf-rule);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--pdf-plum);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pdf-insight-article .pdf-insight-share a:hover,
+.pdf-insight-article .pdf-insight-share button:hover {
+  border-color: var(--pdf-plum);
+}
+
+@media (min-width: 1180px) {
+  .pdf-insight-article .pdf-insight-guide {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 760px);
+    gap: 0 64px;
+    justify-content: center;
+  }
+
+  .pdf-insight-article .pdf-insight-toc {
+    position: sticky;
+    top: 110px;
+    align-self: start;
+    max-width: none;
+    margin: 40px 0 0;
+    padding-left: 16px;
+    border-left: 2px solid var(--pdf-rule);
+  }
+
+  .pdf-insight-article .pdf-insight-toc-title {
+    display: block;
+    margin: 0 0 6px;
+    color: var(--pdf-muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .pdf-insight-article .pdf-insight-toc-list {
+    display: block;
+  }
+
+  .pdf-insight-article .pdf-insight-toc-mobile {
+    display: none;
+  }
+
+  .pdf-insight-article .pdf-insight-share {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.pdf-insight-article .pdf-insight-facts {
+  margin-block: 28px;
+  padding: 22px 24px;
+  border-radius: 5px;
+  background: #f7f4ef;
+}
+
+.pdf-insight-article .pdf-insight-facts dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px 24px;
+  margin: 10px 0 0;
+}
+
+.pdf-insight-article .pdf-insight-facts dt {
+  color: var(--pdf-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pdf-insight-article .pdf-insight-facts dd {
+  margin: 4px 0 0;
+  color: var(--pdf-ink);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.pdf-insight-article .pdf-insight-figure {
+  margin-block: 34px;
+}
+
+.pdf-insight-article .pdf-insight-figure-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.pdf-insight-article .pdf-insight-figure-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.pdf-insight-article .pdf-insight-figure--plum .pdf-insight-figure-image {
+  filter: grayscale(1) contrast(1.04);
+}
+
+.pdf-insight-article .pdf-insight-figure--plum .pdf-insight-figure-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(78, 53, 84, 0.22);
+  pointer-events: none;
+}
+
+.pdf-insight-article .pdf-insight-figure figcaption {
+  margin-top: 10px;
+  color: var(--pdf-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.pdf-insight-article .pdf-insight-timeline {
+  margin-block: 26px;
+}
+
+.pdf-insight-article .pdf-insight-timeline ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-left: 2px solid var(--pdf-rule);
+}
+
+.pdf-insight-article .pdf-insight-timeline li {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0 0 22px 24px;
+}
+
+.pdf-insight-article .pdf-insight-timeline li::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--pdf-plum);
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.pdf-insight-article .pdf-insight-timeline li.is-ours::before {
+  background: var(--pdf-plum);
+}
+
+.pdf-insight-article .pdf-insight-timeline-when {
+  color: var(--pdf-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pdf-insight-article .pdf-insight-timeline strong {
+  color: var(--pdf-plum);
+  font-family: var(--pdf-serif);
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.pdf-insight-article .pdf-insight-timeline-text {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.pdf-insight-article .pdf-insight-timeline-source {
+  margin-top: 4px;
+  color: var(--pdf-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.pdf-insight-article .pdf-insight-related {
+  width: 100%;
+  max-width: 760px;
+  margin: 48px auto 0;
+  padding-top: 28px;
+  border-top: 2px solid var(--pdf-plum);
+}
+
+.pdf-insight-article .pdf-insight-related h2 {
+  margin: 0 0 18px;
+  color: var(--pdf-plum);
+  font-family: var(--pdf-serif);
+  font-size: 26px;
+}
+
+.pdf-insight-article .pdf-insight-related ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pdf-insight-article .pdf-insight-related a {
+  display: grid;
+  gap: 8px;
+  height: 100%;
+  padding: 20px;
+  border: 1px solid var(--pdf-rule);
+  border-radius: 5px;
+  color: var(--pdf-ink);
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pdf-insight-article .pdf-insight-related a:hover,
+.pdf-insight-article .pdf-insight-related a:focus-visible {
+  border-color: var(--pdf-plum);
+  box-shadow: 0 6px 20px rgba(78, 53, 84, 0.12);
+}
+
+.pdf-insight-article .pdf-insight-related-category {
+  color: var(--pdf-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pdf-insight-article .pdf-insight-related strong {
+  color: var(--pdf-plum);
+  font-family: var(--pdf-serif);
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.pdf-insight-article .pdf-insight-related a > span:not([class]) {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.pdf-insight-article .pdf-insight-related-more {
+  color: var(--pdf-plum);
+  font-weight: 600;
+}
+
+/* Long source titles wrap as text; the list's line spacing keeps them easy to tap. */
+.pdf-insight-article .pdf-insight-guide .pdf-insight-sources a {
+  display: inline;
+  min-height: 0;
+  padding-block: 0;
+}
+
+.pdf-insight-article .pdf-insight-guide .pdf-insight-sources li + li {
+  margin-top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdf-insight-article .pdf-insight-related a {
+    transition: none;
+  }
+}

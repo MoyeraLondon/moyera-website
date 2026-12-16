@@ -57,6 +57,14 @@ export const INSIGHT_HERO_IMAGES = [
         "b3bd0b862519"
       ],
       [
+        1200,
+        675,
+        "39f604488c5a",
+        "1f05e918226c",
+        null,
+        "322ed5e08ea9"
+      ],
+      [
         1280,
         720,
         "2704aa00775b",
@@ -129,6 +137,14 @@ export const INSIGHT_HERO_IMAGES = [
         "548b5babf785"
       ],
       [
+        1200,
+        675,
+        "33ecf22d11e6",
+        "e12d53d71352",
+        null,
+        "e644010818c4"
+      ],
+      [
         1280,
         720,
         "4fe287b942fc",
@@ -143,6 +159,70 @@ export const INSIGHT_HERO_IMAGES = [
         "b00ce7c0fbd6",
         null,
         "77a9f3000e9d"
+      ]
+    ]
+  },
+  {
+    "role": "insights-ai-session-young-people-east-london-reflection",
+    "basename": "moyera-london-insights-ai-session-young-people-east-london-reflection",
+    "alt": "The MOYERA facilitator smiles as young people at the table share their answers to a closing slide asking \"What will you do differently tomorrow?\"",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1200,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ai-session-young-people-east-london-reflection.jpg",
+      "/images/insights/ai-session-young-people-east-london-reflection.webp"
+    ],
+    "variants": [
+      [
+        320,
+        240,
+        "4a24c188f859",
+        "4a326aae3fea",
+        null,
+        "2aefaa972644"
+      ],
+      [
+        480,
+        360,
+        "508df40177d6",
+        "2784afd1c878",
+        null,
+        "0a71513229c2"
+      ],
+      [
+        640,
+        480,
+        "bcc9b75f9340",
+        "bffedab7e54b",
+        null,
+        "23edb4c8954a"
+      ],
+      [
+        900,
+        675,
+        "d4296120bdf3",
+        "173b42fac1ca",
+        null,
+        "9a3b6f72301e"
+      ],
+      [
+        1024,
+        768,
+        "1509a7e31326",
+        "bf3be108423d",
+        null,
+        "490e31ad2932"
+      ],
+      [
+        1200,
+        900,
+        "da6b28f960cc",
+        "4d95fa2fafe4",
+        null,
+        "124ba3189cd1"
       ]
     ]
   }
