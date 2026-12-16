@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "slug": "african-union-ai-strategy",
+  "source": {
+    "wordingPolicy": "Draft wording of 16 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · DIGITAL TRANSFORMATION & IMPLEMENTATION",
+    "title": "Africa has an AI strategy. Now it needs people to deliver it.",
+    "headlineLines": [
+      "Africa has an AI strategy.",
+      "Now it needs people to deliver it."
+    ],
+    "summary": "What the African Union AI strategy means for governments and institutions. And why delivery capacity, not another strategy, decides what happens next.",
+    "byline": "By MOYERA London · 6 min read · 16 December 2026",
+    "author": "MOYERA London",
+    "date": "16 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "photo",
+    "src": "/images/insights/african-union-ai-strategy-hero.jpg",
+    "alt": "Two men in suits in conversation on a city street outside an office building.",
+    "wash": "plum"
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "african-union-ai-strategy-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "13",
+          "label": "national AI strategies adopted in Africa since 2018, by the OECD's count"
+        },
+        {
+          "value": "2028",
+          "label": "the year the AU strategy's second phase, focused on core projects, is due to start"
+        }
+      ],
+      "source": {
+        "text": "Sources: OECD, AI governance in Africa, April 2026; African Union, Continental AI Strategy, July 2024",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "OECD, AI governance in Africa, April 2026",
+            "href": "https://www.oecd.org/en/publications/oecd-artificial-intelligence-case-studies_c517fcf5-en/ai-governance-in-africa_1ff55135-en.html"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "African Union, Continental AI Strategy, July 2024",
+            "href": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: The African Union's Continental AI Strategy, adopted in July 2024, runs from 2025 to 2030. Its first phase focuses on governance, national strategies and capacity. Strategies are now common. What is scarce is the capacity to deliver: people who can run projects, govern data, manage suppliers and help staff change how they work.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " The African Union's Continental AI Strategy, adopted in July 2024, runs from 2025 to 2030. Its first phase focuses on governance, national strategies and capacity. Strategies are now common. What is scarce is the capacity to deliver: people who can run projects, govern data, manage suppliers and help staff change how they work."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "Africa does not lack AI plans. The OECD counts 13 national AI strategies adopted in the region since 2018. The African Union adopted a continental strategy in July 2024.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Africa does not lack AI plans. The "
+        },
+        {
+          "type": "link",
+          "text": "OECD",
+          "href": "https://www.oecd.org/en/publications/oecd-artificial-intelligence-case-studies_c517fcf5-en/ai-governance-in-africa_1ff55135-en.html"
+        },
+        {
+          "type": "text",
+          "text": " counts 13 national AI strategies adopted in the region since 2018. The African Union adopted a continental strategy in July 2024."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "Plans are the easy part. The hard part starts when a ministry has to turn one into a working service."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "That takes people more than platforms."
+    },
+    {
+      "type": "section",
+      "id": "what-is-the-african-union-continental-ai-strateg",
+      "heading": "What is the African Union Continental AI Strategy?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The AU Executive Council adopted the Continental AI Strategy in Accra on 18 and 19 July 2024. It sets out five focus areas and fifteen action areas. They range from governance and regulation to infrastructure, data, research, and AI talent and skills.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The AU Executive Council adopted the "
+            },
+            {
+              "type": "link",
+              "text": "Continental AI Strategy",
+              "href": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf"
+            },
+            {
+              "type": "text",
+              "text": " in Accra on 18 and 19 July 2024. It sets out five focus areas and fifteen action areas. They range from governance and regulation to infrastructure, data, research, and AI talent and skills."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It covers five years, from 2025 to 2030, in two phases."
+        },
+        {
+          "type": "table",
+          "id": "african-union-ai-strategy-table-0-2",
+          "caption": "Timeline of the AU Continental AI Strategy",
+          "columns": [
+            "Phase",
+            "When",
+            "Focus"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Preparation",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Preparation",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "2024"
+              },
+              {
+                "text": "Preparatory activities"
+              }
+            ],
+            [
+              {
+                "text": "Phase I",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Phase I",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "2025 to 2026"
+              },
+              {
+                "text": "Governance frameworks, national AI strategies, resource mobilisation and capacity building"
+              }
+            ],
+            [
+              {
+                "text": "Review",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Review",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "2027"
+              },
+              {
+                "text": "Mid-term review of the strategy"
+              }
+            ],
+            [
+              {
+                "text": "Phase II",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Phase II",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "From 2028"
+              },
+              {
+                "text": "Core projects and actions"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The strategy is clear about who carries it out. Member states have \"the ultimate and critical responsibility\" for putting it into practice at home."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "how-many-african-countries-have-an-ai-strategy",
+      "heading": "How many African countries have an AI strategy?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It depends how you count. The AU strategy listed six countries with stand-alone AI strategies in 2024: Algeria, Benin, Egypt, Mauritius, Rwanda and Senegal. The OECD's April 2026 report counts 13 adopted since 2018. The OLAM Africa Research Institute cites Oxford Insights' 2025 Government AI Readiness Index. It says 29 sub-Saharan countries have strategies in place or under development.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "It depends how you count. The AU strategy listed six countries with stand-alone AI strategies in 2024: Algeria, Benin, Egypt, Mauritius, Rwanda and Senegal. The OECD's April 2026 report counts 13 adopted since 2018. The "
+            },
+            {
+              "type": "link",
+              "text": "OLAM Africa Research Institute",
+              "href": "https://olamafrica.org/9-sub-saharan-african-countries-are-building-ai-strategies-what-next/"
+            },
+            {
+              "type": "text",
+              "text": " cites Oxford Insights' 2025 Government AI Readiness Index. It says 29 sub-Saharan countries have strategies in place or under development."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Either way, the number is growing. The OECD notes that countries face common challenges in \"operationalising these strategies\"."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "why-do-national-ai-strategies-stall-at-delivery",
+      "heading": "Why do national AI strategies stall at delivery?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The evidence points to institutions, not ideas."
+        },
+        {
+          "type": "paragraph",
+          "text": "UNDP completed 26 AI Landscape Assessments in Africa between 2024 and 2026. Its September 2026 analysis says strategies need \"clear mandates, financing, institutional coordination, procurement capability, vendor management, performance evaluation, and accountability\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "UNDP completed 26 AI Landscape Assessments in Africa between 2024 and 2026. Its "
+            },
+            {
+              "type": "link",
+              "text": "September 2026 analysis",
+              "href": "https://www.undp.org/africa/blog/africas-ai-crossroads-readiness-public-value"
+            },
+            {
+              "type": "text",
+              "text": " says strategies need \"clear mandates, financing, institutional coordination, procurement capability, vendor management, performance evaluation, and accountability\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The World Bank's October 2026 Africa Economic Update found most countries \"still at an early stage of AI adoption\". It calls for investment in electricity, connectivity, digital skills, quality data and effective governance. It names technical capacity and implementation as conditions for scale.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The "
+            },
+            {
+              "type": "link",
+              "text": "World Bank's October 2026 Africa Economic Update",
+              "href": "https://www.worldbank.org/en/news/press-release/2026/10/06/economic-growth-in-sub-saharan-africa-gains-momentum-despite-global-uncertainty"
+            },
+            {
+              "type": "text",
+              "text": " found most countries \"still at an early stage of AI adoption\". It calls for investment in electricity, connectivity, digital skills, quality data and effective governance. It names technical capacity and implementation as conditions for scale."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regulation shows the same pattern. ISS Africa's PSC Report (October 2026) notes that 44 African countries have data protection laws. Only 38 have operational data protection authorities. It warns that some countries \"may formulate AI rules faster than they can develop enforcement institutions\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Regulation shows the same pattern. "
+            },
+            {
+              "type": "link",
+              "text": "ISS Africa's PSC Report",
+              "href": "https://issafrica.org/pscreport/psc-insights/africa-has-its-ai-strategy-now-come-the-foundations"
+            },
+            {
+              "type": "text",
+              "text": " (October 2026) notes that 44 African countries have data protection laws. Only 38 have operational data protection authorities. It warns that some countries \"may formulate AI rules faster than they can develop enforcement institutions\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Funding is the other gap. A July 2026 CIPESA analysis, as reported by OLAM, looked at budgets. Most African countries with AI strategies do not specify budget allocations or implementation estimates. Kenya was the exception."
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "quote-3",
+      "text": "A strategy says what should happen. Delivery capacity decides whether it does."
+    },
+    {
+      "type": "section",
+      "id": "what-skills-does-ai-delivery-need-in-government",
+      "heading": "What skills does AI delivery need in government?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not only data scientists. UNDP's October 2026 analysis lists data stewardship, systems integration, cybersecurity, procurement, assurance, auditing, monitoring and redress. It adds that skills alone fall short if institutions cannot \"identify meaningful problems, commission appropriate systems, manage providers, evaluate performance\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Not only data scientists. "
+            },
+            {
+              "type": "link",
+              "text": "UNDP's October 2026 analysis",
+              "href": "https://www.undp.org/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy"
+            },
+            {
+              "type": "text",
+              "text": " lists data stewardship, systems integration, cybersecurity, procurement, assurance, auditing, monitoring and redress. It adds that skills alone fall short if institutions cannot \"identify meaningful problems, commission appropriate systems, manage providers, evaluate performance\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In practice, most ministries need five delivery capabilities:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "Project and programme management. Scope, stage gates, budgets and benefits, with named owners.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Project and programme management.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Scope, stage gates, budgets and benefits, with named owners."
+                }
+              ]
+            },
+            {
+              "text": "Data governance. Who owns the data, who may use it, and whether it is good enough.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Data governance.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Who owns the data, who may use it, and whether it is good enough."
+                }
+              ]
+            },
+            {
+              "text": "Procurement and supplier management. Buying the right thing and holding providers to account.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Procurement and supplier management.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Buying the right thing and holding providers to account."
+                }
+              ]
+            },
+            {
+              "text": "Change and adoption. Redesigning workflows and training the staff who will use the tool.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Change and adoption.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Redesigning workflows and training the staff who will use the tool."
+                }
+              ]
+            },
+            {
+              "text": "Monitoring and evaluation. Measuring whether services actually improve.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Monitoring and evaluation.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Measuring whether services actually improve."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most public administrations have some of this already. AI raises the stakes, because outcomes are uncertain and risks continue after launch."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "should-governments-build-skills-before-buying-pl",
+      "heading": "Should governments build skills before buying platforms?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In most cases, yes. A platform without people to run it stays a pilot. The World Bank argues the region's best opportunity lies in \"affordable, locally adapted small AI applications\" rather than frontier systems. Small tools need less infrastructure. They need the same delivery discipline."
+        },
+        {
+          "type": "paragraph",
+          "text": "Participants at the 2024 OECD and African Union AI Dialogue put it plainly: \"Strategies are important, but actions speak louder than words.\" They urged hands-on AI projects, \"even if small\". A practical sequence for a ministry looks like this.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Participants at the "
+            },
+            {
+              "type": "link",
+              "text": "2024 OECD and African Union AI Dialogue",
+              "href": "https://oecd.ai/en/wonk/the-oecd-african-union-ai-dialogue-2-0-from-strategy-to-implementation"
+            },
+            {
+              "type": "text",
+              "text": " put it plainly: \"Strategies are important, but actions speak louder than words.\" They urged hands-on AI projects, \"even if small\". A practical sequence for a ministry looks like this."
+            }
+          ]
+        },
+        {
+          "type": "step-cards",
+          "id": "african-union-ai-strategy-steps",
+          "ariaLabel": "Five steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "Listen",
+              "text": "Find one service problem that staff and citizens feel every week."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Align",
+              "text": "Name a sponsor, an owner and one measure of success."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Build",
+              "text": "Train the team that will run it, then test a small tool on real work."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Prove",
+              "text": "Measure the service before and after, then decide to stop or scale."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Sustain",
+              "text": "Hand ownership, skills and monitoring to permanent staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Does your institution have a strategy but no clear path to projects? MOYERA London can help you plan delivery and build the skills to run it. Explore Digital Transformation & Implementation and Training & Development, or book a free Discovery Session.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Does your institution have a strategy but no clear path to projects? MOYERA London can help you plan delivery and build the skills to run it. "
+        },
+        {
+          "type": "link",
+          "text": "Explore Digital Transformation & Implementation",
+          "href": "https://moyera.com/digital-transformation-implementation"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "link",
+          "text": "Training & Development",
+          "href": "https://moyera.com/training-development"
+        },
+        {
+          "type": "text",
+          "text": ", or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "https://moyera.com/contact"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "The AU Continental AI Strategy runs from 2025 to 2030. Phase I focuses on governance, national strategies and capacity."
+        },
+        {
+          "text": "National AI strategies are multiplying. Counts range from 13 to 29, depending on the definition."
+        },
+        {
+          "text": "UNDP, the World Bank and ISS Africa all point to institutions, skills and funding as the constraint."
+        },
+        {
+          "text": "Build delivery capacity first: project management, data governance, supplier management, change and evaluation."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is the African Union Continental AI Strategy?",
+          "answer": "It is the African Union's framework for AI across its member states. The AU Executive Council adopted it in July 2024. It has five focus areas and fifteen action areas, from governance and data to infrastructure and skills. It runs from 2025 to 2030 in two phases."
+        },
+        {
+          "question": "What happens in Phase I of the AU AI strategy?",
+          "answer": "Phase I runs from 2025 to 2026. It focuses on governance frameworks, national AI strategies and resource mobilisation. It also builds capacity at the AU, regional bodies and member states. A mid-term review is planned for 2027. Phase II, focused on core projects, is due to start in 2028."
+        },
+        {
+          "question": "Why do national AI strategies struggle to deliver?",
+          "answer": "Strategies set goals but rarely carry the means to reach them. Recent UNDP, World Bank and ISS Africa analyses point to weak mandates and coordination, and thin funding. They also cite weak supplier management and regulators without enforcement capacity. These are institutional and delivery gaps more than technology gaps."
+        },
+        {
+          "question": "What skills do governments need to implement AI?",
+          "answer": "Beyond technical specialists, governments need project managers, data owners, procurement and supplier managers, change leads and evaluators. UNDP also lists data stewardship, cybersecurity, assurance, auditing and monitoring. Many of these skills can be built by training existing staff on real projects."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. We help public institutions plan digital and AI projects and build the skills to deliver them. Our training is practical and non-accredited. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. We help public institutions plan digital and AI projects and build the skills to deliver them. Our training is practical and non-accredited. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Continental Artificial Intelligence Strategy, African Union, July 2024",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Continental Artificial Intelligence Strategy",
+              "href": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", African Union, July 2024"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "AI governance in Africa: Insights from a policy dialogue with 12 countries, OECD, April 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI governance in Africa: Insights from a policy dialogue with 12 countries",
+              "href": "https://www.oecd.org/en/publications/oecd-artificial-intelligence-case-studies_c517fcf5-en/ai-governance-in-africa_1ff55135-en.html"
+            },
+            {
+              "type": "text",
+              "text": ", OECD, April 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Africa's AI Crossroads: From Readiness to Public Value, UNDP, September 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Africa's AI Crossroads: From Readiness to Public Value",
+              "href": "https://www.undp.org/africa/blog/africas-ai-crossroads-readiness-public-value"
+            },
+            {
+              "type": "text",
+              "text": ", UNDP, September 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Africa's AI Crossroads: Building the Capabilities for an AI Economy, UNDP, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Africa's AI Crossroads: Building the Capabilities for an AI Economy",
+              "href": "https://www.undp.org/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy"
+            },
+            {
+              "type": "text",
+              "text": ", UNDP, October 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Economic Growth in Sub-Saharan Africa Gains Momentum Despite Global Uncertainty (Africa Economic Update), World Bank, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Economic Growth in Sub-Saharan Africa Gains Momentum Despite Global Uncertainty (Africa Economic Update)",
+              "href": "https://www.worldbank.org/en/news/press-release/2026/10/06/economic-growth-in-sub-saharan-africa-gains-momentum-despite-global-uncertainty"
+            },
+            {
+              "type": "text",
+              "text": ", World Bank, October 2026"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Africa has its AI strategy, now come the foundations, ISS Africa PSC Report, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Africa has its AI strategy, now come the foundations",
+              "href": "https://issafrica.org/pscreport/psc-insights/africa-has-its-ai-strategy-now-come-the-foundations"
+            },
+            {
+              "type": "text",
+              "text": ", ISS Africa PSC Report, October 2026"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "29 Sub-Saharan African countries are building AI strategies. What next?, OLAM Africa Research Institute, September 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "29 Sub-Saharan African countries are building AI strategies. What next?",
+              "href": "https://olamafrica.org/9-sub-saharan-african-countries-are-building-ai-strategies-what-next/"
+            },
+            {
+              "type": "text",
+              "text": ", OLAM Africa Research Institute, September 2026"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "The OECD-African Union AI Dialogue 2.0: From strategy to implementation, OECD.AI, January 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "The OECD-African Union AI Dialogue 2.0: From strategy to implementation",
+              "href": "https://oecd.ai/en/wonk/the-oecd-african-union-ai-dialogue-2-0-from-strategy-to-implementation"
+            },
+            {
+              "type": "text",
+              "text": ", OECD.AI, January 2025"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

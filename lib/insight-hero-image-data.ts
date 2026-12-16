@@ -73,5 +73,149 @@ export const INSIGHT_HERO_IMAGES = [
         "7cb98a075e4b"
       ]
     ]
+  },
+  {
+    "role": "insights-ai-register-atrs",
+    "basename": "moyera-london-insights-ai-register-atrs",
+    "alt": "A row of computer server towers in a data room, close up.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ai-register-atrs-hero.jpg",
+      "/images/insights/ai-register-atrs-hero.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "4b244bdfd9b2",
+        "63de90fb57fe",
+        null,
+        "40c132d8ef18"
+      ],
+      [
+        480,
+        270,
+        "d8555af20eab",
+        "dff99492dc6c",
+        null,
+        "1388cca73419"
+      ],
+      [
+        640,
+        360,
+        "b6090c63797c",
+        "98e92a4580bc",
+        null,
+        "91c632aa5275"
+      ],
+      [
+        900,
+        506,
+        "b00d9806bc06",
+        "ccc62910f4cd",
+        null,
+        "186a92cf9b69"
+      ],
+      [
+        1024,
+        576,
+        "71e596c7619c",
+        "0f1c3c69838c",
+        null,
+        "556bbd8f86d8"
+      ],
+      [
+        1280,
+        720,
+        "e7ea40e6faf5",
+        "4a6f346c8564",
+        null,
+        "f998895726fe"
+      ],
+      [
+        1600,
+        900,
+        "4789c6e2efb2",
+        "797e1cea4cb0",
+        null,
+        "a2c3bef444dc"
+      ]
+    ]
+  },
+  {
+    "role": "insights-african-union-ai-strategy",
+    "basename": "moyera-london-insights-african-union-ai-strategy",
+    "alt": "Two men in suits in conversation on a city street outside an office building.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/african-union-ai-strategy-hero.jpg",
+      "/images/insights/african-union-ai-strategy-hero.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "f1923493c952",
+        "c42c9f7f6aed",
+        null,
+        "612bfa1e29c3"
+      ],
+      [
+        480,
+        270,
+        "6e7bda7d747a",
+        "064c270058b3",
+        null,
+        "e67e03e26f18"
+      ],
+      [
+        640,
+        360,
+        "41031a17cd45",
+        "faea8c985b72",
+        null,
+        "0698124a8a07"
+      ],
+      [
+        900,
+        506,
+        "2c29421a3d17",
+        "94838f7c0c72",
+        null,
+        "9439cd7e7102"
+      ],
+      [
+        1024,
+        576,
+        "7a229f439453",
+        "be7927cb95c9",
+        null,
+        "1f91bf7863fa"
+      ],
+      [
+        1280,
+        720,
+        "73c8de013152",
+        "1f087a40d49b",
+        null,
+        "583867cab33e"
+      ],
+      [
+        1600,
+        900,
+        "c12572a87d3c",
+        "e65af5a5b207",
+        null,
+        "cf20974dccf9"
+      ]
+    ]
   }
 ] as const satisfies readonly ImageDeliveryAsset[];

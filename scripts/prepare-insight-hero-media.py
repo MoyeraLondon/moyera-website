@@ -15,6 +15,12 @@ HEROES = [
     {"role": "insights-ai-training-for-employees", "slug": "ai-training-for-employees",
      "master": "public/images/insights/ai-training-for-employees-hero.jpg",
      "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other."},
+    {"role": "insights-ai-register-atrs", "slug": "ai-register-atrs",
+     "master": "public/images/insights/ai-register-atrs-hero.jpg",
+     "alt": "A row of computer server towers in a data room, close up."},
+    {"role": "insights-african-union-ai-strategy", "slug": "african-union-ai-strategy",
+     "master": "public/images/insights/african-union-ai-strategy-hero.jpg",
+     "alt": "Two men in suits in conversation on a city street outside an office building."},
 ]
 AVIF = features.check("avif")
 assets = []

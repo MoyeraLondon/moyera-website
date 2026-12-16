@@ -114,5 +114,33 @@
     "readingTime": "6 min read",
     "isSample": false,
     "publicationDate": "2026-12-09"
+  },
+  {
+    "slug": "ai-register-atrs",
+    "title": "Start an AI register now. The questions are already coming.",
+    "category": "AI Governance",
+    "excerpt": "What the Algorithmic Transparency Recording Standard asks of UK public bodies and their suppliers, and why an AI register is the cheapest control you can build.",
+    "label": "Perspective",
+    "image": "/images/insights/ai-register-atrs-hero.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "16 December 2026",
+    "readingTime": "6 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-16"
+  },
+  {
+    "slug": "african-union-ai-strategy",
+    "title": "Africa has an AI strategy. Now it needs people to deliver it.",
+    "category": "Digital Transformation",
+    "excerpt": "What the African Union AI strategy means for governments and institutions, and why delivery capacity, not another strategy, decides what happens next.",
+    "label": "Perspective",
+    "image": "/images/insights/african-union-ai-strategy-hero.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "16 December 2026",
+    "readingTime": "6 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-16"
   }
 ]
