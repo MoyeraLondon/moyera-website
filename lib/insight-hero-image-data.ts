@@ -85,7 +85,7 @@ export const INSIGHT_HERO_IMAGES = [
   {
     "role": "insights-ai-session-young-people-east-london",
     "basename": "moyera-london-insights-ai-session-young-people-east-london",
-    "alt": "A MOYERA facilitator leads an AI session with young people around a meeting table, with a slide on screen asking \"Where have you already met AI?\"",
+    "alt": "A MOYERA facilitator talks with young people and a Wickers Charity youth worker around a meeting table, under a slide asking \"Where have you already met AI?\"",
     "decorative": false,
     "kind": "photo",
     "banner": false,
@@ -99,130 +99,130 @@ export const INSIGHT_HERO_IMAGES = [
       [
         320,
         180,
-        "7638c788e664",
-        "24e7a31f09ff",
+        "b8174860cc03",
+        "59fd511d5410",
         null,
-        "4baa3e9c9d87"
+        "6cbaed10d9fe"
       ],
       [
         480,
         270,
-        "3182160f0314",
-        "31043925c26a",
+        "4792860facc8",
+        "3cbc637a9140",
         null,
-        "0711af72a458"
+        "cf2910839298"
       ],
       [
         640,
         360,
-        "c26e58107bf9",
-        "ce7d03143225",
+        "00e9a2068e1c",
+        "4a91e8674554",
         null,
-        "fcb74acae269"
+        "a69271419098"
       ],
       [
         900,
         506,
-        "c59ead795508",
-        "d579cefbef19",
+        "ba136ef1ca36",
+        "7fc9a203a9a1",
         null,
-        "db7807217f26"
+        "415b39693b0c"
       ],
       [
         1024,
         576,
-        "6be4e158a059",
-        "1baa5bd5ea66",
+        "ec04458dcab3",
+        "60093bbaadd8",
         null,
-        "548b5babf785"
+        "5c572afbc2c9"
       ],
       [
         1200,
         675,
-        "33ecf22d11e6",
-        "e12d53d71352",
+        "e285f1592486",
+        "7f0e8c377109",
         null,
-        "e644010818c4"
+        "5c5d14bf5f9e"
       ],
       [
         1280,
         720,
-        "4fe287b942fc",
-        "37817bd6dd28",
+        "7b04f922bc50",
+        "41d3cd11a25b",
         null,
-        "d2a36efbd632"
+        "75a575d65989"
       ],
       [
         1600,
         900,
-        "2e4f247132eb",
-        "b00ce7c0fbd6",
+        "6948944d2e8c",
+        "dfdc402290d1",
         null,
-        "77a9f3000e9d"
+        "882c111ec292"
       ]
     ]
   },
   {
-    "role": "insights-ai-session-young-people-east-london-reflection",
-    "basename": "moyera-london-insights-ai-session-young-people-east-london-reflection",
-    "alt": "The MOYERA facilitator smiles as young people at the table share their answers to a closing slide asking \"What will you do differently tomorrow?\"",
+    "role": "insights-ai-session-young-people-east-london-discussion",
+    "basename": "moyera-london-insights-ai-session-young-people-east-london-discussion",
+    "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening",
     "decorative": false,
     "kind": "photo",
     "banner": false,
     "width": 1200,
     "height": 900,
     "aliases": [
-      "/images/insights/ai-session-young-people-east-london-reflection.jpg",
-      "/images/insights/ai-session-young-people-east-london-reflection.webp"
+      "/images/insights/ai-session-young-people-east-london-discussion.jpg",
+      "/images/insights/ai-session-young-people-east-london-discussion.webp"
     ],
     "variants": [
       [
         320,
         240,
-        "4a24c188f859",
-        "4a326aae3fea",
+        "b0ed4fc33d74",
+        "d5720a5261d3",
         null,
-        "2aefaa972644"
+        "d9d9fa98cc15"
       ],
       [
         480,
         360,
-        "508df40177d6",
-        "2784afd1c878",
+        "fb9e9099441c",
+        "198e95313f29",
         null,
-        "0a71513229c2"
+        "389d23b9fac2"
       ],
       [
         640,
         480,
-        "bcc9b75f9340",
-        "bffedab7e54b",
+        "ea5d25cd2c76",
+        "bdce03868e28",
         null,
-        "23edb4c8954a"
+        "cb08ab7526c8"
       ],
       [
         900,
         675,
-        "d4296120bdf3",
-        "173b42fac1ca",
+        "6aa0b3e50f05",
+        "809feefe715d",
         null,
-        "9a3b6f72301e"
+        "739c5601dad9"
       ],
       [
         1024,
         768,
-        "1509a7e31326",
-        "bf3be108423d",
+        "6cbd1e5c6772",
+        "3ce017a5bc8c",
         null,
-        "490e31ad2932"
+        "b47c38f0da51"
       ],
       [
         1200,
         900,
-        "da6b28f960cc",
-        "4d95fa2fafe4",
+        "5d493f710610",
+        "15742a6af8a6",
         null,
-        "124ba3189cd1"
+        "58332ecf4c8d"
       ]
     ]
   }

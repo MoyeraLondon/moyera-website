@@ -17,10 +17,10 @@ HEROES = [
      "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other."},
     {"role": "insights-ai-session-young-people-east-london", "slug": "ai-session-young-people-east-london",
      "master": "public/images/insights/ai-session-young-people-east-london-hero.jpg",
-     "alt": "A MOYERA facilitator leads an AI session with young people around a meeting table, with a slide on screen asking \"Where have you already met AI?\""},
-    {"role": "insights-ai-session-young-people-east-london-reflection", "slug": "ai-session-young-people-east-london-reflection",
-     "master": "public/images/insights/ai-session-young-people-east-london-reflection.jpg",
-     "alt": "The MOYERA facilitator smiles as young people at the table share their answers to a closing slide asking \"What will you do differently tomorrow?\""},
+     "alt": "A MOYERA facilitator talks with young people and a Wickers Charity youth worker around a meeting table, under a slide asking \"Where have you already met AI?\""},
+    {"role": "insights-ai-session-young-people-east-london-discussion", "slug": "ai-session-young-people-east-london-discussion",
+     "master": "public/images/insights/ai-session-young-people-east-london-discussion.jpg",
+     "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening"},
 ]
 AVIF = features.check("avif")
 assets = []
