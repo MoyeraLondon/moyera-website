@@ -2,12 +2,13 @@
 """Responsive files for Insights article hero images, from their 1600x900 masters.
 
 Masters live in public/images/insights/ (16:9, colour). The plum wash is CSS
-(grayscale + 22% #4E3554 overlay), never baked into the files.
-Writes public/images/optimized/<basename>-<width>-<hash>.<ext> and lib/insight-hero-image-data.ts.
+(grayscale + 22% #4E3554 overlay), never baked into the hero files;
+only the 1200x630 share images carry it, because social sites show no CSS.
+Writes public/images/insights/<slug>-share.jpg (1200x630), public/images/optimized/<basename>-<width>-<hash>.<ext> and lib/insight-hero-image-data.ts.
 """
 from pathlib import Path
 import hashlib, json
-from PIL import Image, features
+from PIL import Image, ImageEnhance, features
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "public/images/optimized"
@@ -29,6 +30,14 @@ for hero in HEROES:
     basename = f"moyera-london-insights-{hero['slug']}"
     with Image.open(master) as image:
         photo = image.convert("RGB")
+    # 1200x630 social share image (Open Graph / X), centre crop of the colour master.
+    share_h = round(photo.width * 630 / 1200)
+    top = max(0, (photo.height - share_h) // 2)
+    # Social sites show no CSS, so the share image carries the page's grey and 22% plum wash.
+    share = photo.crop((0, top, photo.width, top + share_h)).resize((1200, 630), Image.Resampling.LANCZOS)
+    share = ImageEnhance.Contrast(share.convert("L").convert("RGB")).enhance(1.04)
+    share = Image.blend(share, Image.new("RGB", share.size, (78, 53, 84)), 0.22)
+    share.save(ROOT / f"public/images/insights/{hero['slug']}-share.jpg", "JPEG", quality=82, progressive=True)
     variants = []
     for width in [320, 480, 640, 900, 1024, 1280, 1600]:
         if width > photo.width:

@@ -1,3 +1,4 @@
+import { INSIGHT_DOCUMENT_SLUGS } from "../lib/insight-document-slugs";
 import implementationCopy from "./fixtures/implementation-feature-9e0cacc.json";
 import { PDF_ARTICLE_SLUG } from "./pdf-insight-migration-helpers";
 import { createHash } from "node:crypto";
@@ -135,8 +136,9 @@ describe("SEO exact metadata and fixed public identity", () => {
       expect(metadata.alternates?.canonical).toBe(`${SEO_ORIGIN}${route.path}`);
       const article = data.articles.find(item => articlePath(item) === route.path);
       const cmsImage = article?.markdown !== undefined && !article.isSample && article.image ? `${SEO_ORIGIN}${article.image}` : undefined;
-      const shareImage = cmsImage ?? `${SEO_ORIGIN}${SEO_SHARE_IMAGE}`;
-      expect(metadata.openGraph).toMatchObject({ url: `${SEO_ORIGIN}${route.path}`, siteName: "MOYERA London", locale: "en_GB", title: route.title, description: route.description, images: [cmsImage ? { url: shareImage, alt: article!.title } : { url: shareImage, width: 1200, height: 630, alt: "MOYERA London — A New Era of Understanding" }] });
+      const documentImage = article && !article.isSample && INSIGHT_DOCUMENT_SLUGS.includes(article.slug) ? `${SEO_ORIGIN}/images/insights/${article.slug}-share.jpg` : undefined;
+      const shareImage = cmsImage ?? documentImage ?? `${SEO_ORIGIN}${SEO_SHARE_IMAGE}`;
+      expect(metadata.openGraph).toMatchObject({ url: `${SEO_ORIGIN}${route.path}`, siteName: "MOYERA London", locale: "en_GB", title: route.title, description: route.description, images: [cmsImage ? { url: shareImage, alt: article!.title } : { url: shareImage, width: 1200, height: 630, alt: documentImage ? article!.title : "MOYERA London — A New Era of Understanding" }] });
       expect(metadata.twitter).toMatchObject({ card: "summary_large_image", title: route.title, description: route.description, images: [shareImage] });
       expect(JSON.stringify(metadata)).not.toMatch(/manus\.computer|internal\.example|unapproved\.example/);
     }

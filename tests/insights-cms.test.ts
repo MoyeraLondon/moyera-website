@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -249,6 +250,15 @@ describe("Insights route metadata", () => {
     expect(metadata.robots).toMatchObject({ index: false, follow: true });
     expect(metadata.alternates).toEqual({ canonical: `${origin}/insights/why-ai-governance-has-to-come-before-ai-adoption-in-the-public-sector` });
     expect(metadata.openGraph).toMatchObject({ type: "article", images: [{ url: `${origin}${SEO_SHARE_IMAGE}` }] });
+  });
+
+  it("shares an article document's own hero photo instead of the brand image", async () => {
+    for (const slug of ["ai-training-for-employees", "ai-register-atrs", "african-union-ai-strategy"]) {
+      const metadata = await generateMetadata(props(`/insights/${slug}`));
+      expect(metadata.openGraph).toMatchObject({ type: "article", images: [{ url: `${origin}/images/insights/${slug}-share.jpg`, width: 1200, height: 630 }] });
+      expect(metadata.twitter).toMatchObject({ images: [`${origin}/images/insights/${slug}-share.jpg`] });
+      expect(existsSync(`public/images/insights/${slug}-share.jpg`)).toBe(true);
+    }
   });
 
   it("uses the canonical URL, SEO fields and featured image for a published article", async () => {

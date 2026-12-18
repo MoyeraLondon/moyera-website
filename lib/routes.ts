@@ -3,6 +3,7 @@ import type { Content } from "./content";
 import { articleBusiness, articlePath } from "./business";
 import { absolutePublicUrl, SERVICE_PATHS, STATIC_REDIRECTS } from "./canonical-paths";
 import { SEO_SHARE_IMAGE } from "./seo-assets";
+import { INSIGHT_DOCUMENT_SLUGS } from "./insight-document-slugs";
 import { getDraftSeo, SEO_BRAND, SEO_SHARE_IMAGE_ALT, WHAT_WE_DO_PATH } from "./seo-draft";
 
 export const staticRoutes = [
@@ -59,7 +60,10 @@ export function metadataFor(route: string, data: Content): Metadata {
   const article = data.articles.find(item => articlePath(item) === canonicalRoute);
   const cmsImage = article && article.markdown !== undefined && !article.isSample && article.image
     ? absolutePublicUrl(article.image) : undefined;
-  const image = cmsImage || absolutePublicUrl(SEO_SHARE_IMAGE);
+  // Article documents share a 1200x630 crop of their own hero photo (scripts/prepare-insight-hero-media.py).
+  const documentImage = article && !article.isSample && INSIGHT_DOCUMENT_SLUGS.includes(article.slug)
+    ? absolutePublicUrl(`/images/insights/${article.slug}-share.jpg`) : undefined;
+  const image = cmsImage || documentImage || absolutePublicUrl(SEO_SHARE_IMAGE);
   const sample = Boolean(article?.isSample) || (canonicalRoute === "/insights" &&
     !data.articles.some(item => articleBusiness(item) === "london" && !item.isSample));
   return {
@@ -76,7 +80,7 @@ export function metadataFor(route: string, data: Content): Metadata {
       type: article ? "article" : "website", url,
       images: [cmsImage ? { url: image, alt: article!.title } : {
         url: image, width: 1200, height: 630,
-        alt: SEO_SHARE_IMAGE_ALT,
+        alt: documentImage ? article!.title : SEO_SHARE_IMAGE_ALT,
       }],
       ...(article ? {
         publishedTime: new Date(article.publicationDate || article.date).toISOString(),
