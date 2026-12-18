@@ -57,6 +57,14 @@ export const INSIGHT_HERO_IMAGES = [
         "b3bd0b862519"
       ],
       [
+        1200,
+        675,
+        "39f604488c5a",
+        "1f05e918226c",
+        null,
+        "322ed5e08ea9"
+      ],
+      [
         1280,
         720,
         "2704aa00775b",
@@ -71,6 +79,150 @@ export const INSIGHT_HERO_IMAGES = [
         "cd17a71479ad",
         null,
         "7cb98a075e4b"
+      ]
+    ]
+  },
+  {
+    "role": "insights-ai-session-young-people-east-london",
+    "basename": "moyera-london-insights-ai-session-young-people-east-london",
+    "alt": "A MOYERA facilitator talks with young people and a Wickers Charity youth worker around a meeting table, under a slide asking \"Where have you already met AI?\"",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ai-session-young-people-east-london-hero.jpg",
+      "/images/insights/ai-session-young-people-east-london-hero.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "b8174860cc03",
+        "59fd511d5410",
+        null,
+        "6cbaed10d9fe"
+      ],
+      [
+        480,
+        270,
+        "4792860facc8",
+        "3cbc637a9140",
+        null,
+        "cf2910839298"
+      ],
+      [
+        640,
+        360,
+        "00e9a2068e1c",
+        "4a91e8674554",
+        null,
+        "a69271419098"
+      ],
+      [
+        900,
+        506,
+        "ba136ef1ca36",
+        "7fc9a203a9a1",
+        null,
+        "415b39693b0c"
+      ],
+      [
+        1024,
+        576,
+        "ec04458dcab3",
+        "60093bbaadd8",
+        null,
+        "5c572afbc2c9"
+      ],
+      [
+        1200,
+        675,
+        "e285f1592486",
+        "7f0e8c377109",
+        null,
+        "5c5d14bf5f9e"
+      ],
+      [
+        1280,
+        720,
+        "7b04f922bc50",
+        "41d3cd11a25b",
+        null,
+        "75a575d65989"
+      ],
+      [
+        1600,
+        900,
+        "6948944d2e8c",
+        "dfdc402290d1",
+        null,
+        "882c111ec292"
+      ]
+    ]
+  },
+  {
+    "role": "insights-ai-session-young-people-east-london-discussion",
+    "basename": "moyera-london-insights-ai-session-young-people-east-london-discussion",
+    "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1200,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ai-session-young-people-east-london-discussion.jpg",
+      "/images/insights/ai-session-young-people-east-london-discussion.webp"
+    ],
+    "variants": [
+      [
+        320,
+        240,
+        "b0ed4fc33d74",
+        "d5720a5261d3",
+        null,
+        "d9d9fa98cc15"
+      ],
+      [
+        480,
+        360,
+        "fb9e9099441c",
+        "198e95313f29",
+        null,
+        "389d23b9fac2"
+      ],
+      [
+        640,
+        480,
+        "ea5d25cd2c76",
+        "bdce03868e28",
+        null,
+        "cb08ab7526c8"
+      ],
+      [
+        900,
+        675,
+        "6aa0b3e50f05",
+        "809feefe715d",
+        null,
+        "739c5601dad9"
+      ],
+      [
+        1024,
+        768,
+        "6cbd1e5c6772",
+        "3ce017a5bc8c",
+        null,
+        "b47c38f0da51"
+      ],
+      [
+        1200,
+        900,
+        "5d493f710610",
+        "15742a6af8a6",
+        null,
+        "58332ecf4c8d"
       ]
     ]
   }

@@ -15,6 +15,12 @@ HEROES = [
     {"role": "insights-ai-training-for-employees", "slug": "ai-training-for-employees",
      "master": "public/images/insights/ai-training-for-employees-hero.jpg",
      "alt": "Two colleagues talking over coffee in a bright café, one explaining something to the other."},
+    {"role": "insights-ai-session-young-people-east-london", "slug": "ai-session-young-people-east-london",
+     "master": "public/images/insights/ai-session-young-people-east-london-hero.jpg",
+     "alt": "A MOYERA facilitator talks with young people and a Wickers Charity youth worker around a meeting table, under a slide asking \"Where have you already met AI?\""},
+    {"role": "insights-ai-session-young-people-east-london-discussion", "slug": "ai-session-young-people-east-london-discussion",
+     "master": "public/images/insights/ai-session-young-people-east-london-discussion.jpg",
+     "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening"},
 ]
 AVIF = features.check("avif")
 assets = []
@@ -24,7 +30,7 @@ for hero in HEROES:
     with Image.open(master) as image:
         photo = image.convert("RGB")
     variants = []
-    for width in [320, 480, 640, 900, 1024, 1280, 1600]:
+    for width in [320, 480, 640, 900, 1024, 1200, 1280, 1600]:
         if width > photo.width:
             continue
         height = round(photo.height * width / photo.width)

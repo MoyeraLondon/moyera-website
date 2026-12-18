@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import articleDocument from "../content/article-documents/everyones-using-ai-almost-nobody-can-prove-its-working.json";
 import { PDF_INSIGHT_DOWNLOAD_URL } from "../lib/pdf-insight";
+import articleList from "../content/articles.json";
+import { InsightReadingProgress, InsightShare } from "./InsightReadingAids";
 import { InsightSelfCheck } from "./InsightSelfCheck";
 import { SiteImage } from "./SiteImage";
 import "./pdf-insight-article.css";
@@ -25,7 +27,7 @@ type ParagraphBlock = TextContent & {
 };
 
 type BulletBlock = {
-  type: "bullet-list";
+  type: "bullet-list" | "numbered-list";
   id?: string;
   items: TextContent[];
 };
@@ -76,6 +78,33 @@ type ArticleBlock =
       items: { question: string; answer: string }[];
     }
   | {
+      type: "facts";
+      id: string;
+      heading: string;
+      items: { label: string; value: string }[];
+    }
+  | {
+      type: "figure";
+      id: string;
+      src: string;
+      alt: string;
+      caption: string;
+      wash?: "plum";
+    }
+  | {
+      type: "timeline";
+      id: string;
+      ariaLabel: string;
+      items: { when: string; title: string; text: string; ours?: boolean }[];
+      source?: TextContent;
+    }
+  | {
+      type: "related";
+      id: string;
+      heading: string;
+      slugs: string[];
+    }
+  | {
       type: "pull-quote";
       id: string;
       text: string;
@@ -107,6 +136,8 @@ type ArticleHero =
 
 export type ArticleDocument = {
   slug: string;
+  /** "guide": reading progress, "On this page" menu and share links. */
+  layout?: "guide";
   header: {
     eyebrow: string;
     title: string;
@@ -251,6 +282,18 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
           <h2 id={`${block.id}-heading`}>{block.heading}</h2>
           {block.blocks.map(renderBlock)}
         </section>
+      );
+    case "numbered-list":
+      return (
+        <ol
+          key={key}
+          id={block.id}
+          className="pdf-insight-bullets pdf-insight-numbered pdf-insight-reading"
+        >
+          {block.items.map((item, itemIndex) => (
+            <li key={itemIndex}>{renderText(item)}</li>
+          ))}
+        </ol>
       );
     case "bullet-list":
       return (
@@ -405,7 +448,103 @@ function renderBlock(block: ArticleBlock, index: number): ReactNode {
           <p>{renderText(block)}</p>
         </aside>
       );
+    case "facts":
+      return (
+        <aside
+          key={key}
+          id={block.id}
+          className="pdf-insight-facts pdf-insight-reading"
+          aria-labelledby={`${block.id}-heading`}
+        >
+          <p id={`${block.id}-heading`} className="pdf-insight-small-heading">
+            {block.heading}
+          </p>
+          <dl>
+            {block.items.map(item => (
+              <div key={item.label}>
+                <dt>{item.label}</dt>
+                <dd>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </aside>
+      );
+    case "figure":
+      return (
+        <figure
+          key={key}
+          id={block.id}
+          className={`pdf-insight-figure pdf-insight-reading${block.wash === "plum" ? " pdf-insight-figure--plum" : ""}`}
+        >
+          <div className="pdf-insight-figure-frame">
+            <SiteImage
+              className="pdf-insight-figure-image"
+              src={block.src}
+              alt={block.alt}
+              decorative={false}
+              sizes="(max-width: 800px) calc(100vw - 40px), 760px"
+            />
+          </div>
+          <figcaption>{block.caption}</figcaption>
+        </figure>
+      );
+    case "timeline":
+      return (
+        <div key={key} id={block.id} className="pdf-insight-timeline pdf-insight-reading">
+          <ol aria-label={block.ariaLabel}>
+            {block.items.map(item => (
+              <li key={`${item.when}-${item.title}`} className={item.ours ? "is-ours" : undefined}>
+                <span className="pdf-insight-timeline-when">{item.when}</span>
+                <strong>{item.title}</strong>
+                <span className="pdf-insight-timeline-text">{item.text}</span>
+              </li>
+            ))}
+          </ol>
+          {block.source && <p className="pdf-insight-timeline-source">{renderText(block.source)}</p>}
+        </div>
+      );
+    case "related": {
+      const items = block.slugs
+        .map(slug => RELATED_ARTICLES.find(article => article.slug === slug))
+        .filter((article): article is RelatedArticle => Boolean(article));
+      if (!items.length) return null;
+      return (
+        <section
+          key={key}
+          id={block.id}
+          className="pdf-insight-related"
+          aria-labelledby={`${block.id}-heading`}
+        >
+          <h2 id={`${block.id}-heading`}>{block.heading}</h2>
+          <ul>
+            {items.map(article => (
+              <li key={article.slug}>
+                <a href={`/insights/${article.slug}`}>
+                  <span className="pdf-insight-related-category">{article.category}</span>
+                  <strong>{article.title}</strong>
+                  <span>{article.excerpt}</span>
+                  <span className="pdf-insight-related-more" aria-hidden="true">
+                    Read article →
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      );
+    }
   }
+}
+
+type RelatedArticle = { slug: string; title: string; category: string; excerpt: string };
+const RELATED_ARTICLES: RelatedArticle[] = (
+  articleList as unknown as (RelatedArticle & { isSample?: boolean })[]
+).filter(article => !article.isSample);
+
+function contentsOf(blocks: ArticleBlock[]) {
+  return blocks.flatMap(block =>
+    block.type === "section" || block.type === "faq" ? [{ id: block.id, heading: block.heading }] : []
+  );
 }
 
 function renderHero(hero: ArticleHero | undefined): ReactNode {
@@ -504,7 +643,35 @@ export function PdfInsightArticle({
           {renderHero(hero)}
         </header>
       </div>
-      <div className="pdf-insight-content">{blocks.map(renderBlock)}</div>
+      {document.layout === "guide" ? (
+        <div className="pdf-insight-guide">
+          <InsightReadingProgress />
+          <nav className="pdf-insight-toc" aria-label="On this page">
+            <p className="pdf-insight-toc-title">On this page</p>
+            <ol className="pdf-insight-toc-list">
+              {contentsOf(blocks).map(item => (
+                <li key={item.id}>
+                  <a href={`#${item.id}`}>{item.heading}</a>
+                </li>
+              ))}
+            </ol>
+            <details className="pdf-insight-toc-mobile">
+              <summary>On this page</summary>
+              <ol>
+                {contentsOf(blocks).map(item => (
+                  <li key={item.id}>
+                    <a href={`#${item.id}`}>{item.heading}</a>
+                  </li>
+                ))}
+              </ol>
+            </details>
+            <InsightShare url={`https://moyera.com/insights/${document.slug}`} title={header.title} />
+          </nav>
+          <div className="pdf-insight-content">{blocks.map(renderBlock)}</div>
+        </div>
+      ) : (
+        <div className="pdf-insight-content">{blocks.map(renderBlock)}</div>
+      )}
     </article>
   );
 }

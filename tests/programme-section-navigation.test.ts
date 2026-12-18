@@ -90,7 +90,7 @@ describe("flagship programmes use What We Do sections only", () => {
   );
   it("removes the standalone renderer and public route, leaving all other routes", () => {
     expect(existsSync("components/ImplementationDetailPage.tsx")).toBe(false);
-    expect(allRoutes(data)).toHaveLength(29); // +1 Insights article document (9 Dec 2026).
+    expect(allRoutes(data)).toHaveLength(30); // +2 Insights article documents (9 and 13 Dec 2026).
     const manifest = JSON.parse(
       readFileSync("public/manus-routes.json", "utf8")
     );

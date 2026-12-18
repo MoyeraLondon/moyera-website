@@ -1,0 +1,843 @@
+{
+  "version": 1,
+  "slug": "ai-session-young-people-east-london",
+  "layout": "guide",
+  "source": {
+    "wordingPolicy": "Founder-approved session facts; 16 Dec 2026 revision per founder: no attendance numbers, 2027 section covers the wider market only, photos in colour. Charity named with written permission; photos used with consent."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · TRAINING & DEVELOPMENT",
+    "title": "Young people don't need an AI lecture. They need a go.",
+    "headlineLines": [
+      "Young people don't need",
+      "an AI lecture. They need a go."
+    ],
+    "summary": "Inside our free, hands-on AI session for young people at The Wickers Charity in East London, and what the wider market says about AI skills in 2027.",
+    "byline": "By MOYERA London · 6 min read · 16 December 2026",
+    "author": "MOYERA London",
+    "date": "16 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "photo",
+    "src": "/images/insights/ai-session-young-people-east-london-hero.jpg",
+    "alt": "A MOYERA facilitator talks with young people and a Wickers Charity youth worker around a meeting table, under a slide asking \"Where have you already met AI?\""
+  },
+  "blocks": [
+    {
+      "type": "facts",
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "items": [
+        {
+          "label": "When",
+          "value": "Thursday 26 November 2026, 5pm to 7pm"
+        },
+        {
+          "label": "Where",
+          "value": "The Wickers Charity, East London"
+        },
+        {
+          "label": "Who",
+          "value": "Young people aged 13 to 16"
+        },
+        {
+          "label": "Format",
+          "value": "Free, in person, eight hands-on parts"
+        }
+      ]
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: We ran a free, hands-on AI session for young people at The Wickers Charity in East London. They found where AI already shows up in their lives, practised prompting, played a safety game and built their own ideas in teams. It matters because young people already use AI every day, and employers increasingly want people who can use it with judgement.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " We ran a free, hands-on AI session for young people at The Wickers Charity in East London. They found where AI already shows up in their lives, practised prompting, played a safety game and built their own ideas in teams. It matters because young people already use AI every day, and employers increasingly want people who can use it with judgement."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-wickers",
+      "text": "The Wickers Charity works with young people in East London. On 26 November we ran a free AI pilot session there."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-plan",
+      "text": "We planned the evening around activities. The young people would try AI, make something with it and judge each other's work."
+    },
+    {
+      "type": "section",
+      "id": "what-we-did",
+      "heading": "What did we do?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The session ran from 5pm to 7pm, in person, in eight parts."
+        },
+        {
+          "type": "numbered-list",
+          "items": [
+            {
+              "text": "Welcome and icebreaker. Getting the group talking before any screens came out.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Welcome and icebreaker.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Getting the group talking before any screens came out."
+                }
+              ]
+            },
+            {
+              "text": "What AI is. A plain explanation, starting with where AI already shows up: phones, social media feeds, and study and work.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "What AI is.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A plain explanation, starting with where AI already shows up: phones, social media feeds, and study and work."
+                }
+              ]
+            },
+            {
+              "text": "Prompting challenge. Seeing how the way you ask changes the answer you get.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Prompting challenge.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Seeing how the way you ask changes the answer you get."
+                }
+              ]
+            },
+            {
+              "text": "AI music demo. Watching AI create music.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "AI music demo.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Watching AI create music."
+                }
+              ]
+            },
+            {
+              "text": "Safety game. Safe use, taught as a game rather than a list of rules.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Safety game.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Safe use, taught as a game rather than a list of rules."
+                }
+              ]
+            },
+            {
+              "text": "Team creator challenge. Teams used AI to make something of their own.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Team creator challenge.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Teams used AI to make something of their own."
+                }
+              ]
+            },
+            {
+              "text": "Team pitches and judging. Each team presented its work.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Team pitches and judging.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Each team presented its work."
+                }
+              ]
+            },
+            {
+              "text": "Careers, takeaways and feedback. Where AI skills could lead, and what the group thought of the evening.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Careers, takeaways and feedback.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Where AI skills could lead, and what the group thought of the evening."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "group-discussion",
+          "src": "/images/insights/ai-session-young-people-east-london-discussion.jpg",
+          "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening",
+          "caption": "Ask first, explain second: each part started with the group's own examples before any explanation."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-worked-best",
+      "heading": "What worked best?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "The AI music demo. It was one of the strongest parts of the evening.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The AI music demo.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " It was one of the strongest parts of the evening."
+                }
+              ]
+            },
+            {
+              "text": "Understanding prompting. The prompting challenge showed that better questions get better answers.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Understanding prompting.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The prompting challenge showed that better questions get better answers."
+                }
+              ]
+            },
+            {
+              "text": "Safety, and where AI already is. The safety game, and spotting AI in everyday life, landed well.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Safety, and where AI already is.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The safety game, and spotting AI in everyday life, landed well."
+                }
+              ]
+            },
+            {
+              "text": "Their appetite to learn. The group was keen to learn more about AI.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Their appetite to learn.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The group was keen to learn more about AI."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "appetite-to-learn",
+      "text": "The appetite to learn was there. Our job was to give it something to do."
+    },
+    {
+      "type": "section",
+      "id": "why-ai-training-matters",
+      "heading": "Why does AI training matter for young people?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young people are not waiting to be taught. In Ofcom's survey of 2,004 children, run in August and September 2026, 81% of 8 to 17-year-olds had used an AI chatbot in the past six months. Of those users, 35% use one every day and 53% use one for schoolwork or homework.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Young people are not waiting to be taught. In "
+            },
+            {
+              "type": "link",
+              "text": "Ofcom's survey of 2,004 children",
+              "href": "https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults"
+            },
+            {
+              "type": "text",
+              "text": ", run in August and September 2026, 81% of 8 to 17-year-olds had used an AI chatbot in the past six months. Of those users, 35% use one every day and 53% use one for schoolwork or homework."
+            }
+          ]
+        },
+        {
+          "type": "statistics",
+          "id": "youth-ai-stats",
+          "layout": "two-columns",
+          "ariaLabel": "Young people and AI in the UK",
+          "items": [
+            {
+              "value": "81%",
+              "label": "of 8 to 17-year-olds used an AI chatbot in the past six months"
+            },
+            {
+              "value": "40%",
+              "label": "of teenage AI users would trust an AI-written news article as much as, or more than, one by a person"
+            }
+          ],
+          "source": {
+            "text": "Sources: Ofcom, November 2026; Ofcom, May 2026",
+            "inlines": [
+              {
+                "type": "text",
+                "text": "Sources: "
+              },
+              {
+                "type": "link",
+                "text": "Ofcom, November 2026",
+                "href": "https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults"
+              },
+              {
+                "type": "text",
+                "text": "; "
+              },
+              {
+                "type": "link",
+                "text": "Ofcom, May 2026",
+                "href": "https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Using AI is not the same as judging it. Ofcom found that 40% of AI users aged 13 to 17 would trust an AI-generated news article as much as, or more than, one written by a person. 43% would trust it less.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Using AI is not the same as judging it. "
+            },
+            {
+              "type": "link",
+              "text": "Ofcom found",
+              "href": "https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives"
+            },
+            {
+              "type": "text",
+              "text": " that 40% of AI users aged 13 to 17 would trust an AI-generated news article as much as, or more than, one written by a person. 43% would trust it less."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why practical training matters. It turns everyday use into four habits: asking clear questions, checking answers, keeping personal information private and knowing when to ask a person."
+        },
+        {
+          "type": "paragraph",
+          "text": "It matters for work too. In July to September 2026, 959,000 young people aged 16 to 24 were not in education, employment or training. That is 12.7% of the age group. AI skills alone will not change that, but they are becoming part of being ready for work.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "It matters for work too. In July to September 2026, "
+            },
+            {
+              "type": "link",
+              "text": "959,000 young people aged 16 to 24",
+              "href": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026"
+            },
+            {
+              "type": "text",
+              "text": " were not in education, employment or training. That is 12.7% of the age group. AI skills alone will not change that, but they are becoming part of being ready for work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-to-expect-in-2027",
+      "heading": "What does 2027 look like for AI skills?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Employers are asking for AI skills. PwC's 2026 AI Jobs Barometer found UK job postings for specialist AI roles rose 61% in 2025, from 112,000 to 180,000. Workers with AI skills earned an average wage premium of 34.2%, up from 11% the year before.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Employers are asking for AI skills. "
+            },
+            {
+              "type": "link",
+              "text": "PwC's 2026 AI Jobs Barometer",
+              "href": "https://pwc.co.uk/press-room/press-releases/research-commentary/2026/ai-jobs-barometer-2026.html"
+            },
+            {
+              "type": "text",
+              "text": " found UK job postings for specialist AI roles rose 61% in 2025, from 112,000 to 180,000. Workers with AI skills earned an average wage premium of 34.2%, up from 11% the year before."
+            }
+          ]
+        },
+        {
+          "type": "statistics",
+          "id": "ai-jobs-stats",
+          "layout": "two-columns",
+          "ariaLabel": "AI skills in the UK jobs market",
+          "items": [
+            {
+              "value": "+61%",
+              "label": "UK job postings for specialist AI roles in 2025"
+            },
+            {
+              "value": "34.2%",
+              "label": "average UK wage premium for AI skills in 2025"
+            }
+          ],
+          "source": {
+            "text": "Source: PwC 2026 AI Jobs Barometer, June 2026",
+            "inlines": [
+              {
+                "type": "text",
+                "text": "Source: "
+              },
+              {
+                "type": "link",
+                "text": "PwC 2026 AI Jobs Barometer, June 2026",
+                "href": "https://pwc.co.uk/press-room/press-releases/research-commentary/2026/ai-jobs-barometer-2026.html"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Entry-level work is changing shape rather than disappearing. In the Institute of Student Employers' 2026 survey of 144 employers, 40% did not expect AI to replace any entry-level roles. Another 42% expected it to affect only 1 to 10%. The skills they expect to matter more are critical thinking, AI literacy, communication and adaptability.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Entry-level work is changing shape rather than disappearing. In the "
+            },
+            {
+              "type": "link",
+              "text": "Institute of Student Employers' 2026 survey",
+              "href": "https://ise.org.uk/knowledge/insights/562/entrylevel_work_reshaped_not_replaced"
+            },
+            {
+              "type": "text",
+              "text": " of 144 employers, 40% did not expect AI to replace any entry-level roles. Another 42% expected it to affect only 1 to 10%. The skills they expect to matter more are critical thinking, AI literacy, communication and adaptability."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Schools and national programmes are moving too. These dates are already set for 2027:"
+        },
+        {
+          "type": "timeline",
+          "id": "ai-and-young-people-2027",
+          "ariaLabel": "Key dates for AI skills and young people in 2027",
+          "items": [
+            {
+              "when": "Early 2027",
+              "title": "North East AI job training pilot",
+              "text": "A government pilot offers young people who are out of work and training at least six months of hands-on AI job training."
+            },
+            {
+              "when": "7 February 2027",
+              "title": "Curriculum consultation closes",
+              "text": "The public consultation on England's draft new national curriculum and first GCSE content ends."
+            },
+            {
+              "when": "Summer 2027",
+              "title": "New national curriculum published",
+              "text": "The government intends to publish the final curriculum, for first teaching from September 2028. It plans a broader computing GCSE."
+            },
+            {
+              "when": "2027 to 2028 school year",
+              "title": "AI bootcamps across England",
+              "text": "If the current pilot succeeds, a nationwide AI bootcamp programme for young people will follow."
+            }
+          ],
+          "source": {
+            "text": "Sources: GOV.UK, June 2026; GOV.UK consultation, November 2026; GOV.UK, November 2025",
+            "inlines": [
+              {
+                "type": "text",
+                "text": "Sources: "
+              },
+              {
+                "type": "link",
+                "text": "GOV.UK, June 2026",
+                "href": "https://www.gov.uk/government/news/entry-level-jobs-support-ai-bootcamps-and-tech-training-as-government-supports-young-people-into-the-jobs-of-the-future"
+              },
+              {
+                "type": "text",
+                "text": "; "
+              },
+              {
+                "type": "link",
+                "text": "GOV.UK consultation, November 2026",
+                "href": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
+              },
+              {
+                "type": "text",
+                "text": "; "
+              },
+              {
+                "type": "link",
+                "text": "GOV.UK, November 2025",
+                "href": "https://www.gov.uk/government/news/new-curriculum-to-give-young-people-the-skills-for-life-and-work"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Free support is growing as well. Through TechFirst, the government aims to give 1 million young people the chance to build skills, get confident with AI and explore tech careers. At least 400,000 will come from some of the most disadvantaged schools.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Free support is growing as well. Through "
+            },
+            {
+              "type": "link",
+              "text": "TechFirst",
+              "href": "https://www.gov.uk/guidance/techfirst-for-schools"
+            },
+            {
+              "type": "text",
+              "text": ", the government aims to give 1 million young people the chance to build skills, get confident with AI and explore tech careers. "
+            },
+            {
+              "type": "link",
+              "text": "At least 400,000",
+              "href": "https://www.gov.uk/government/news/entry-level-jobs-support-ai-bootcamps-and-tech-training-as-government-supports-young-people-into-the-jobs-of-the-future"
+            },
+            {
+              "type": "text",
+              "text": " will come from some of the most disadvantaged schools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-happens-next",
+      "heading": "What happens next?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The feedback we received on LinkedIn after the session was very positive. We are now arranging a second session with The Wickers Charity for late January or February 2027."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Running a youth programme, a charity team or a community group? MOYERA's AI training is practical and non-accredited, and built around the people in the room. Explore Training & Development or book a free Discovery Session.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Running a youth programme, a charity team or a community group? MOYERA's AI training is practical and non-accredited, and built around the people in the room. "
+        },
+        {
+          "type": "link",
+          "text": "Explore Training & Development",
+          "href": "/training-development"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "Our free session at The Wickers Charity let young people try AI, make something with it and pitch their ideas."
+        },
+        {
+          "text": "81% of 8 to 17-year-olds already use AI chatbots. What they need is judgement: asking, checking and staying safe."
+        },
+        {
+          "text": "UK demand for AI skills is rising, and employers expect entry-level work to change rather than disappear."
+        },
+        {
+          "text": "In 2027, England publishes its new curriculum and expands national AI programmes for young people."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Who was the AI session for?",
+          "answer": "It was for young people aged 13 to 16 supported by The Wickers Charity in East London. The session was free and ran in person for two hours, from 5pm to 7pm on 26 November 2026, with eight hands-on parts."
+        },
+        {
+          "question": "Why should young people learn about AI?",
+          "answer": "Most already use it. Ofcom found 81% of 8 to 17-year-olds used an AI chatbot in the six months to autumn 2026. Training helps them ask better questions, check answers, protect personal information and use AI safely for school and work."
+        },
+        {
+          "question": "What AI skills will employers want in 2027?",
+          "answer": "Employers surveyed by the Institute of Student Employers in 2026 expect critical thinking, AI literacy, communication and adaptability to matter more. PwC found UK job postings for specialist AI roles rose 61% in 2025."
+        },
+        {
+          "question": "Is MOYERA's AI training accredited?",
+          "answer": "No. MOYERA's AI training is practical and non-accredited. Sessions are built around the people taking part, their questions and the tools they use. Book a free Discovery Session to talk through what your group needs."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around the people in the room. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around the people in the room. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Eight in 10 UK children now using AI chatbots vs. two thirds of adults, Ofcom, November 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Eight in 10 UK children now using AI chatbots vs. two thirds of adults",
+              "href": "https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults"
+            },
+            {
+              "type": "text",
+              "text": ", Ofcom, November 2026"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Younger phone owners, the rise of AI, and consumption over creation, Ofcom, May 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Younger phone owners, the rise of AI, and consumption over creation",
+              "href": "https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives"
+            },
+            {
+              "type": "text",
+              "text": ", Ofcom, May 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Young people not in education, employment or training (NEET), UK: November 2026, Office for National Statistics, November 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Young people not in education, employment or training (NEET), UK: November 2026",
+              "href": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026"
+            },
+            {
+              "type": "text",
+              "text": ", Office for National Statistics, November 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "UK AI hiring and wages surge as they outpace jobs market: PwC AI Jobs Barometer, PwC UK, June 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "UK AI hiring and wages surge as they outpace jobs market: PwC AI Jobs Barometer",
+              "href": "https://pwc.co.uk/press-room/press-releases/research-commentary/2026/ai-jobs-barometer-2026.html"
+            },
+            {
+              "type": "text",
+              "text": ", PwC UK, June 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Entry-level work reshaped not replaced, Institute of Student Employers, May 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Entry-level work reshaped not replaced",
+              "href": "https://ise.org.uk/knowledge/insights/562/entrylevel_work_reshaped_not_replaced"
+            },
+            {
+              "type": "text",
+              "text": ", Institute of Student Employers, May 2026"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Education for all: a national curriculum with ambition for every child, Department for Education (GOV.UK consultation), November 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Education for all: a national curriculum with ambition for every child",
+              "href": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
+            },
+            {
+              "type": "text",
+              "text": ", Department for Education (GOV.UK consultation), November 2026"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "New curriculum to give young people the skills for life and work, Department for Education (GOV.UK), November 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "New curriculum to give young people the skills for life and work",
+              "href": "https://www.gov.uk/government/news/new-curriculum-to-give-young-people-the-skills-for-life-and-work"
+            },
+            {
+              "type": "text",
+              "text": ", Department for Education (GOV.UK), November 2025"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Entry-level jobs support, AI bootcamps and tech training as government supports young people into the jobs of the future, GOV.UK, June 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Entry-level jobs support, AI bootcamps and tech training as government supports young people into the jobs of the future",
+              "href": "https://www.gov.uk/government/news/entry-level-jobs-support-ai-bootcamps-and-tech-training-as-government-supports-young-people-into-the-jobs-of-the-future"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, June 2026"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "TechFirst for schools, GOV.UK, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "TechFirst for schools",
+              "href": "https://www.gov.uk/guidance/techfirst-for-schools"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, October 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "related",
+      "id": "related",
+      "heading": "Keep reading",
+      "slugs": [
+        "ai-training-for-employees",
+        "everyones-using-ai-almost-nobody-can-prove-its-working"
+      ]
+    }
+  ]
+}

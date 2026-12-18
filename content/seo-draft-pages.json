@@ -275,5 +275,19 @@
       "Title shortened to carry the required suffix within 60 characters (checked with Python).",
       "Visible FAQ is marked up as FAQPage from the article document."
     ]
+  },
+  "/insights/ai-session-young-people-east-london": {
+    "id": "wickers-ai-session",
+    "path": "/insights/ai-session-young-people-east-london",
+    "primaryKeyword": "AI session for young people",
+    "title": "AI session for young people in East London | MOYERA London",
+    "description": "Inside our free, hands-on AI session for young people at The Wickers Charity, and what the UK market says about AI skills in 2027.",
+    "h1": "Young people don't need an AI lecture. They need a go.",
+    "summary": "This insight describes a free, two-hour, hands-on AI session MOYERA ran for young people aged 13 to 16 at The Wickers Charity in East London, explains why practical AI training matters for young people, and summarises UK employer demand for AI skills and the dates that shape AI learning in 2027.",
+    "faqs": [],
+    "notes": [
+      "Title and description checked with Python for length.",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }
