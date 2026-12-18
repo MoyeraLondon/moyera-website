@@ -209,7 +209,7 @@ describe("retained inline implementation, aliases, compatibility copy and SEO sa
   it("publishes implementation only as a title-based section and redirects all four standalone aliases", async () => {
     expect(IMPLEMENTATION_PATH).toBe(path);
     const paths = allRoutes(data).map(route => route.path);
-    expect(paths).toHaveLength(31); expect(paths).toContain("/what-we-do"); // +2 Insights article documents (16 Dec 2026).
+    expect(paths).toHaveLength(29); expect(paths).toContain("/what-we-do");
     for (const old of ["/services/project-implementation-change-adoption", "/what-we-do/project-implementation-change-adoption", "/london/services/project-implementation-change-adoption", "/london/what-we-do/project-implementation-change-adoption"]) {
       expect(paths).not.toContain(old); expect(legacyDestination(old, data)).toBe(path);
       await expect(Page(props(old))).rejects.toThrow(`PERMANENT_REDIRECT:${path}`);
@@ -266,7 +266,7 @@ describe("retained inline implementation, aliases, compatibility copy and SEO sa
   });
   it("keeps all sample pages noindex and excludes them and section fragments from the 27-entry sitemap", async () => {
     const entries = await sitemap(); const samples = data.articles.filter(article => article.isSample).map(articlePath);
-    expect(entries).toHaveLength(29); // +1 Insights article document (9 Dec 2026). +2 (16 Dec 2026).
+    expect(entries).toHaveLength(27); // +1 Insights article document (9 Dec 2026).
     expect(entries.map(entry => entry.url).sort()).toEqual(allRoutes(data).map(route => route.path).filter(url => !samples.includes(url)).map(url => `https://moyera.com${url}`).sort());
     for (const url of samples) { expect(metadataFor(url, data).robots).toEqual({ index: false, follow: true }); expect(entries.some(entry => entry.url === `https://moyera.com${url}`)).toBe(false); }
     expect(entries.some(entry => entry.url.includes("#"))).toBe(false);
