@@ -16,6 +16,44 @@ const PILLARS = [
   { slug: "ai-strategy-governance", link: "AI Strategy, Enablement & Adoption" },
 ] as const;
 
+/** Homepage "What we do" cards: order, tone and the existing site photo for each service. */
+const WHAT_WE_DO = [
+  {
+    slug: "digital-transformation",
+    tone: "light",
+    photo: "/images/moyera-london-project-implementation-change-adoption.jpg",
+    focal: "50% 40%",
+  },
+  { slug: "ai-strategy-governance", tone: "plum", photo: null, focal: undefined },
+  {
+    slug: "training-development",
+    tone: "light",
+    photo: "/images/moyera-london-training-and-development.jpg",
+    focal: "60% 40%",
+  },
+] as const;
+
+/** Five growing squares joined by a line: the five stages of the MOYERA Method. */
+function MethodSquares() {
+  const sizes = [34, 46, 60, 76, 94];
+  let x = 0;
+  const boxes = sizes.map(size => {
+    const box = { x, size };
+    x += size + 18;
+    return box;
+  });
+  const width = x - 18;
+  const mid = 48;
+  return (
+    <svg className="rd-wwd__squares" viewBox={`-2 -2 ${width + 4} 100`} aria-hidden="true" focusable="false">
+      <line x1={boxes[0].x + boxes[0].size / 2} y1={mid} x2={boxes[4].x + boxes[4].size * 0.6} y2={mid} className="rd-wwd__squares-line" />
+      {boxes.map(box => (
+        <rect key={box.x} x={box.x} y={mid - box.size / 2} width={box.size} height={box.size} className="rd-wwd__squares-box" />
+      ))}
+    </svg>
+  );
+}
+
 export const METHOD_STEPS: readonly RdMethodStep[] = [
   {
     title: "LISTEN",
@@ -135,18 +173,29 @@ export function RdHome({ data, homeContent = defaultHome }: { data: Content; hom
       <section className="rd-sec rd-sec--white rd-sec--flush-top" id="services" aria-label="What we do">
         <div className="rd-wrap rd-stack rd-stack--40">
           <Label n="02">WHAT WE DO</Label>
-          <div className="rd-grid rd-grid--3 rd-grid--28">
-            {PILLARS.map(pillar => {
-              const service = services.find(item => item.slug === pillar.slug);
+          <div className="rd-wwd">
+            {WHAT_WE_DO.map(card => {
+              const service = services.find(item => item.slug === card.slug);
               if (!service) return null;
+              const titleId = `rd-wwd-${card.slug}`;
               return (
-                <Card tone="ivory" key={pillar.slug} className="rd-pillar">
-                  <h3 className="rd-h3">{service.title}</h3>
-                  <p className="rd-p">{service.short}</p>
-                  <Link className="rd-more" href={servicePagePath(service)} aria-label={`Explore ${service.title}`}>
-                    Explore <span aria-hidden="true">→</span>
-                  </Link>
-                </Card>
+                <article key={card.slug} className={`rd-wwd__card rd-wwd__card--${card.tone}`} aria-labelledby={titleId}>
+                  <div className="rd-wwd__body">
+                    <span className="rd-wwd__rule" aria-hidden="true" />
+                    <h3 className="rd-wwd__title" id={titleId}>
+                      {service.title}
+                    </h3>
+                    <p className="rd-wwd__text">{service.short}</p>
+                    <Link className="rd-wwd__link" href={servicePagePath(service)} aria-label={`Explore ${service.title}`}>
+                      Explore <span aria-hidden="true">→</span>
+                    </Link>
+                  </div>
+                  {card.photo ? (
+                    <Photo src={card.photo} className="rd-wwd__photo" card sizes="(max-width: 900px) 100vw, 420px" position={card.focal} />
+                  ) : (
+                    <MethodSquares />
+                  )}
+                </article>
               );
             })}
           </div>

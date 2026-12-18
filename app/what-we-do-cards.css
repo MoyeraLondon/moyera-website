@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Homepage "What we do" cards (Dec 2026 refinement, stage 1).
+   Light cards: ivory, plum sans-serif heading, green rule, natural-colour photo.
+   Middle card: solid MOYERA plum with the MOYERA Method squares.
+   Uses only the existing brand tokens from redesign.css.
+   ========================================================================== */
+
+.rd .rd-wwd {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.rd .rd-wwd__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 600px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--ivory);
+  color: var(--ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.rd .rd-wwd__card--plum { background: var(--plum); color: var(--ivory); }
+
+.rd .rd-wwd__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 44px 40px 36px;
+}
+
+.rd .rd-wwd__rule {
+  display: block;
+  width: 56px;
+  height: 4px;
+  background: var(--mint);
+  margin-bottom: 8px;
+}
+
+.rd .rd-wwd__title {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(30px, 2.8vw, 40px);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  color: var(--plum);
+  text-wrap: balance;
+}
+.rd .rd-wwd__card--plum .rd-wwd__title { color: var(--ivory); }
+
+.rd .rd-wwd__text {
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.rd .rd-wwd__card--plum .rd-wwd__text { color: rgba(247, 244, 239, 0.86); }
+
+.rd .rd-wwd__link {
+  align-self: flex-start;
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--deep);
+}
+.rd .rd-wwd__card--plum .rd-wwd__link { color: var(--mint); }
+/* The whole card is clickable; the link stays the only focus stop. */
+.rd .rd-wwd__link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.rd .rd-wwd__card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(42, 28, 46, 0.12); }
+.rd .rd-wwd__card:hover .rd-wwd__link { text-decoration: underline; text-underline-offset: 4px; }
+.rd .rd-wwd__card:focus-within { outline: 3px solid var(--mint); outline-offset: 3px; }
+.rd .rd-wwd__link:focus-visible { outline: none; }
+
+/* Photo: natural colours, no overlay, fills the rest of the card. */
+.rd .rd-wwd__photo {
+  flex: none;
+  height: 300px;
+  margin-top: auto;
+}
+
+/* MOYERA Method squares on the plum card. */
+.rd .rd-wwd__squares {
+  display: block;
+  width: calc(100% - 80px);
+  max-width: 420px;
+  height: auto;
+  margin: auto 40px 56px;
+  overflow: visible;
+}
+.rd .rd-wwd__squares-box { fill: none; stroke: var(--ivory); stroke-width: 2.5; }
+.rd .rd-wwd__squares-line { stroke: var(--mint); stroke-width: 3; }
+
+@media (max-width: 1100px) {
+  .rd .rd-wwd { gap: 18px; }
+  .rd .rd-wwd__body { padding: 36px 28px 28px; }
+  .rd .rd-wwd__squares { width: calc(100% - 56px); margin-inline: 28px; }
+}
+
+/* Tablet and phone: one card per row. */
+@media (max-width: 900px) {
+  .rd .rd-wwd { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .rd .rd-wwd__card { min-height: 0; }
+  .rd .rd-wwd__photo { height: auto; aspect-ratio: 16 / 9; }
+  .rd .rd-wwd__squares { width: min(360px, calc(100% - 56px)); margin: 12px 28px 40px; }
+}
+
+@media (max-width: 767.98px) {
+  .rd .rd-wwd__body { padding: 28px 22px 24px; gap: 12px; }
+  .rd .rd-wwd__rule { width: 44px; margin-bottom: 4px; }
+  .rd .rd-wwd__title { font-size: 28px; }
+  .rd .rd-wwd__text { font-size: 17px; }
+  .rd .rd-wwd__link { font-size: 17px; }
+  .rd .rd-wwd__photo { aspect-ratio: 3 / 2; }
+  .rd .rd-wwd__squares { width: min(300px, calc(100% - 44px)); margin: 8px 22px 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rd .rd-wwd__card { transition: none; }
+  .rd .rd-wwd__card:hover { transform: none; }
+}
