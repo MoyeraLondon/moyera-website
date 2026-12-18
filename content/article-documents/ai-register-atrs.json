@@ -1,0 +1,698 @@
+{
+  "version": 1,
+  "slug": "ai-register-atrs",
+  "source": {
+    "wordingPolicy": "Draft wording of 16 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · AI STRATEGY, ENABLEMENT & ADOPTION",
+    "title": "Start an AI register now. The questions are already coming.",
+    "headlineLines": [
+      "Start an AI register now.",
+      "The questions are already coming."
+    ],
+    "summary": "What the Algorithmic Transparency Recording Standard (ATRS) asks of UK public bodies and suppliers. And why an AI register is the cheapest control you can build.",
+    "byline": "By MOYERA London · 6 min read · 16 December 2026",
+    "author": "MOYERA London",
+    "date": "16 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "photo",
+    "src": "/images/insights/ai-register-atrs-hero.jpg",
+    "alt": "A row of computer server towers in a data room, close up.",
+    "wash": "plum"
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "ai-register-atrs-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "162",
+          "label": "algorithmic transparency records on GOV.UK in December 2026, up from 59 in May 2025"
+        },
+        {
+          "value": "3",
+          "label": "AI disclosure questions central government buyers can ask bidders. The answers are not scored"
+        }
+      ],
+      "source": {
+        "text": "Sources: ATRS records, GOV.UK, December 2026; GDS, May 2025; PPN 017, Cabinet Office, February 2025",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "ATRS records, GOV.UK, December 2026",
+            "href": "https://www.gov.uk/algorithmic-transparency-records"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "GDS, May 2025",
+            "href": "https://dataingovernment.blog.gov.uk/2025/05/08/making-the-algorithmic-transparency-recording-standard-atrs-mandatory-across-government/"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "PPN 017, Cabinet Office, February 2025",
+            "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: The ATRS is the UK government's template for explaining how public bodies use algorithmic tools, including AI. Government departments and many arm's-length bodies must publish a record for in-scope tools. The wider public sector is encouraged to. Suppliers will be asked for the details. An internal AI register gets you ready for both.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " The ATRS is the UK government's template for explaining how public bodies use algorithmic tools, including AI. Government departments and many arm's-length bodies must publish a record for in-scope tools. The wider public sector is encouraged to. Suppliers will be asked for the details. An internal AI register gets you ready for both."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "Try a simple question. Which AI tools does your organisation use, who owns each one, and which decisions do they touch?"
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "Many organisations cannot answer quickly. Central government is no exception. In November 2026 a minister said there is \"currently no central tracking\" of AI models in government. PublicTechnology reported the answer.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Many organisations cannot answer quickly. Central government is no exception. In November 2026 a minister said there is \"currently no central tracking\" of AI models in government. "
+        },
+        {
+          "type": "link",
+          "text": "PublicTechnology reported",
+          "href": "https://www.publictechnology.net/2026/11/23/government-and-politics/cabinet-office-team-plans-central-repository-of-departments-ai-use/"
+        },
+        {
+          "type": "text",
+          "text": " the answer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "The fix is not a new policy. It is a list."
+    },
+    {
+      "type": "section",
+      "id": "what-is-the-algorithmic-transparency-recording-s",
+      "heading": "What is the Algorithmic Transparency Recording Standard?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ATRS is a standard way to explain an algorithmic tool to the public. It was first published in November 2021. A record has two tiers. Tier 1 is a short summary of what the tool is and why you use it. Tier 2 adds eight detailed sections, from ownership and data to risks and impact assessments. That is set out in the ATRS guidance.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The ATRS is a standard way to explain an algorithmic tool to the public. It was first published in November 2021. A record has two tiers. Tier 1 is a short summary of what the tool is and why you use it. Tier 2 adds eight detailed sections, from ownership and data to risks and impact assessments. That is set out in the "
+            },
+            {
+              "type": "link",
+              "text": "ATRS guidance",
+              "href": "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Published records sit on GOV.UK, where anyone can read them. On 14 December 2026 the records page listed 162. In May 2025 the Government Digital Service reported 59. The number is rising fast, from a low base.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Published records sit on GOV.UK, where anyone can read them. On 14 December 2026 the "
+            },
+            {
+              "type": "link",
+              "text": "records page",
+              "href": "https://www.gov.uk/algorithmic-transparency-records"
+            },
+            {
+              "type": "text",
+              "text": " listed 162. In May 2025 the "
+            },
+            {
+              "type": "link",
+              "text": "Government Digital Service",
+              "href": "https://dataingovernment.blog.gov.uk/2025/05/08/making-the-algorithmic-transparency-recording-standard-atrs-mandatory-across-government/"
+            },
+            {
+              "type": "text",
+              "text": " reported 59. The number is rising fast, from a low base."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "who-has-to-publish-an-atrs-record",
+      "heading": "Who has to publish an ATRS record?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ATRS became mandatory for all government departments on 6 February 2024. That date comes from the scope and exemptions policy (GOV.UK, December 2024). It also covers arm's-length bodies that provide public or frontline services, or routinely interact with the public.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The ATRS became mandatory for all government departments on 6 February 2024. That date comes from the "
+            },
+            {
+              "type": "link",
+              "text": "scope and exemptions policy",
+              "href": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy/algorithmic-transparency-recording-standard-atrs-mandatory-scope-and-exemptions-policy"
+            },
+            {
+              "type": "text",
+              "text": " (GOV.UK, December 2024). It also covers arm's-length bodies that provide public or frontline services, or routinely interact with the public."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "ai-register-atrs-table-1-1",
+          "caption": "Who the ATRS applies to",
+          "columns": [
+            "Organisation",
+            "What applies"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Ministerial and non-ministerial departments",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Ministerial and non-ministerial departments",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Mandatory"
+              }
+            ],
+            [
+              {
+                "text": "Arm's-length bodies that deliver public or frontline services, or deal with the public",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Arm's-length bodies that deliver public or frontline services, or deal with the public",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Mandatory"
+              }
+            ],
+            [
+              {
+                "text": "Councils and the wider public sector",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Councils and the wider public sector",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Recommended, not mandatory"
+              }
+            ],
+            [
+              {
+                "text": "Suppliers to in-scope bodies",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Suppliers to in-scope bodies",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Not required to publish, but expected to provide the details"
+              }
+            ],
+            [
+              {
+                "text": "Charities and housing associations",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Charities and housing associations",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Not in scope. Still useful if you bid for public work"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A tool is in scope if it significantly influences a decision with public effect. It is also in scope if it deals directly with the public. Records are mandatory once a tool reaches pilot or production. Exemptions exist, for example for national security. But the policy says cases where nothing can be published are \"expected to be unusual\"."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-does-the-atrs-mean-for-suppliers",
+      "heading": "What does the ATRS mean for suppliers?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most public sector AI comes from a supplier. The policy says many public sector tools \"will involve an external supplier in some form\". Suppliers \"should be comfortable with this level of transparency\". Buyers are told to make that clear in their invitation to tender."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ATRS guidance tells public teams to ask their commercial contact for the details. If a supplier is reluctant, it suggests walking them through the template. It notes the template asks for information \"at a general level\", to protect intellectual property."
+        },
+        {
+          "type": "paragraph",
+          "text": "A second rule points the same way. Under PPN 017 (Cabinet Office, February 2025), central government buyers can ask bidders three questions. Did you use AI to help write your tender, and where? Is AI part of the service you would deliver? The answers are \"for information only\" and must not be scored. Using AI is \"not prohibited\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "A second rule points the same way. Under "
+            },
+            {
+              "type": "link",
+              "text": "PPN 017",
+              "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+            },
+            {
+              "type": "text",
+              "text": " (Cabinet Office, February 2025), central government buyers can ask bidders three questions. Did you use AI to help write your tender, and where? Is AI part of the service you would deliver? The answers are \"for information only\" and must not be scored. Using AI is \"not prohibited\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you sell to government, expect these questions. If you cannot answer them in an afternoon, that is your gap."
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "quote-3",
+      "text": "You cannot govern AI tools you have not listed."
+    },
+    {
+      "type": "section",
+      "id": "why-is-an-ai-register-the-cheapest-control-you-c",
+      "heading": "Why is an AI register the cheapest control you can build?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Policies, risk assessments and training all start with the same question: what are we using? A register answers it once and keeps the answer current. It costs a spreadsheet and an owner. In return you get:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "A starting point for risk. You can see which tools touch personal data or decisions about people.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "A starting point for risk.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " You can see which tools touch personal data or decisions about people."
+                }
+              ]
+            },
+            {
+              "text": "Faster answers. ATRS records, PPN 017 questions, audits and information requests draw on the same facts.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Faster answers.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " ATRS records, PPN 017 questions, audits and information requests draw on the same facts."
+                }
+              ]
+            },
+            {
+              "text": "Fewer surprises. Tools that teams adopt on their own show up early, not after an incident.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Fewer surprises.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Tools that teams adopt on their own show up early, not after an incident."
+                }
+              ]
+            },
+            {
+              "text": "Clear ownership. Each tool has a named role responsible for it. The ATRS asks for this too.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Clear ownership.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Each tool has a named role responsible for it. The ATRS asks for this too."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "how-do-you-build-an-ai-register",
+      "heading": "How do you build an AI register?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Keep it small and keep it moving. This is The MOYERA Method applied to a register."
+        },
+        {
+          "type": "step-cards",
+          "id": "ai-register-atrs-steps",
+          "ariaLabel": "Five steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "Listen",
+              "text": "Ask each team which AI tools they use, including free ones."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Align",
+              "text": "Agree what counts as an AI tool and who owns the register."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Build",
+              "text": "Record purpose, owner, supplier, data, decisions and status."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Prove",
+              "text": "Check high-risk entries against your risk process and the ATRS."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Sustain",
+              "text": "Review every quarter and add new tools at the point of purchase."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For each tool, note three things. Does it use personal data? Does it influence decisions about people? Who checks its outputs? Those three answers tell you where to focus."
+        },
+        {
+          "type": "self-check",
+          "id": "ai-register-atrs-check",
+          "heading": "MOYERA AI register check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "We have one list of the AI tools in use.",
+            "The list includes free tools staff use on their own.",
+            "Each tool has a named owner role.",
+            "We know which tools use personal data.",
+            "We know which tools influence decisions about people.",
+            "We know the supplier behind each tool.",
+            "We could answer PPN 017's three questions within a day.",
+            "Someone reviews the list at least every quarter."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Ready. Keep the register current and link it to procurement."
+            },
+            {
+              "min": 4,
+              "text": "A good start. Fill the gaps on ownership and data before your next bid or audit."
+            },
+            {
+              "min": 0,
+              "text": "Start with a list. One spreadsheet and one owner this month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "If your team cannot yet say which AI tools it uses, start there. MOYERA London can help you build an AI register, agree ownership and set proportionate controls. Explore AI Strategy, Enablement & Adoption or book a free Discovery Session.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "If your team cannot yet say which AI tools it uses, start there. MOYERA London can help you build an AI register, agree ownership and set proportionate controls. "
+        },
+        {
+          "type": "link",
+          "text": "Explore AI Strategy, Enablement & Adoption",
+          "href": "https://moyera.com/ai-strategy-governance"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "https://moyera.com/contact"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "The ATRS is mandatory for government departments and for arm's-length bodies that serve or deal with the public."
+        },
+        {
+          "text": "The wider public sector is encouraged to use it, and suppliers are expected to provide the details."
+        },
+        {
+          "text": "PPN 017 lets central government buyers ask how you use AI. The answers are not scored."
+        },
+        {
+          "text": "An AI register with owners, data and decisions is the cheapest way to be ready."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is the Algorithmic Transparency Recording Standard?",
+          "answer": "The ATRS is a UK government template for explaining how public bodies use algorithmic tools, including AI. A record has a short summary and a detailed section covering ownership, data, risks and impact assessments. Published records sit on GOV.UK, where anyone can read them."
+        },
+        {
+          "question": "Who must publish an ATRS record?",
+          "answer": "All UK government departments, plus arm's-length bodies that provide public or frontline services or routinely deal with the public. It covers tools that significantly influence decisions with public effect, or that deal directly with the public. Records are due once a tool reaches pilot. The wider public sector is encouraged to use it."
+        },
+        {
+          "question": "Do suppliers have to complete ATRS records?",
+          "answer": "No. The public body publishes the record. But the policy expects suppliers to accept this transparency. Buyers are told to say so in tenders. Suppliers should expect to provide details of the tool, the data it uses and its risks."
+        },
+        {
+          "question": "What is the difference between an AI register and an ATRS record?",
+          "answer": "An AI register is your internal list of every AI tool in use, with owners, data and risks. An ATRS record is a public explanation of one in-scope tool. A good register makes ATRS records, procurement answers and audits much quicker to produce."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. We help organisations adopt AI with clear ownership and proportionate controls. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. We help organisations adopt AI with clear ownership and proportionate controls. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Algorithmic Transparency Recording Standard (ATRS) mandatory scope and exemptions policy, GOV.UK, December 2024",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Algorithmic Transparency Recording Standard (ATRS) mandatory scope and exemptions policy",
+              "href": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy/algorithmic-transparency-recording-standard-atrs-mandatory-scope-and-exemptions-policy"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, December 2024"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Find out how algorithmic tools are used in public organisations (ATRS records), GOV.UK, accessed December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Find out how algorithmic tools are used in public organisations (ATRS records)",
+              "href": "https://www.gov.uk/algorithmic-transparency-records"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, accessed December 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Making the Algorithmic Transparency Recording Standard (ATRS) mandatory across government, Government Digital Service, May 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Making the Algorithmic Transparency Recording Standard (ATRS) mandatory across government",
+              "href": "https://dataingovernment.blog.gov.uk/2025/05/08/making-the-algorithmic-transparency-recording-standard-atrs-mandatory-across-government/"
+            },
+            {
+              "type": "text",
+              "text": ", Government Digital Service, May 2025"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Algorithmic Transparency Recording Standard: guidance for public sector bodies, GOV.UK, updated May 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Algorithmic Transparency Recording Standard: guidance for public sector bodies",
+              "href": "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+            },
+            {
+              "type": "text",
+              "text": ", GOV.UK, updated May 2025"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "PPN 017: Improving transparency of AI use in procurement, Cabinet Office, February 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "PPN 017: Improving transparency of AI use in procurement",
+              "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+            },
+            {
+              "type": "text",
+              "text": ", Cabinet Office, February 2025"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Cabinet Office team plans central repository of departments' AI use, PublicTechnology, November 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Cabinet Office team plans central repository of departments' AI use",
+              "href": "https://www.publictechnology.net/2026/11/23/government-and-politics/cabinet-office-team-plans-central-repository-of-departments-ai-use/"
+            },
+            {
+              "type": "text",
+              "text": ", PublicTechnology, November 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

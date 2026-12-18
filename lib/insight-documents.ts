@@ -1,11 +1,15 @@
 import aiValue from "../content/article-documents/everyones-using-ai-almost-nobody-can-prove-its-working.json";
 import aiTraining from "../content/article-documents/ai-training-for-employees.json";
+import aiRegister from "../content/article-documents/ai-register-atrs.json";
+import auAiStrategy from "../content/article-documents/african-union-ai-strategy.json";
 import type { ArticleDocument } from "../components/PdfInsightArticle";
 
 /** Every Insights article laid out like the approved live article, by slug. */
 export const INSIGHT_DOCUMENTS: Readonly<Record<string, ArticleDocument>> = {
   [aiValue.slug]: aiValue as unknown as ArticleDocument,
   [aiTraining.slug]: aiTraining as unknown as ArticleDocument,
+  [aiRegister.slug]: aiRegister as unknown as ArticleDocument,
+  [auAiStrategy.slug]: auAiStrategy as unknown as ArticleDocument,
 };
 
 export function insightDocument(slug: string): ArticleDocument | undefined {

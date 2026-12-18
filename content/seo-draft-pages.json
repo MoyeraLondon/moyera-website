@@ -275,5 +275,33 @@
       "Title shortened to carry the required suffix within 60 characters (checked with Python).",
       "Visible FAQ is marked up as FAQPage from the article document."
     ]
+  },
+  "/insights/ai-register-atrs": {
+    "id": "ai-register-atrs",
+    "path": "/insights/ai-register-atrs",
+    "primaryKeyword": "Algorithmic Transparency Recording Standard",
+    "title": "ATRS and AI registers: what to know | MOYERA London",
+    "description": "What the Algorithmic Transparency Recording Standard (ATRS) means for UK public bodies and their suppliers, and how to build a simple AI register.",
+    "h1": "Start an AI register now. The questions are already coming.",
+    "summary": "This insight explains the Algorithmic Transparency Recording Standard: who must publish records, what it expects of suppliers, how PPN 017 AI disclosure questions fit alongside it, and how to build a simple internal AI register with owners, data and decisions.",
+    "faqs": [],
+    "notes": [
+      "Title 51 characters and description 146 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
+  },
+  "/insights/african-union-ai-strategy": {
+    "id": "african-union-ai-strategy",
+    "path": "/insights/african-union-ai-strategy",
+    "primaryKeyword": "African Union AI strategy",
+    "title": "African Union AI strategy: who delivers it? | MOYERA London",
+    "description": "The African Union AI strategy runs to 2030. What it means for governments, why AI strategies stall at delivery, and the skills ministries need.",
+    "h1": "Africa has an AI strategy. Now it needs people to deliver it.",
+    "summary": "This insight explains the African Union Continental AI Strategy, its 2025 to 2030 phases, why national AI strategies stall at delivery, and the delivery capabilities governments need: project management, data governance, supplier management, change and evaluation.",
+    "faqs": [],
+    "notes": [
+      "Title 59 characters and description 143 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }
