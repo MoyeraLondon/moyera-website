@@ -128,5 +128,33 @@
     "readingTime": "6 min read",
     "isSample": false,
     "publicationDate": "2026-12-16"
+  },
+  {
+    "slug": "mauritius-digital-transformation-blueprint",
+    "title": "Mauritius has a digital blueprint. Delivery is the hard part.",
+    "category": "Digital Transformation",
+    "excerpt": "What the Mauritius Digital Transformation Blueprint 2025-2029 means for ministries, and why skills, process redesign and delivery decide whether it lands.",
+    "label": "Perspective",
+    "image": "/images/insights/mauritius-digital-transformation-blueprint-card.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "23 December 2026",
+    "readingTime": "5 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-23"
+  },
+  {
+    "slug": "ppn-017-ai-disclosure",
+    "title": "Bidding for public work? Be ready for the AI question.",
+    "category": "AI Governance",
+    "excerpt": "What PPN 017 lets UK public buyers ask about AI in your tender, and how a one-page AI-use statement makes the answers easy.",
+    "label": "Perspective",
+    "image": "/images/insights/ppn-017-ai-disclosure-card.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "23 December 2026",
+    "readingTime": "5 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-23"
   }
 ]

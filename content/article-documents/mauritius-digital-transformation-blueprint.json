@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "slug": "mauritius-digital-transformation-blueprint",
+  "source": {
+    "wordingPolicy": "Draft wording of 23 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · DIGITAL TRANSFORMATION & IMPLEMENTATION",
+    "title": "Mauritius has a digital blueprint. Delivery is the hard part.",
+    "headlineLines": [
+      "Mauritius has a digital blueprint.",
+      "Delivery is the hard part."
+    ],
+    "summary": "What the Mauritius Digital Transformation Blueprint 2025-2029 means for ministries, and why skills, process redesign and delivery decide whether it lands.",
+    "byline": "By MOYERA London · 5 min read · 23 December 2026",
+    "author": "MOYERA London",
+    "date": "23 December 2026",
+    "readingTime": "5 min read"
+  },
+  "hero": {
+    "type": "chart",
+    "title": "Strong networks. A smaller digital economy.",
+    "ariaLabel": "Bar chart: fibre-to-the-home coverage is 99%; ICT's contribution to GDP is 5.6%.",
+    "rows": [
+      {
+        "label": "Fibre-to-the-home coverage",
+        "value": 99,
+        "display": "99%"
+      },
+      {
+        "label": "ICT contribution to GDP",
+        "value": 5.6,
+        "display": "5.6%"
+      }
+    ],
+    "caption": "Baselines stated in A Blueprint for Mauritius, MITCI, May 2025."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "mauritius-digital-transformation-blueprint-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "4 + 5",
+          "label": "strategic pillars and enablers in the Blueprint, from infrastructure to data and AI"
+        },
+        {
+          "value": "76",
+          "label": "Mauritius's E-Government rank, the starting point the Blueprint itself gives"
+        }
+      ],
+      "source": {
+        "text": "Source: MITCI, A Blueprint for Mauritius, May 2025 (pp.13-14, 20)",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Source: "
+          },
+          {
+            "type": "link",
+            "text": "MITCI, A Blueprint for Mauritius, May 2025",
+            "href": "https://mitci.govmu.org/mitci/wp-content/uploads/2025/06/Blueprint-for-Mauritius-2025.pdf"
+          },
+          {
+            "type": "text",
+            "text": " (pp.13-14, 20)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: The Mauritius Digital Transformation Blueprint 2025-2029 is the government's plan for digital public services. It has four pillars and five enablers, including one login through Mobile ID and a unified portal. It also names its own risks: skills shortages, fragmented systems and weak coordination. Ministries that plan for those risks will deliver faster.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " The Mauritius Digital Transformation Blueprint 2025-2029 is the government's plan for digital public services. It has four pillars and five enablers, including one login through Mobile ID and a unified portal. It also names its own risks: skills shortages, fragmented systems and weak coordination. Ministries that plan for those risks will deliver faster."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "Mauritius starts from a strong position. Its own Blueprint reports 99% fibre-to-the-home coverage and mobile penetration above 175%."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "But cables are not services. The same document names what holds delivery back: skills shortages, fragmented systems and weak coordination between ministries."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "For a ministry, the question is no longer whether to go digital. It is how to deliver."
+    },
+    {
+      "type": "section",
+      "id": "what-is-the-blueprint",
+      "heading": "What is the Mauritius Digital Transformation Blueprint?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In May 2025 the Ministry of Information Technology, Communication and Innovation (MITCI) published its plan. It is called A Blueprint for Mauritius: A Bridge to the Future. The President launched it on 26 May 2025. Its cover says it covers 2025-2029, though the launch speech said the work \"does not end in 2029\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "In May 2025 the Ministry of Information Technology, Communication and Innovation (MITCI) published its plan. It is called "
+            },
+            {
+              "type": "link",
+              "text": "A Blueprint for Mauritius: A Bridge to the Future",
+              "href": "https://mitci.govmu.org/mitci/wp-content/uploads/2025/06/Blueprint-for-Mauritius-2025.pdf"
+            },
+            {
+              "type": "text",
+              "text": ". The President "
+            },
+            {
+              "type": "link",
+              "text": "launched it on 26 May 2025",
+              "href": "https://president.govmu.org/president/wp-content/uploads/2025/06/18.-26-May-2025-Launch-of-IT-blueprint.pdf"
+            },
+            {
+              "type": "text",
+              "text": ". Its cover says it covers 2025-2029, though the launch speech said the work \"does not end in 2029\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The plan rests on four pillars, supported by five enablers."
+        },
+        {
+          "type": "table",
+          "id": "what-is-the-blueprint-table",
+          "caption": "Pillars and enablers in the Blueprint",
+          "columns": [
+            "Part",
+            "What it covers"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Pillar 1: The Foundation",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Pillar 1: The Foundation",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "State-of-the-art info-structure: networks, data centres and digital public services"
+              }
+            ],
+            [
+              {
+                "text": "Pillar 2: Human Capital",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Pillar 2: Human Capital",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Digital skills for all, including citizens and public officers"
+              }
+            ],
+            [
+              {
+                "text": "Pillar 3: Economy",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Pillar 3: Economy",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Innovation and private sector growth"
+              }
+            ],
+            [
+              {
+                "text": "Pillar 4: Planet",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Pillar 4: Planet",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "A sustainable and resilient digital future"
+              }
+            ],
+            [
+              {
+                "text": "Five enablers",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Five enablers",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Digital public infrastructure; legal and regulatory reform; institutional governance; cyber resilience and trust; data governance and AI"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "what-it-means-for-ministries",
+      "heading": "What does the Blueprint mean for ministries?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "More than a new website. Four commitments change how ministries work:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            {
+              "text": "Digital by default. A National Digital Services Framework will make it mandatory for public services to follow digital-by-default, once-only data collection, services built around life events and mobile-first access.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Digital by default.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A National Digital Services Framework will make it mandatory for public services to follow digital-by-default, once-only data collection, services built around life events and mobile-first access."
+                }
+              ]
+            },
+            {
+              "text": "One login. Citizens will use Digital ID or Mobile ID to reach services through the Unified Government Portal and a planned Government Super App.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "One login.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " Citizens will use Digital ID or Mobile ID to reach services through the Unified Government Portal and a planned Government Super App."
+                }
+              ]
+            },
+            {
+              "text": "Required training. The Blueprint says public officials will be required to complete training in Digital Leadership.",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Required training.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " The Blueprint says public officials will be required to complete training in Digital Leadership."
+                }
+              ]
+            },
+            {
+              "text": "New delivery bodies. A National Digital Transformation Bureau will run ICT projects and is meant to become a \"GovTech-style delivery unit\".",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "New delivery bodies.",
+                  "marks": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " A National Digital Transformation Bureau will run ICT projects and is meant to become a \"GovTech-style delivery unit\"."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "AI sits inside the same plan. In April 2026 the MITCI AI Unit launched a National AI Strategy and FAIR ethics guidelines. UNDP supported the work. The AI Unit describes itself as a vehicle for the Blueprint.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "AI sits inside the same plan. In April 2026 the MITCI AI Unit launched a National AI Strategy and FAIR ethics guidelines. UNDP "
+            },
+            {
+              "type": "link",
+              "text": "supported the work",
+              "href": "https://www.undp.org/mauritius-seychelles/press-releases/mauritius-launches-national-ai-strategy-and-fair-guidelines-supported-undp"
+            },
+            {
+              "type": "text",
+              "text": ". The "
+            },
+            {
+              "type": "link",
+              "text": "AI Unit",
+              "href": "https://aim.govmu.org/aim/"
+            },
+            {
+              "type": "text",
+              "text": " describes itself as a vehicle for the Blueprint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "why-plans-stall",
+      "heading": "Why do digital government plans stall at delivery?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Blueprint is unusually frank about this. It lists \"skills shortages and insufficient training in cybersecurity, AI, and service design\". It also says the institutional system, resources and skills \"are presently inadequate\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other official sources point the same way. The Pay Research Bureau's 2026 review quotes a ministry's concern. It cites \"the slower than expected pace of digital transformation in the Public Sector\". It notes that a human resource planning exercise for digital skills \"has not been conducted as at date\". It recommends one, and training to prepare public sector staff for AI.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Other official sources point the same way. The "
+            },
+            {
+              "type": "link",
+              "text": "Pay Research Bureau's 2026 review",
+              "href": "https://prb2026.govmu.org/downloads/volume1/digital.pdf"
+            },
+            {
+              "type": "text",
+              "text": " quotes a ministry's concern. It cites \"the slower than expected pace of digital transformation in the Public Sector\". It notes that a human resource planning exercise for digital skills \"has not been conducted as at date\". It recommends one, and training to prepare public sector staff for AI."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "History adds a warning. Mauritius published an AI strategy in 2018. The OECD's policy database says it \"lacked detailed implementation plans\". A second strategy will need delivery the first did not get.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "History adds a warning. Mauritius published an AI strategy in 2018. The "
+            },
+            {
+              "type": "link",
+              "text": "OECD's policy database",
+              "href": "https://oecd.ai/en/dashboards/policy-initiatives/mauritius-artificial-intelligence-ai-strategy-7829"
+            },
+            {
+              "type": "text",
+              "text": " says it \"lacked detailed implementation plans\". A second strategy will need delivery the first did not get."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "why-plans-stall-quote",
+      "text": "A portal is a front door. The work happens in the processes behind it."
+    },
+    {
+      "type": "section",
+      "id": "where-to-start",
+      "heading": "Where should a ministry start?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start with one service, not the whole ministry. Pick one that many people use and that still runs on paper. Then work through it in five steps. We use the same method, The MOYERA Method, across all our work."
+        },
+        {
+          "type": "step-cards",
+          "id": "where-to-start-steps",
+          "ariaLabel": "Steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "Listen",
+              "text": "Map the service as citizens and staff live it today, paper steps included."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Align",
+              "text": "Name an owner. Agree which data you will collect once, and what success means."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Build",
+              "text": "Redesign the process before you digitise it. Train the staff who run it."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Prove",
+              "text": "Track take-up, processing time and errors against a baseline."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Sustain",
+              "text": "Leave the ministry team owning the service, with the skills to improve it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Skip the redesign and you put an old, slow process online. The Blueprint's once-only and life-event rules only work if someone changes the process first."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "how-to-measure",
+      "heading": "How will you know the Blueprint is working?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Blueprint says monitoring and evaluation are \"embedded across all stages\". The Minister's foreword sets the test. Progress is measured \"not by how many systems we digitalise, but by how many lives we improve\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "For one service, track four numbers before launch and every quarter after. They are time to complete, share of applications made online, error rate and staff hours per case. The Pay Research Bureau also recommends key performance indicators for digital work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick one service you are planning to digitise. Tick each statement that is true today."
+        },
+        {
+          "type": "self-check",
+          "id": "mauritius-digital-transformation-blueprint-check",
+          "heading": "Ministry service readiness check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "We have picked one high-volume service to start with.",
+            "We have mapped that service as citizens experience it today.",
+            "A named senior official owns the redesign.",
+            "We know which data we ask citizens for more than once.",
+            "Staff who run the service have had practical digital training.",
+            "We have measured today's processing time and error rate.",
+            "We have agreed what success looks like in 12 months.",
+            "Someone is responsible for the service after go-live."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Strong foundations. Keep measuring and share what works."
+            },
+            {
+              "min": 4,
+              "text": "A workable start. Fill the gaps before you build."
+            },
+            {
+              "min": 0,
+              "text": "High delivery risk. Fix ownership and the baseline first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Is your ministry or institution planning its next digital service? The hard part is usually process, skills and ownership, not the software. Explore Digital Transformation & Implementation or book a free Discovery Session to find where your delivery gaps are.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Is your ministry or institution planning its next digital service? The hard part is usually process, skills and ownership, not the software. "
+        },
+        {
+          "type": "link",
+          "text": "Explore Digital Transformation & Implementation",
+          "href": "/digital-transformation-implementation"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " to find where your delivery gaps are."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "The Blueprint sets four pillars and five enablers for 2025-2029, including Mobile ID and a unified portal."
+        },
+        {
+          "text": "It names its own risks: skills shortages, fragmented systems and weak coordination."
+        },
+        {
+          "text": "Start with one high-volume service. Redesign the process before you digitise it."
+        },
+        {
+          "text": "Measure time, take-up, errors and staff hours before launch, then every quarter."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is the Mauritius Digital Transformation Blueprint?",
+          "answer": "It is the government's digital plan for 2025-2029, published by the Ministry of Information Technology, Communication and Innovation in May 2025. It has four pillars (infrastructure, skills, economy and sustainability) and five enablers, including data governance and AI. It covers services such as Mobile ID and a unified government portal."
+        },
+        {
+          "question": "Who is responsible for delivering it?",
+          "answer": "The Ministry of Information Technology, Communication and Innovation leads it. The Blueprint creates delivery bodies, including a National Digital Transformation Bureau for ICT projects, a Data Management Office and an AI Unit. Each ministry still owns its own services and the staff who run them."
+        },
+        {
+          "question": "Does Mauritius have a national AI strategy?",
+          "answer": "Yes. The MITCI AI Unit launched a National AI Strategy and FAIR ethics guidelines in April 2026, with support from UNDP. An earlier AI strategy was published in 2018. The OECD's policy database says that earlier strategy lacked detailed implementation plans."
+        },
+        {
+          "question": "What skills do ministries need for digital transformation?",
+          "answer": "The Blueprint names shortages in cybersecurity, AI and service design. Ministries also need project delivery, process redesign, data management and change skills. The Blueprint says public officials will be required to complete Digital Leadership training, and the Pay Research Bureau recommends a human resource planning exercise."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "A Blueprint for Mauritius: A Bridge to the Future (Digital Transformation 2025-2029), Ministry of Information Technology, Communication and Innovation, May 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "A Blueprint for Mauritius: A Bridge to the Future (Digital Transformation 2025-2029)",
+              "href": "https://mitci.govmu.org/mitci/wp-content/uploads/2025/06/Blueprint-for-Mauritius-2025.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", Ministry of Information Technology, Communication and Innovation, May 2025"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Speech at the launch of the Digital Transformation Blueprint, Office of the President of the Republic of Mauritius, May 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Speech at the launch of the Digital Transformation Blueprint",
+              "href": "https://president.govmu.org/president/wp-content/uploads/2025/06/18.-26-May-2025-Launch-of-IT-blueprint.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", Office of the President of the Republic of Mauritius, May 2025"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Mauritius launches National AI Strategy and FAIR Guidelines supported by UNDP, UNDP Mauritius and Seychelles, April 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Mauritius launches National AI Strategy and FAIR Guidelines supported by UNDP",
+              "href": "https://www.undp.org/mauritius-seychelles/press-releases/mauritius-launches-national-ai-strategy-and-fair-guidelines-supported-undp"
+            },
+            {
+              "type": "text",
+              "text": ", UNDP Mauritius and Seychelles, April 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "AI Unit, Ministry of Information Technology, Communication and Innovation, accessed December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "AI Unit",
+              "href": "https://aim.govmu.org/aim/"
+            },
+            {
+              "type": "text",
+              "text": ", Ministry of Information Technology, Communication and Innovation, accessed December 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Digitalisation and Artificial Intelligence Readiness (chapter 15, Volume 1), Pay Research Bureau, 2026 Pay Review, December 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Digitalisation and Artificial Intelligence Readiness (chapter 15, Volume 1)",
+              "href": "https://prb2026.govmu.org/downloads/volume1/digital.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", Pay Research Bureau, 2026 Pay Review, December 2025"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Mauritius Artificial Intelligence (AI) Strategy, OECD.AI Policy Navigator, December 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Mauritius Artificial Intelligence (AI) Strategy",
+              "href": "https://oecd.ai/en/dashboards/policy-initiatives/mauritius-artificial-intelligence-ai-strategy-7829"
+            },
+            {
+              "type": "text",
+              "text": ", OECD.AI Policy Navigator, December 2025"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

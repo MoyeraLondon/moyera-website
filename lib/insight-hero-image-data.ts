@@ -225,5 +225,165 @@ export const INSIGHT_HERO_IMAGES = [
         "58332ecf4c8d"
       ]
     ]
+  },
+  {
+    "role": "insights-mauritius-digital-transformation-blueprint-card",
+    "basename": "moyera-london-insights-mauritius-digital-transformation-blueprint-card",
+    "alt": "Plum graphic with two lilac bars and fine curved lines, for MOYERA's insight on the Mauritius Digital Transformation Blueprint.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/mauritius-digital-transformation-blueprint-card.jpg",
+      "/images/insights/mauritius-digital-transformation-blueprint-card.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "b9a3ea8ee8b8",
+        "b0fdd6a310b8",
+        null,
+        "62440a463294"
+      ],
+      [
+        480,
+        270,
+        "e352fb8cab6f",
+        "49d94bc64dba",
+        null,
+        "00e0bb6fadf2"
+      ],
+      [
+        640,
+        360,
+        "6dc56de469f5",
+        "124d6225c4b2",
+        null,
+        "babcc2ca3605"
+      ],
+      [
+        900,
+        506,
+        "5a23a16217d9",
+        "53065f7987e5",
+        null,
+        "857f89c07d56"
+      ],
+      [
+        1024,
+        576,
+        "9c3b7b26e367",
+        "cf1459c09ca8",
+        null,
+        "49fbe0a60739"
+      ],
+      [
+        1200,
+        675,
+        "e7946472361b",
+        "53a8f5245c18",
+        null,
+        "5092a690b291"
+      ],
+      [
+        1280,
+        720,
+        "fafc6dcbc031",
+        "6ffded79535a",
+        null,
+        "87c5094b56bb"
+      ],
+      [
+        1600,
+        900,
+        "b665c10b0dda",
+        "a8371d8bad44",
+        null,
+        "cdb9b12e4ca9"
+      ]
+    ]
+  },
+  {
+    "role": "insights-ppn-017-ai-disclosure-card",
+    "basename": "moyera-london-insights-ppn-017-ai-disclosure-card",
+    "alt": "Plum graphic with lilac bars and fine curved lines, for MOYERA's insight on PPN 017 and AI questions in public tenders.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/ppn-017-ai-disclosure-card.jpg",
+      "/images/insights/ppn-017-ai-disclosure-card.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "5aa99bbcd988",
+        "56f0c2b54cc7",
+        null,
+        "4f905aaa8511"
+      ],
+      [
+        480,
+        270,
+        "952f4f795240",
+        "2f828a576e8f",
+        null,
+        "5c340129bcb2"
+      ],
+      [
+        640,
+        360,
+        "51aa4f18bf6c",
+        "2e3e99511bad",
+        null,
+        "87575753a648"
+      ],
+      [
+        900,
+        506,
+        "2643638b4c08",
+        "bbfb7ee72328",
+        null,
+        "17cfd9badec1"
+      ],
+      [
+        1024,
+        576,
+        "cd0b9aafb0a3",
+        "fe41f54f03d9",
+        null,
+        "fcd5e4500f2e"
+      ],
+      [
+        1200,
+        675,
+        "a42cf52c141a",
+        "3cd5124999ea",
+        null,
+        "f7af064eff5d"
+      ],
+      [
+        1280,
+        720,
+        "76069af178b0",
+        "2a62b3415b06",
+        null,
+        "4f4dda579eee"
+      ],
+      [
+        1600,
+        900,
+        "838745317dc6",
+        "8d631c10dfd3",
+        null,
+        "dcc0b672f75d"
+      ]
+    ]
   }
 ] as const satisfies readonly ImageDeliveryAsset[];
