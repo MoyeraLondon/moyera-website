@@ -21,6 +21,12 @@ HEROES = [
     {"role": "insights-ai-session-young-people-east-london-discussion", "slug": "ai-session-young-people-east-london-discussion",
      "master": "public/images/insights/ai-session-young-people-east-london-discussion.jpg",
      "alt": "The MOYERA facilitator leads a group discussion at the table, laptop open, with young people listening"},
+    {"role": "insights-mauritius-digital-transformation-blueprint-card", "slug": "mauritius-digital-transformation-blueprint-card",
+     "master": "public/images/insights/mauritius-digital-transformation-blueprint-card.jpg",
+     "alt": "Plum graphic with two lilac bars and fine curved lines, for MOYERA's insight on the Mauritius Digital Transformation Blueprint."},
+    {"role": "insights-ppn-017-ai-disclosure-card", "slug": "ppn-017-ai-disclosure-card",
+     "master": "public/images/insights/ppn-017-ai-disclosure-card.jpg",
+     "alt": "Plum graphic with lilac bars and fine curved lines, for MOYERA's insight on PPN 017 and AI questions in public tenders."},
 ]
 AVIF = features.check("avif")
 assets = []

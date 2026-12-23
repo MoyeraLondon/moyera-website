@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "slug": "ppn-017-ai-disclosure",
+  "source": {
+    "wordingPolicy": "Draft wording of 23 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · AI STRATEGY, ENABLEMENT & ADOPTION",
+    "title": "Bidding for public work? Be ready for the AI question.",
+    "headlineLines": [
+      "Bidding for public work?",
+      "Be ready for the AI question."
+    ],
+    "summary": "What PPN 017 lets UK public buyers ask about AI in your tender, and how a one-page AI-use statement makes the answers easy.",
+    "byline": "By MOYERA London · 5 min read · 23 December 2026",
+    "author": "MOYERA London",
+    "date": "23 December 2026",
+    "readingTime": "5 min read"
+  },
+  "hero": {
+    "type": "chart",
+    "title": "What PPN 017 lets buyers ask",
+    "ariaLabel": "Chart: buyers can add 3 optional AI disclosure questions to a tender; 0 of them may be scored.",
+    "rows": [
+      {
+        "label": "Optional AI questions buyers can add",
+        "value": 100,
+        "display": "3"
+      },
+      {
+        "label": "Questions that may be scored",
+        "value": 0,
+        "display": "0"
+      }
+    ],
+    "caption": "Annex B, PPN 017, Cabinet Office, February 2025. Answers are for information only."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "ppn-017-ai-disclosure-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "3",
+          "label": "optional AI disclosure questions central government buyers can add to a tender"
+        },
+        {
+          "value": "£385bn",
+          "label": "spent each year by UK public bodies, by the Cabinet Office's count"
+        }
+      ],
+      "source": {
+        "text": "Sources: PPN 017, Cabinet Office, February 2025; Procurement Act 2023: a short guide for senior leaders, Cabinet Office, updated October 2026",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "PPN 017, Cabinet Office, February 2025",
+            "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "Procurement Act 2023: a short guide for senior leaders, Cabinet Office, updated October 2026",
+            "href": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-senior-leaders-html"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: PPN 017 is Cabinet Office guidance on AI in public procurement. Since 24 February 2025, central government buyers can ask whether you used AI to write your tender. They can also ask whether AI is part of your service. The answers are for information only and should not be scored. Using AI is allowed. Accurate, checked answers are what count.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "The short answer:",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " PPN 017 is Cabinet Office guidance on AI in public procurement. Since 24 February 2025, central government buyers can ask whether you used AI to write your tender. They can also ask whether AI is part of your service. The answers are for information only and should not be scored. Using AI is allowed. Accurate, checked answers are what count."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "AI can draft a tender response in minutes. Public buyers know this."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "Cabinet Office guidance now gives central government buyers three standard questions about it. Many suppliers will first meet them inside an Invitation to Tender, with a deadline running."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "The fix is small: a one-page AI-use statement and a short record of how each bid was written."
+    },
+    {
+      "type": "section",
+      "id": "what-is-ppn-017",
+      "heading": "What is PPN 017?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PPN 017, \"Improving transparency of AI use in procurement\", is a procurement policy note from the Cabinet Office. It was published on 17 February 2025. Buyers in scope should note it from 24 February 2025, when the Procurement Act 2023 came into force.",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "PPN 017, \"Improving transparency of AI use in procurement\"",
+              "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+            },
+            {
+              "type": "text",
+              "text": ", is a procurement policy note from the Cabinet Office. It was published on 17 February 2025. Buyers in scope should note it from 24 February 2025, when the Procurement Act 2023 came into force."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It applies to central government departments, their executive agencies and non-departmental public bodies. The note says other public sector buyers \"may wish to apply\" the same approach. For procurements started before 24 February 2025, the earlier PPN 02/24 still applies."
+        },
+        {
+          "type": "paragraph",
+          "text": "The note is clear on one point. Suppliers' use of AI \"is not prohibited\". Buyers should treat it as they would a supplier using a bid writer: understand the risks, and check."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "the-three-questions",
+      "heading": "What AI questions can buyers ask in a tender?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Annex B of PPN 017 gives buyers three optional disclosure questions to add to an Invitation to Tender. Here is what each asks, and what a good answer contains."
+        },
+        {
+          "type": "table",
+          "id": "the-three-questions-table",
+          "caption": "The three AI disclosure questions in PPN 017",
+          "columns": [
+            "Question",
+            "What it asks",
+            "A good answer"
+          ],
+          "rows": [
+            [
+              {
+                "text": "1. Did you use AI?",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "1. Did you use AI?",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Whether you used AI or machine learning tools, including large language models, in any part of your tender. If so, you confirm the output was checked and verified."
+              },
+              {
+                "text": "Yes or no, plus a confirmation you can stand behind: a named person checked every AI-assisted answer."
+              }
+            ],
+            [
+              {
+                "text": "2. Where did you use it?",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "2. Where did you use it?",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "The instances where AI generated written content or supported your submission, again with a check confirmation."
+              },
+              {
+                "text": "The sections, the tool type and what it did, such as a first draft or a summary. Keep it factual."
+              }
+            ],
+            [
+              {
+                "text": "3. Is AI in your service?",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "3. Is AI in your service?",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Whether AI is part of the products or services you will provide. If yes, how it is integrated."
+              },
+              {
+                "text": "What the AI does, what data it uses, and where people review or make decisions."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The answers \"should not be scored or taken into account when assessing a tender\". They are for information only. Buyers must also avoid discriminating against particular suppliers."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "does-ai-count-against-you",
+      "heading": "Will using AI to write a bid count against you?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not in the scoring. The risk sits elsewhere. PPN 017 warns that content written with large language models \"may include inaccurate or misleading statements\". It tells buyers to take care when assessing bids that used them."
+        },
+        {
+          "type": "paragraph",
+          "text": "So expect more checking. The note suggests site visits, clarification questions or supplier presentations. The government's Procurement Pathway guidance asks buyers to check that \"tender commitments are deliverable\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "So expect more checking. The note suggests site visits, clarification questions or supplier presentations. The government's "
+            },
+            {
+              "type": "link",
+              "text": "Procurement Pathway guidance",
+              "href": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-017-improving-transparency-of-ai-use-in-procurement/bid-clarification-and-due-diligence"
+            },
+            {
+              "type": "text",
+              "text": " asks buyers to check that \"tender commitments are deliverable\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Buyers will also ask whether their own confidential information went into an AI tool. Its supplier engagement guidance flags this directly. If your team pastes tender documents into a public chatbot, you need a rule today.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Buyers will also ask whether their own confidential information went into an AI tool. Its "
+            },
+            {
+              "type": "link",
+              "text": "supplier engagement guidance",
+              "href": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-017-improving-transparency-of-ai-use-in-procurement/supplier-engagement"
+            },
+            {
+              "type": "text",
+              "text": " flags this directly. If your team pastes tender documents into a public chatbot, you need a rule today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "does-ai-count-against-you-quote",
+      "text": "The risk isn't that you used AI. It's promising something your team cannot deliver."
+    },
+    {
+      "type": "section",
+      "id": "ai-use-statement",
+      "heading": "How do you write an AI-use statement for bids?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Write it once, keep it to one page, and reuse it in every bid. It needs five parts."
+        },
+        {
+          "type": "step-cards",
+          "id": "ai-use-statement-steps",
+          "ariaLabel": "Steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "List the tools",
+              "text": "Which AI tools staff may use for bid work, and who approved them."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Set data rules",
+              "text": "Buyer documents and personal data never go into unapproved tools."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Name the checker",
+              "text": "A named person verifies every AI-assisted answer: facts, figures and commitments."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Describe your AI",
+              "text": "If AI is in your service, say what it does and where people decide."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Keep a record",
+              "text": "Log, bid by bid, which sections used AI and who checked them."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The record is what makes questions 1 and 2 quick to answer. It works as a small AI register: the AI you use, who owns it and what it touches."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "outside-central-government",
+      "heading": "Does PPN 017 matter if you bid for councils, the NHS or housing?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes, in practice. PPN 017 binds only central government buyers. But any public buyer can adopt its questions, and the note invites them to. UK public bodies spend £385bn a year between them, by the Cabinet Office's count.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Yes, in practice. PPN 017 binds only central government buyers. But any public buyer can adopt its questions, and the note invites them to. UK public bodies spend £385bn a year between them, by the "
+            },
+            {
+              "type": "link",
+              "text": "Cabinet Office's count",
+              "href": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-senior-leaders-html"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This matters for professional firms, charities and social enterprises that bid for public work. The same one-page statement answers a central government tender, a council framework or a housing association's questions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Picture your next bid. Tick each statement that is true today."
+        },
+        {
+          "type": "self-check",
+          "id": "ppn-017-ai-disclosure-check",
+          "heading": "Bid AI readiness check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "We know which AI tools staff use to write bids.",
+            "We have a written rule on what data never goes into AI tools.",
+            "A named person checks every AI-assisted answer before submission.",
+            "We record which sections of each bid used AI.",
+            "We can describe in plain words any AI in the service we offer.",
+            "We can say where people, not AI, make decisions in that service.",
+            "Every commitment in our bid has an owner who can deliver it.",
+            "We could answer a buyer's AI clarification question within two working days."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Ready. Keep the record up to date for every bid."
+            },
+            {
+              "min": 4,
+              "text": "Close. Write the one-page statement before your next tender."
+            },
+            {
+              "min": 0,
+              "text": "Exposed. Start with a data rule and a named checker this week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Do your bid teams use AI without an agreed rule? A short AI-use statement and register take days, not months. Explore AI Strategy, Enablement & Adoption or book a free Discovery Session to set out what your organisation should say, and keep on record.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Do your bid teams use AI without an agreed rule? A short AI-use statement and register take days, not months. "
+        },
+        {
+          "type": "link",
+          "text": "Explore AI Strategy, Enablement & Adoption",
+          "href": "/ai-strategy-governance"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " to set out what your organisation should say, and keep on record."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "PPN 017 lets central government buyers ask three optional questions about AI in your tender."
+        },
+        {
+          "text": "The answers are for information only and should not be scored. Using AI is allowed."
+        },
+        {
+          "text": "The real risk is unchecked content and promises you cannot deliver, which buyers may test."
+        },
+        {
+          "text": "A one-page AI-use statement and a bid-by-bid record make every answer quick and honest."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is PPN 017?",
+          "answer": "PPN 017 is a Cabinet Office procurement policy note, \"Improving transparency of AI use in procurement\". Published in February 2025, it applies from 24 February 2025 to central government departments, executive agencies and non-departmental public bodies. It gives buyers optional questions about suppliers' use of AI in tenders and services."
+        },
+        {
+          "question": "Do I have to disclose AI use in a public sector tender?",
+          "answer": "Only if the buyer asks. PPN 017's disclosure questions are optional, so not every tender includes them. When they are included, answer accurately: say whether you used AI, where, and confirm a person checked the output. A short internal record of each bid makes this easy."
+        },
+        {
+          "question": "Will using AI lower my tender score?",
+          "answer": "It should not. PPN 017 says the disclosure questions should not be scored or taken into account when assessing a tender. Buyers may still carry out extra checks, such as clarification questions or presentations, to confirm your bid is accurate and your commitments are deliverable."
+        },
+        {
+          "question": "Does PPN 017 apply to local councils and housing associations?",
+          "answer": "Not directly. It applies to central government departments, their executive agencies and non-departmental public bodies. The note says other public sector buyers may wish to apply the same approach, so councils and other bodies can use the same questions. Suppliers should be ready either way."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "PPN 017: Improving transparency of AI use in procurement, Cabinet Office (GOV.UK), February 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "PPN 017: Improving transparency of AI use in procurement",
+              "href": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html"
+            },
+            {
+              "type": "text",
+              "text": ", Cabinet Office (GOV.UK), February 2025"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "PPN 017: bid clarification and due diligence, Procurement Pathway, Civil Service, accessed December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "PPN 017: bid clarification and due diligence",
+              "href": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-017-improving-transparency-of-ai-use-in-procurement/bid-clarification-and-due-diligence"
+            },
+            {
+              "type": "text",
+              "text": ", Procurement Pathway, Civil Service, accessed December 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "PPN 017: supplier engagement, Procurement Pathway, Civil Service, accessed December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "PPN 017: supplier engagement",
+              "href": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-017-improving-transparency-of-ai-use-in-procurement/supplier-engagement"
+            },
+            {
+              "type": "text",
+              "text": ", Procurement Pathway, Civil Service, accessed December 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "The Procurement Act 2023: a short guide for senior leaders, Cabinet Office (GOV.UK), updated October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "The Procurement Act 2023: a short guide for senior leaders",
+              "href": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-senior-leaders-html"
+            },
+            {
+              "type": "text",
+              "text": ", Cabinet Office (GOV.UK), updated October 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

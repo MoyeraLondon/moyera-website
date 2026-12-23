@@ -289,5 +289,33 @@
       "Title and description checked with Python for length.",
       "Visible FAQ is marked up as FAQPage from the article document."
     ]
+  },
+  "/insights/mauritius-digital-transformation-blueprint": {
+    "id": "mauritius-digital-transformation-blueprint",
+    "path": "/insights/mauritius-digital-transformation-blueprint",
+    "primaryKeyword": "Mauritius Digital Transformation Blueprint",
+    "title": "Mauritius Digital Transformation Blueprint | MOYERA London",
+    "description": "The Mauritius Digital Transformation Blueprint 2025-2029 explained: what it means for ministries, the risks it names, and where delivery should start.",
+    "h1": "Mauritius has a digital blueprint. Delivery is the hard part.",
+    "summary": "This insight explains the Mauritius Digital Transformation Blueprint 2025-2029: its four pillars and five enablers, what it asks of ministries, the delivery risks it names itself, and practical first steps for one public service: map it, redesign it, train staff and measure it.",
+    "faqs": [],
+    "notes": [
+      "Title 58 characters and description 150 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
+  },
+  "/insights/ppn-017-ai-disclosure": {
+    "id": "ppn-017-ai-disclosure",
+    "path": "/insights/ppn-017-ai-disclosure",
+    "primaryKeyword": "PPN 017",
+    "title": "PPN 017: answering AI questions in bids | MOYERA London",
+    "description": "PPN 017 lets UK central government buyers ask how you used AI in a tender. What the three questions mean, how they are used and how to answer them.",
+    "h1": "Bidding for public work? Be ready for the AI question.",
+    "summary": "This insight explains PPN 017, the Cabinet Office procurement policy note on AI: who it applies to, the three optional AI disclosure questions buyers can add to a tender, why the answers are not scored, the risks of AI-written bids, and how suppliers can prepare a one-page AI-use statement.",
+    "faqs": [],
+    "notes": [
+      "Title 55 characters and description 147 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }

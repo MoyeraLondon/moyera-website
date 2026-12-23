@@ -23,7 +23,7 @@ const data = await getContent();
 const routes = allRoutes(data);
 describe("content 21 + 22 draft SEO", () => {
   it("preserves 30 public routes after retiring the standalone Implementation page", () => {
-    expect(routes).toHaveLength(30); // +2 Insights article documents (9 and 13 Dec 2026).
+    expect(routes).toHaveLength(32); // +2 Insights article documents (9 and 13 Dec 2026). +2 (23 Dec 2026).
     expect(routes.map(route => route.path)).toContain("/what-we-do");
     expect(routes.map(route => route.path)).not.toContain(
       "/what-we-do/project-implementation-change-adoption"
