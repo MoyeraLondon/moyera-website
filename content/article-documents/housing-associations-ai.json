@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "slug": "housing-associations-ai",
+  "source": {
+    "wordingPolicy": "Draft wording of 30 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · AI STRATEGY, ENABLEMENT & ADOPTION",
+    "title": "AI can help housing teams. Tenant decisions still need a person.",
+    "headlineLines": [
+      "AI can help housing teams.",
+      "Tenant decisions still need a person."
+    ],
+    "summary": "How housing associations can use AI safely: start with back-office tasks, keep people on decisions about tenants, and fix your records first.",
+    "byline": "By MOYERA London · 6 min read · 30 December 2026",
+    "author": "MOYERA London",
+    "date": "30 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "chart",
+    "title": "Access is ahead of use and rules",
+    "ariaLabel": "Chart: 59% say all or most staff can use AI tools; 14% say more than half of staff use AI weekly; 11% have a formal AI strategy.",
+    "rows": [
+      {
+        "label": "Say all or most staff can use AI tools",
+        "value": 59,
+        "display": "59%"
+      },
+      {
+        "label": "Say more than half of staff use AI weekly",
+        "value": 14,
+        "display": "14%"
+      },
+      {
+        "label": "Have a formal AI strategy",
+        "value": 11,
+        "display": "11%"
+      }
+    ],
+    "caption": "Housemark, Beyond the Hype, 2026. Survey of 66 professionals at housing associations, councils and ALMOs."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "housing-associations-ai-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "11%",
+          "label": "of social housing professionals surveyed said their organisation has a formal AI strategy"
+        },
+        {
+          "value": "70%",
+          "label": "said their organisation is not measuring the impact of AI"
+        }
+      ],
+      "source": {
+        "text": "Source: Housemark, Beyond the Hype, 2026. 66 respondents from housing associations, councils and ALMOs.",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Source: "
+          },
+          {
+            "type": "link",
+            "text": "Housemark, Beyond the Hype, 2026",
+            "href": "https://see-media.foleon.com/housemark-ai-white-paper/beyond-the-ai-hype/executive-summary"
+          },
+          {
+            "type": "text",
+            "text": ". 66 respondents from housing associations, councils and ALMOs."
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: Housing associations can use AI safely by starting with back-office tasks: drafting letters, summarising case notes and sorting repairs. A person should check every output. Keep decisions about tenants with trained staff. Fix your records first, agree which data stays out of AI tools, and tell tenants how you use it."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "Your staff may already be using AI. Most housing teams now have the tools."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "Far fewer have agreed where AI should and should not go. In housing, that gap matters. A wrong letter or a missed vulnerability lands on a real household."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "The answer is not a ban. It is a clear line between tasks AI can help with and decisions people must make."
+    },
+    {
+      "type": "section",
+      "id": "how-housing-uses-ai",
+      "heading": "How are housing associations using AI today?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mostly through individuals, not plans. In 2026 Housemark surveyed 66 professionals at housing associations, councils and ALMOs. 39% described their organisation's AI use as individual experimentation. Only 5% described it as organisation-wide.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Mostly through individuals, not plans. In 2026 "
+            },
+            {
+              "type": "link",
+              "text": "Housemark surveyed 66 professionals",
+              "href": "https://see-media.foleon.com/housemark-ai-white-paper/beyond-the-ai-hype/executive-summary"
+            },
+            {
+              "type": "text",
+              "text": " at housing associations, councils and ALMOs. 39% described their organisation's AI use as individual experimentation. Only 5% described it as organisation-wide."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Access is not the problem. 59% said all or most staff can use AI tools. 82% named Microsoft's AI tools, such as Copilot, as their main source. But only 14% said more than half of staff use AI each week. Just 11% have a formal AI strategy, though 41% are writing one."
+        },
+        {
+          "type": "paragraph",
+          "text": "The barriers are familiar: skills (53%), legacy systems (48%) and data quality (39%). This is one small survey of individuals, so read it as a signal, not a census. The signal is clear, though: the tools have arrived before the rules."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "where-ai-helps",
+      "heading": "Where can AI help without putting tenants at risk?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start where a person reviews every output before a tenant sees it, and mistakes are easy to catch."
+        },
+        {
+          "type": "table",
+          "id": "where-ai-helps-table",
+          "caption": "Where AI fits in a housing association",
+          "columns": [
+            "Task",
+            "Where AI can help",
+            "What stays with a person"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Letters and emails",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Letters and emails",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "First drafts in plain English, and versions in other formats"
+              },
+              {
+                "text": "Checking facts, tone and accessibility before anything is sent"
+              }
+            ],
+            [
+              {
+                "text": "Repairs",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Repairs",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Sorting incoming requests and spotting likely duplicates"
+              },
+              {
+                "text": "Setting priority, above all for damp, mould and safety"
+              }
+            ],
+            [
+              {
+                "text": "Case files",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Case files",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Summarising long histories for a new officer"
+              },
+              {
+                "text": "Reading the source record before any decision"
+              }
+            ],
+            [
+              {
+                "text": "Complaints",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Complaints",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Drafting acknowledgements and timelines"
+              },
+              {
+                "text": "The response, the remedy and the apology"
+              }
+            ],
+            [
+              {
+                "text": "Allocations, arrears, vulnerability",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Allocations, arrears, vulnerability",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Little, at first"
+              },
+              {
+                "text": "The decision, every time"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The last row is the line to hold. These decisions shape where people live and how they are treated. If AI supports any part of them, a trained person should review the case. Tenants need a clear way to challenge the outcome."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "consumer-standards",
+      "heading": "What do the regulator's standards expect when you use AI?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Regulator of Social Housing's consumer standards do not mention AI. They do not need to. They apply to whatever produces your letters and decisions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The revised Transparency, Influence and Accountability Standard took effect on 1 October 2026. It requires landlords to treat tenants \"with fairness and respect\". It asks you to use \"relevant information and data\" to understand tenants' diverse needs. Communication must be \"clear, accessible, relevant, timely and appropriate\". Landlords must also help tenants use online services where they need it.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The "
+            },
+            {
+              "type": "link",
+              "text": "revised Transparency, Influence and Accountability Standard",
+              "href": "https://assets.publishing.service.gov.uk/media/6a4d0de14889d85e75ab4163/20260513_CS_DS_package_-_3_TIA_Standard.pdf"
+            },
+            {
+              "type": "text",
+              "text": " took effect on 1 October 2026. It requires landlords to treat tenants \"with fairness and respect\". It asks you to use \"relevant information and data\" to understand tenants' diverse needs. Communication must be \"clear, accessible, relevant, timely and appropriate\". Landlords must also help tenants use online services where they need it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So an AI-drafted letter that is wrong, cold or hard to read is a standards problem. It is not a technology problem. Data protection law applies too: the ICO's guidance on AI and data protection covers fairness, transparency and accuracy. The Data (Use and Access) Act 2025 also changed the rules on automated decisions. Take advice before AI plays any part in a decision about a tenant. This article is not legal advice.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "So an AI-drafted letter that is wrong, cold or hard to read is a standards problem. It is not a technology problem. Data protection law applies too: the ICO's "
+            },
+            {
+              "type": "link",
+              "text": "guidance on AI and data protection",
+              "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/whats-new/"
+            },
+            {
+              "type": "text",
+              "text": " covers fairness, transparency and accuracy. The Data (Use and Access) Act 2025 also changed the rules on automated decisions. Take advice before AI plays any part in a decision about a tenant. This article is not legal advice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "records-first",
+      "heading": "Why do your records matter more than the AI tool?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AI works from what you give it. In housing, that is often the weak point."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2023 the Housing Ombudsman published a spotlight report on knowledge and information management. It found issues with data and information in about two-thirds of upheld cases. 56% of respondents to its call for evidence had trouble getting the records they needed to answer complaints. The Ombudsman called good information management \"the closest thing the sector could get to a silver bullet\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "In 2023 the Housing Ombudsman published a "
+            },
+            {
+              "type": "link",
+              "text": "spotlight report on knowledge and information management",
+              "href": "https://www.housing-ombudsman.org.uk/2023/05/23/ombudsman-brands-knowledge-and-information-management-as-closest-thing-to-a-silver-bullet-for-social-housing/"
+            },
+            {
+              "type": "text",
+              "text": ". It found issues with data and information in about two-thirds of upheld cases. 56% of respondents to its call for evidence had trouble getting the records they needed to answer complaints. The Ombudsman called good information management \"the closest thing the sector could get to a silver bullet\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "There is progress. In its January 2025 follow-up, 26% of respondents reported problems getting information, down from 56%. The lesson still holds.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "There is progress. In its "
+            },
+            {
+              "type": "link",
+              "text": "January 2025 follow-up",
+              "href": "https://www.housing-ombudsman.org.uk/2025/01/23/improve-kim-following-spotlight-report/"
+            },
+            {
+              "type": "text",
+              "text": ", 26% of respondents reported problems getting information, down from 56%. The lesson still holds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "records-quote",
+      "text": "Point AI at a messy case file and you get a confident summary of a messy case file."
+    },
+    {
+      "type": "section",
+      "id": "how-to-start",
+      "heading": "How should a housing association start with AI?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fix the records your first pilot will touch. Housemark's respondents agree: 59% named better data quality as a priority for the next year. Then keep it small, visible and measured. The MOYERA Method gives you five steps."
+        },
+        {
+          "type": "step-cards",
+          "id": "how-to-start-steps",
+          "ariaLabel": "The MOYERA Method: five steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "Listen",
+              "text": "Ask front-line staff which tasks eat their time. Start there, not with a tool."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Align",
+              "text": "Agree approved tools, data that stays out, and the decisions that stay human."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Build",
+              "text": "Pilot one back-office task. Train the team to check every output."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Prove",
+              "text": "Measure time saved and errors against a baseline you took first."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Sustain",
+              "text": "Name an owner, review often, and tell tenants how you use AI."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prove is where most organisations fall short. 70% of Housemark's respondents are not measuring AI's impact. Just 21% agreed their organisation could demonstrate a return on investment. See how to prove AI is working.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Prove is where most organisations fall short. 70% of Housemark's respondents are not measuring AI's impact. Just 21% agreed their organisation could demonstrate a return on investment. See "
+            },
+            {
+              "type": "link",
+              "text": "how to prove AI is working",
+              "href": "/insights/everyones-using-ai-almost-nobody-can-prove-its-working"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Build needs more than a course. Staff learn by practising on their own tasks. We explain why in Free AI training is everywhere.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Build needs more than a course. Staff learn by practising on their own tasks. We explain why in "
+            },
+            {
+              "type": "link",
+              "text": "Free AI training is everywhere",
+              "href": "/insights/ai-training-for-employees"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "housing-ai-check",
+      "heading": "Is your housing team ready to use AI safely?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pick one way your organisation uses AI now. Tick each statement that is true today."
+        },
+        {
+          "type": "self-check",
+          "id": "housing-ai-check-check",
+          "heading": "Housing AI safety check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "We know which AI tools staff use, including free ones.",
+            "We have a written rule on what tenant data never goes into AI tools.",
+            "A person checks every AI output before it reaches a tenant.",
+            "We have listed the decisions AI must not make.",
+            "The records our pilot uses are accurate and up to date.",
+            "We have checked the pilot with our data protection lead.",
+            "We measured how long the task took before AI.",
+            "We can tell a tenant, in plain words, how we use AI."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Strong foundations. Measure, review and widen with care."
+            },
+            {
+              "min": 4,
+              "text": "A fair start. Close the gaps before AI touches tenant letters."
+            },
+            {
+              "min": 0,
+              "text": "High risk. Agree data rules and human checks before going further."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "Want AI to save your housing teams time without risking tenant trust? Explore AI Strategy, Enablement & Adoption or our practical Training & Development. Or book a free Discovery Session to agree your first safe use case.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "Want AI to save your housing teams time without risking tenant trust? "
+        },
+        {
+          "type": "link",
+          "text": "Explore AI Strategy, Enablement & Adoption",
+          "href": "/ai-strategy-governance"
+        },
+        {
+          "type": "text",
+          "text": " or our practical "
+        },
+        {
+          "type": "link",
+          "text": "Training & Development",
+          "href": "/training-development"
+        },
+        {
+          "type": "text",
+          "text": ". Or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " to agree your first safe use case."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "Most housing teams now have AI tools. Few have a strategy or rules for using them."
+        },
+        {
+          "text": "Start with back-office tasks where a person checks every output."
+        },
+        {
+          "text": "Keep decisions on allocations, arrears and vulnerability with trained staff."
+        },
+        {
+          "text": "Fix the records AI will use, and measure against a baseline from day one."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How can housing associations use AI safely?",
+          "answer": "Start with low-risk back-office tasks, such as drafting letters, summarising case notes and sorting repair requests. Have a person check every output before it reaches a tenant. Keep decisions about tenants with trained staff, agree which data stays out of AI tools, and check your plans with your data protection lead."
+        },
+        {
+          "question": "Do the social housing consumer standards cover AI?",
+          "answer": "Not by name. The Regulator of Social Housing's consumer standards apply to the outcomes tenants receive, however they are produced. The revised Transparency, Influence and Accountability Standard, in force from 1 October 2026, expects fairness, respect and clear, accessible communication. AI-drafted letters must meet the same bar."
+        },
+        {
+          "question": "Should AI make decisions about tenants?",
+          "answer": "Not on its own. Decisions on allocations, arrears action, vulnerability and complaints affect people's homes and safety. If AI supports any part of them, a trained person should review the case, and the tenant should have a clear way to challenge the result. Take legal advice first."
+        },
+        {
+          "question": "Do housing associations need an AI policy?",
+          "answer": "Yes, and it can be short. Say which tools are approved, what data must never go into them, who checks outputs, which decisions stay with people, and how you will tell tenants. Review it regularly, because tools and rules are changing quickly."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "Beyond the Hype: What AI Adoption Really Looks Like in Social Housing, Housemark, 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Beyond the Hype: What AI Adoption Really Looks Like in Social Housing",
+              "href": "https://see-media.foleon.com/housemark-ai-white-paper/beyond-the-ai-hype/executive-summary"
+            },
+            {
+              "type": "text",
+              "text": ", Housemark, 2026"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Access to AI outpaces use across social housing, Housing Digital, October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Access to AI outpaces use across social housing",
+              "href": "https://housingdigital.co.uk/access-to-ai-outpaces-use-across-social-housing/"
+            },
+            {
+              "type": "text",
+              "text": ", Housing Digital, October 2026"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Transparency, Influence and Accountability Standard (consumer standards, 1 October 2026), Regulator of Social Housing, July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Transparency, Influence and Accountability Standard (consumer standards, 1 October 2026)",
+              "href": "https://assets.publishing.service.gov.uk/media/6a4d0de14889d85e75ab4163/20260513_CS_DS_package_-_3_TIA_Standard.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", Regulator of Social Housing, July 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "RSH publishes revised consumer standards and requirements, Regulator of Social Housing (GOV.UK), July 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "RSH publishes revised consumer standards and requirements",
+              "href": "https://www.gov.uk/government/news/rsh-publishes-revised-consumer-standards-and-requirements"
+            },
+            {
+              "type": "text",
+              "text": ", Regulator of Social Housing (GOV.UK), July 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Guidance on AI and data protection: what's new, Information Commissioner's Office, updated March 2023",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Guidance on AI and data protection: what's new",
+              "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/whats-new/"
+            },
+            {
+              "type": "text",
+              "text": ", Information Commissioner's Office, updated March 2023"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Ombudsman brands knowledge and information management as 'closest thing to a silver bullet' for social housing, Housing Ombudsman, May 2023",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Ombudsman brands knowledge and information management as 'closest thing to a silver bullet' for social housing",
+              "href": "https://www.housing-ombudsman.org.uk/2023/05/23/ombudsman-brands-knowledge-and-information-management-as-closest-thing-to-a-silver-bullet-for-social-housing/"
+            },
+            {
+              "type": "text",
+              "text": ", Housing Ombudsman, May 2023"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Ombudsman shares steps to improve knowledge and information management following Spotlight report, Housing Ombudsman, January 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Ombudsman shares steps to improve knowledge and information management following Spotlight report",
+              "href": "https://www.housing-ombudsman.org.uk/2025/01/23/improve-kim-following-spotlight-report/"
+            },
+            {
+              "type": "text",
+              "text": ", Housing Ombudsman, January 2025"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

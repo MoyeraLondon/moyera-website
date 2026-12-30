@@ -128,5 +128,33 @@
     "readingTime": "6 min read",
     "isSample": false,
     "publicationDate": "2026-12-16"
+  },
+  {
+    "slug": "housing-associations-ai",
+    "title": "AI can help housing teams. Tenant decisions still need a person.",
+    "category": "AI Governance",
+    "excerpt": "How housing associations can use AI safely: the back-office tasks to start with, the tenant decisions to keep with people, and what the regulator expects.",
+    "label": "Perspective",
+    "image": "/images/insights/housing-associations-ai-card.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "30 December 2026",
+    "readingTime": "6 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-30"
+  },
+  {
+    "slug": "benefits-realisation",
+    "title": "Your new system is live. Can you prove it was worth it?",
+    "category": "Digital Transformation",
+    "excerpt": "Benefits realisation for digital projects: why so few can prove their value, what a benefits plan needs, and how to set a baseline before go-live.",
+    "label": "Perspective",
+    "image": "/images/insights/benefits-realisation-card.jpg",
+    "body": [],
+    "author": "MOYERA London",
+    "date": "30 December 2026",
+    "readingTime": "6 min read",
+    "isSample": false,
+    "publicationDate": "2026-12-30"
   }
 ]
