@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "slug": "benefits-realisation",
+  "source": {
+    "wordingPolicy": "Draft wording of 30 December 2026 for founder approval."
+  },
+  "header": {
+    "eyebrow": "MOYERA INSIGHTS · DIGITAL TRANSFORMATION & IMPLEMENTATION",
+    "title": "Your new system is live. Can you prove it was worth it?",
+    "headlineLines": [
+      "Your new system is live.",
+      "Can you prove it was worth it?"
+    ],
+    "summary": "Benefits realisation is how you show a digital project paid off. Most business cases name benefits nobody measures. Here is how to fix that before go-live.",
+    "byline": "By MOYERA London · 6 min read · 30 December 2026",
+    "author": "MOYERA London",
+    "date": "30 December 2026",
+    "readingTime": "6 min read"
+  },
+  "hero": {
+    "type": "chart",
+    "title": "NHS electronic patient records: benefits against target, 2025-26",
+    "ariaLabel": "Chart: NHS England's 2025-26 target for electronic patient record benefits was £1.4bn; it reported £0.9bn.",
+    "rows": [
+      {
+        "label": "Target for benefits",
+        "value": 100,
+        "display": "£1.4bn"
+      },
+      {
+        "label": "Benefits reported",
+        "value": 64,
+        "display": "£0.9bn"
+      }
+    ],
+    "caption": "National Audit Office, Digital patient records and NHS productivity, December 2026. Over 90% of reported benefits rely on modelling."
+  },
+  "blocks": [
+    {
+      "type": "statistics",
+      "id": "benefits-realisation-stats",
+      "layout": "two-columns",
+      "ariaLabel": "Key figures",
+      "items": [
+        {
+          "value": "90%+",
+          "label": "of NHS England's reported benefits from electronic patient records rely on modelling, not measurement"
+        },
+        {
+          "value": "31%",
+          "label": "of complex projects fail to achieve the full scope of their intended benefits"
+        }
+      ],
+      "source": {
+        "text": "Sources: National Audit Office, December 2026; PMI Pulse of the Profession, May 2026",
+        "inlines": [
+          {
+            "type": "text",
+            "text": "Sources: "
+          },
+          {
+            "type": "link",
+            "text": "National Audit Office, December 2026",
+            "href": "https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "link",
+            "text": "PMI Pulse of the Profession, May 2026",
+            "href": "https://www.pmi.org/about/press-media/2026/pulse-why-complex-projects-fail-best-practices-are-not-enough-system-thinking"
+          }
+        ]
+      }
+    },
+    {
+      "type": "answer",
+      "id": "short-answer",
+      "text": "The short answer: Benefits realisation is the work of proving that a project delivered what its business case promised. It starts before go-live, with a measured baseline, a named owner for each benefit and set review dates. After launch, you track the measures, act on gaps and report honestly. Without a baseline, you cannot prove any change."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-1",
+      "text": "Go-live feels like the finish line. The project team celebrates, then moves on."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-2",
+      "text": "The benefits do not move on with them. Time saved, errors cut, money released: these arrive months later, if at all. By then, nobody may be counting."
+    },
+    {
+      "type": "paragraph",
+      "id": "opening-3",
+      "text": "That is how organisations end up with systems they cannot prove were worth it."
+    },
+    {
+      "type": "section",
+      "id": "what-is-benefits-realisation",
+      "heading": "What is benefits realisation?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Benefits realisation means checking that a change delivers the gains you paid for. A benefit is a measurable improvement, such as fewer repeat calls or faster case handling. A new system is not a benefit. It is how you hope to get one."
+        },
+        {
+          "type": "paragraph",
+          "text": "UK government already expects this. The Green Book (2026) is HM Treasury's guide to appraisal. It asks business cases to set out \"change management, benefits realisation and risk management arrangements\". It says objectives should be SMART so that \"they can be robustly monitored and evaluated\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "UK government already expects this. "
+            },
+            {
+              "type": "link",
+              "text": "The Green Book (2026)",
+              "href": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026"
+            },
+            {
+              "type": "text",
+              "text": " is HM Treasury's guide to appraisal. It asks business cases to set out \"change management, benefits realisation and risk management arrangements\". It says objectives should be SMART so that \"they can be robustly monitored and evaluated\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "why-benefits-go-missing",
+      "heading": "Why do digital projects struggle to prove their benefits?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because the measures are missing from the start. In March 2025, HM Treasury published its Performance Review of Digital Spend. It found that \"most business cases for digital transformation projects do not include agreed outcomes metrics\". Data on whether delivery changed outcomes was \"not being systematically evaluated\".",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Because the measures are missing from the start. In March 2025, HM Treasury published its "
+            },
+            {
+              "type": "link",
+              "text": "Performance Review of Digital Spend",
+              "href": "https://data.parliament.uk/DepositedPapers/Files/DEP2025-0170/Performance_Review_of_Digital_Spend.pdf"
+            },
+            {
+              "type": "text",
+              "text": ". It found that \"most business cases for digital transformation projects do not include agreed outcomes metrics\". Data on whether delivery changed outcomes was \"not being systematically evaluated\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The NHS shows what follows. In December 2026 the National Audit Office reported on the £3.5bn programme to give NHS trusts electronic patient records. By March 2026, 94% of trusts had one. Yet NHS England \"cannot reliably measure EPR benefits\". In 2025-26 it reported £0.9bn of benefits against a £1.4bn target. Over 90% of those reported benefits rely on modelling.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "The NHS shows what follows. In December 2026 the "
+            },
+            {
+              "type": "link",
+              "text": "National Audit Office",
+              "href": "https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf"
+            },
+            {
+              "type": "text",
+              "text": " reported on the £3.5bn programme to give NHS trusts electronic patient records. By March 2026, 94% of trusts had one. Yet NHS England \"cannot reliably measure EPR benefits\". In 2025-26 it reported £0.9bn of benefits against a £1.4bn target. Over 90% of those reported benefits rely on modelling."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some systems were funded without benefits plans \"to avoid delaying EPR roll-out\". Of the trusts with plans, only a quarter report against them. As the NAO puts it, \"implementing systems is only the first step\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is not only a public sector problem. PMI's 2026 Pulse of the Profession found that 31% of complex projects fall short of their full intended benefits.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "This is not only a public sector problem. "
+            },
+            {
+              "type": "link",
+              "text": "PMI's 2026 Pulse of the Profession",
+              "href": "https://www.pmi.org/about/press-media/2026/pulse-why-complex-projects-fail-best-practices-are-not-enough-system-thinking"
+            },
+            {
+              "type": "text",
+              "text": " found that 31% of complex projects fall short of their full intended benefits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "benefits-plan",
+      "heading": "What should a benefits plan contain?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One line per benefit, agreed before go-live. Seven fields are enough. The examples are illustrative."
+        },
+        {
+          "type": "table",
+          "id": "benefits-plan-table",
+          "caption": "What each benefit in the plan needs",
+          "columns": [
+            "Field",
+            "What it means",
+            "Example"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Benefit",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Benefit",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "The improvement, in plain words"
+              },
+              {
+                "text": "Fewer calls chasing case updates"
+              }
+            ],
+            [
+              {
+                "text": "Measure",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Measure",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "The number that shows it"
+              },
+              {
+                "text": "Calls a week logged as chasing an update"
+              }
+            ],
+            [
+              {
+                "text": "Baseline",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Baseline",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "That number before the change"
+              },
+              {
+                "text": "The weekly average over the eight weeks before launch"
+              }
+            ],
+            [
+              {
+                "text": "Target and date",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Target and date",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "What good looks like, and by when"
+              },
+              {
+                "text": "A 30% fall within six months of launch"
+              }
+            ],
+            [
+              {
+                "text": "Owner",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Owner",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "A named manager in the business, not the project"
+              },
+              {
+                "text": "Head of customer services"
+              }
+            ],
+            [
+              {
+                "text": "Review dates",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Review dates",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "When you check, and who sees the result"
+              },
+              {
+                "text": "At three, six and twelve months, reported to the board"
+              }
+            ],
+            [
+              {
+                "text": "Attribution",
+                "inlines": [
+                  {
+                    "type": "text",
+                    "text": "Attribution",
+                    "marks": [
+                      "bold"
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "How much of the change the system can claim"
+              },
+              {
+                "text": "A share agreed before launch"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Attribution matters more than most plans admit, because other things change at the same time. For one NHS data platform, NHS England will claim \"no more than 50% of any benefit\", the NAO notes. For some products, the share is as low as 10%. That is honest counting.",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Attribution matters more than most plans admit, because other things change at the same time. For one NHS data platform, NHS England will claim \"no more than 50% of any benefit\", the "
+            },
+            {
+              "type": "link",
+              "text": "NAO",
+              "href": "https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf"
+            },
+            {
+              "type": "text",
+              "text": " notes. For some products, the share is as low as 10%. That is honest counting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "set-a-baseline",
+      "heading": "How do you set a baseline before go-live?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before you change anything. A baseline taken after launch is a guess. The MOYERA Method puts measurement at the start."
+        },
+        {
+          "type": "step-cards",
+          "id": "set-a-baseline-steps",
+          "ariaLabel": "The MOYERA Method: five steps",
+          "items": [
+            {
+              "label": "STEP 1",
+              "title": "Listen",
+              "text": "Ask the people doing the work where time and errors go today."
+            },
+            {
+              "label": "STEP 2",
+              "title": "Align",
+              "text": "Agree three to five benefits, their measures and an owner for each."
+            },
+            {
+              "label": "STEP 3",
+              "title": "Build",
+              "text": "Record the baseline for several weeks before launch. Build the measures into reports."
+            },
+            {
+              "label": "STEP 4",
+              "title": "Prove",
+              "text": "Review at fixed dates. Report shortfalls as plainly as gains."
+            },
+            {
+              "label": "STEP 5",
+              "title": "Sustain",
+              "text": "Hand ownership to the business, with reviews in its own plans."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep it light. Two or three measures you track well beat twenty nobody checks. Use data you already collect wherever you can."
+        }
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "id": "baseline-quote",
+      "text": "No baseline, no benefit. You can only prove change against where you started."
+    },
+    {
+      "type": "section",
+      "id": "who-owns-benefits",
+      "heading": "Who owns the benefits after the project team leaves?",
+      "headingLevel": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Someone who stays. Project teams disband at go-live, and most benefits arrive later. So the benefit owner should be the manager whose service will change, not the project manager."
+        },
+        {
+          "type": "paragraph",
+          "text": "The NAO's recommendations make the same point. It asks NHS trust boards to \"realise benefits after implementation\". It asks trusts to build \"the baseline information needed to demonstrate improvements\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same holds for ministries running donor-funded systems in Africa and Mauritius. Funding and advisers leave. The benefits plan, and the person who owns it, must stay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick one digital project that is live now or due soon. Tick each statement that is true today."
+        },
+        {
+          "type": "self-check",
+          "id": "who-owns-benefits-check",
+          "heading": "Benefits readiness check",
+          "note": "A quick self-check to start a conversation, not a formal assessment.",
+          "items": [
+            "Our business case lists benefits as measurable improvements, not features.",
+            "Each benefit has a measure we already collect, or soon will.",
+            "We recorded a baseline before go-live.",
+            "Each benefit has a named owner in the business.",
+            "Review dates are set and in someone's diary.",
+            "We agreed how much of any change the system can claim.",
+            "We report shortfalls as plainly as gains.",
+            "Someone will still own these benefits after the project closes."
+          ],
+          "verdicts": [
+            {
+              "min": 7,
+              "text": "Strong. Keep reviewing, and share what you learn."
+            },
+            {
+              "min": 4,
+              "text": "Partly there. Fix baselines and owners before the next review."
+            },
+            {
+              "min": 0,
+              "text": "At risk. Set baselines and owners now, before go-live passes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "id": "final-cta",
+      "text": "About to launch a system, or live and unsure what it delivered? Explore Digital Transformation & Implementation. Or book a free Discovery Session to build a benefits plan your teams will use. For AI pilots, see how to prove AI is working.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "About to launch a system, or live and unsure what it delivered? "
+        },
+        {
+          "type": "link",
+          "text": "Explore Digital Transformation & Implementation",
+          "href": "/digital-transformation-implementation"
+        },
+        {
+          "type": "text",
+          "text": ". Or "
+        },
+        {
+          "type": "link",
+          "text": "book a free Discovery Session",
+          "href": "/contact"
+        },
+        {
+          "type": "text",
+          "text": " to build a benefits plan your teams will use. For AI pilots, see "
+        },
+        {
+          "type": "link",
+          "text": "how to prove AI is working",
+          "href": "/insights/everyones-using-ai-almost-nobody-can-prove-its-working"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "takeaway-box",
+      "id": "what-to-take-away",
+      "heading": "What to take away",
+      "listStyle": "disc",
+      "items": [
+        {
+          "text": "A new system is not a benefit. Name the measurable improvement you want."
+        },
+        {
+          "text": "Most digital business cases lack agreed outcome measures, HM Treasury found."
+        },
+        {
+          "text": "Take a baseline before go-live, and give each benefit an owner in the business."
+        },
+        {
+          "text": "Agree attribution up front, and report shortfalls as plainly as gains."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is benefits realisation?",
+          "answer": "Benefits realisation is the process of making sure a project delivers the measurable improvements its business case promised. It covers defining each benefit, setting a baseline, naming an owner, tracking measures after go-live and acting on gaps. It continues after the project closes, because most benefits arrive months later."
+        },
+        {
+          "question": "What is a benefits realisation plan?",
+          "answer": "A benefits realisation plan lists each expected benefit with its measure, baseline, target, owner, review dates and how much of any change the project can claim. Agree it before go-live. Keep it short: a few measures tracked well are worth more than a long list nobody checks."
+        },
+        {
+          "question": "Who should own benefits realisation?",
+          "answer": "A named manager in the business area that will change, not the project manager. Project teams usually disband at go-live, while benefits arrive later. The owner tracks the measures, reports results and acts on shortfalls. The sponsor or board should review progress at agreed dates."
+        },
+        {
+          "question": "How do you measure benefits after go-live?",
+          "answer": "Compare the same measures against the baseline you took before launch, at fixed review dates such as three, six and twelve months. Use data you already collect where possible. Allow for other changes made at the same time, and claim only the share of improvement the system can fairly take."
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "id": "about-moyera",
+      "text": "MOYERA London is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software.",
+      "inlines": [
+        {
+          "type": "text",
+          "text": "MOYERA London",
+          "marks": [
+            "bold"
+          ]
+        },
+        {
+          "type": "text",
+          "text": " is a London consultancy for training, strategy and implementation. Our training is practical and non-accredited, built around your own work. We are vendor-neutral and do not resell software."
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "heading": "Sources",
+      "listStyle": "decimal",
+      "download": null,
+      "items": [
+        {
+          "number": 1,
+          "text": "The Green Book (2026), HM Treasury (GOV.UK), March 2026, updated October 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "The Green Book (2026)",
+              "href": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026"
+            },
+            {
+              "type": "text",
+              "text": ", HM Treasury (GOV.UK), March 2026, updated October 2026"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Performance Review of Digital Spend: Enabling Strategic Investment and Innovation, HM Treasury, March 2025",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Performance Review of Digital Spend: Enabling Strategic Investment and Innovation",
+              "href": "https://data.parliament.uk/DepositedPapers/Files/DEP2025-0170/Performance_Review_of_Digital_Spend.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", HM Treasury, March 2025"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Digital patient records and NHS productivity, National Audit Office, December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Digital patient records and NHS productivity",
+              "href": "https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf"
+            },
+            {
+              "type": "text",
+              "text": ", National Audit Office, December 2026"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "NHS makes progress on integrating digital patient records, but barriers remain, National Audit Office, December 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "NHS makes progress on integrating digital patient records, but barriers remain",
+              "href": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records-but-barriers-remain/"
+            },
+            {
+              "type": "text",
+              "text": ", National Audit Office, December 2026"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Why Complex Projects Fail: Best Practices Are Not Enough, System Thinking Gives Your Team the Edge, Project Management Institute, May 2026",
+          "inlines": [
+            {
+              "type": "link",
+              "text": "Why Complex Projects Fail: Best Practices Are Not Enough, System Thinking Gives Your Team the Edge",
+              "href": "https://www.pmi.org/about/press-media/2026/pulse-why-complex-projects-fail-best-practices-are-not-enough-system-thinking"
+            },
+            {
+              "type": "text",
+              "text": ", Project Management Institute, May 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

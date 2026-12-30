@@ -225,5 +225,165 @@ export const INSIGHT_HERO_IMAGES = [
         "58332ecf4c8d"
       ]
     ]
+  },
+  {
+    "role": "insights-housing-associations-ai-card",
+    "basename": "moyera-london-insights-housing-associations-ai-card",
+    "alt": "Plum graphic with three lilac bars and fine curved lines, for MOYERA's insight on how housing associations can use AI safely.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/housing-associations-ai-card.jpg",
+      "/images/insights/housing-associations-ai-card.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "ed78f7de3f3a",
+        "21282141e960",
+        null,
+        "fd33cfaec8e5"
+      ],
+      [
+        480,
+        270,
+        "f0ee3cf6e70e",
+        "7d2c8b49ad9f",
+        null,
+        "b761228568ec"
+      ],
+      [
+        640,
+        360,
+        "57afa6250d09",
+        "13c62691b828",
+        null,
+        "ffa4af1391f5"
+      ],
+      [
+        900,
+        506,
+        "4519c1831717",
+        "d98d6436042a",
+        null,
+        "ab901d190ee0"
+      ],
+      [
+        1024,
+        576,
+        "036d90c83bfe",
+        "2e8832163526",
+        null,
+        "10ab8cd35d15"
+      ],
+      [
+        1200,
+        675,
+        "0a2ceaaab038",
+        "f5e27026d150",
+        null,
+        "ce3b6d930ed5"
+      ],
+      [
+        1280,
+        720,
+        "d64ae2f8a52d",
+        "b9585c2e48dd",
+        null,
+        "8597c733fdaa"
+      ],
+      [
+        1600,
+        900,
+        "e59fa837b528",
+        "a21b604c3933",
+        null,
+        "9b0b0f6cbea1"
+      ]
+    ]
+  },
+  {
+    "role": "insights-benefits-realisation-card",
+    "basename": "moyera-london-insights-benefits-realisation-card",
+    "alt": "Plum graphic with two lilac bars and fine curved lines, for MOYERA's insight on benefits realisation for digital projects.",
+    "decorative": false,
+    "kind": "photo",
+    "banner": false,
+    "width": 1600,
+    "height": 900,
+    "aliases": [
+      "/images/insights/benefits-realisation-card.jpg",
+      "/images/insights/benefits-realisation-card.webp"
+    ],
+    "variants": [
+      [
+        320,
+        180,
+        "ba31c8773491",
+        "4c4ce22e025e",
+        null,
+        "37dbe7286524"
+      ],
+      [
+        480,
+        270,
+        "43ece62c6d94",
+        "742be462b587",
+        null,
+        "b8ccf89ee000"
+      ],
+      [
+        640,
+        360,
+        "9e6ebd4cac25",
+        "0a7d95d6d8f8",
+        null,
+        "5c5edaafd272"
+      ],
+      [
+        900,
+        506,
+        "f6399d939e33",
+        "925d2620131f",
+        null,
+        "dff1c7197328"
+      ],
+      [
+        1024,
+        576,
+        "00f07c0bfbea",
+        "00d4bd59836e",
+        null,
+        "684814c7d16c"
+      ],
+      [
+        1200,
+        675,
+        "581139388394",
+        "aa2cd10511d8",
+        null,
+        "37cd26bf598b"
+      ],
+      [
+        1280,
+        720,
+        "9ae36c83d7f1",
+        "0985266f7677",
+        null,
+        "9cac26fefc51"
+      ],
+      [
+        1600,
+        900,
+        "255b8e7219d6",
+        "dbbd939c3b89",
+        null,
+        "9b74a8653672"
+      ]
+    ]
   }
 ] as const satisfies readonly ImageDeliveryAsset[];

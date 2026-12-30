@@ -289,5 +289,33 @@
       "Title and description checked with Python for length.",
       "Visible FAQ is marked up as FAQPage from the article document."
     ]
+  },
+  "/insights/housing-associations-ai": {
+    "id": "housing-associations-ai",
+    "path": "/insights/housing-associations-ai",
+    "primaryKeyword": "AI in housing associations",
+    "title": "AI in housing associations: using it safely | MOYERA London",
+    "description": "How housing associations can use AI safely: low-risk tasks to start with, decisions to keep with people, and what the regulator's standards expect.",
+    "h1": "AI can help housing teams. Tenant decisions still need a person.",
+    "summary": "This insight explains how housing associations can use AI safely: what a 2026 Housemark survey shows about access, use and strategy, which back-office tasks suit AI, which tenant decisions stay with people, what the revised consumer standards and Housing Ombudsman findings on records mean, and five steps to start.",
+    "faqs": [],
+    "notes": [
+      "Title 59 characters and description 147 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
+  },
+  "/insights/benefits-realisation": {
+    "id": "benefits-realisation",
+    "path": "/insights/benefits-realisation",
+    "primaryKeyword": "benefits realisation",
+    "title": "Benefits realisation for digital projects | MOYERA London",
+    "description": "Benefits realisation explained: why digital projects struggle to prove value, what a benefits plan needs, and how to set a baseline before go-live.",
+    "h1": "Your new system is live. Can you prove it was worth it?",
+    "summary": "This insight explains benefits realisation for digital projects: what it is, why HM Treasury and the National Audit Office found so many digital programmes cannot prove their benefits, the seven fields a benefits plan needs, how to set a baseline before go-live, and who should own benefits after the project closes.",
+    "faqs": [],
+    "notes": [
+      "Title 57 characters and description 147 characters (checked with Python).",
+      "Visible FAQ is marked up as FAQPage from the article document."
+    ]
   }
 }

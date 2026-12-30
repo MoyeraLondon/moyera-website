@@ -1,6 +1,8 @@
 import aiValue from "../content/article-documents/everyones-using-ai-almost-nobody-can-prove-its-working.json";
 import aiTraining from "../content/article-documents/ai-training-for-employees.json";
 import wickersSession from "../content/article-documents/ai-session-young-people-east-london.json";
+import housingAi from "../content/article-documents/housing-associations-ai.json";
+import benefitsRealisation from "../content/article-documents/benefits-realisation.json";
 import type { ArticleDocument } from "../components/PdfInsightArticle";
 
 /** Every Insights article laid out like the approved live article, by slug. */
@@ -8,6 +10,8 @@ export const INSIGHT_DOCUMENTS: Readonly<Record<string, ArticleDocument>> = {
   [aiValue.slug]: aiValue as unknown as ArticleDocument,
   [aiTraining.slug]: aiTraining as unknown as ArticleDocument,
   [wickersSession.slug]: wickersSession as unknown as ArticleDocument,
+  [housingAi.slug]: housingAi as unknown as ArticleDocument,
+  [benefitsRealisation.slug]: benefitsRealisation as unknown as ArticleDocument,
 };
 
 export function insightDocument(slug: string): ArticleDocument | undefined {
